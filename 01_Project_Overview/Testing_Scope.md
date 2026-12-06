@@ -1,89 +1,105 @@
 # Testing Scope – OrangeHRM
 
-## 1. In-Scope Testing
+## 1. Introduction
 
-The following functionality is included in this project.
+This document defines the scope of manual testing for the OrangeHRM application.
 
-### Login
+The project focuses on functional and end-to-end testing of selected modules using the public OrangeHRM demo application.
+
+It also includes exploratory testing of additional modules to understand their functionality and identify possible issues.
+
+## 2. In-Scope Modules
+
+The following modules are included in the current testing scope.
+
+### 2.1 Login
+
 - Login with valid credentials
 - Login with invalid credentials
 - Mandatory field validation
 - Password masking
 - Logout functionality
-- Session and browser navigation checks
+- Session handling
+- Browser navigation after logout
+- Password reset functionality
 
-### PIM
+### 2.2 PIM
+
 - View employee list
 - Add employee
 - Validate mandatory fields
 - Search employee records
+- Search using employee details
 - View employee details
-- Update employee details
+- Update employee information
 - Verify saved employee information
+- Pagination
+- Role-based access and permissions
 
-### Admin
+### 2.3 Admin
+
 - View user records
 - Search users
-- Add user, if permitted
+- Add users
 - Validate mandatory fields
-- Verify user role and status options
+- Verify user role options
+- Verify user status options
+- Update existing user details
+- Change user status
+- Reset functionality
+- Pagination
+- Verify available actions based on user permissions
 
-### Leave
+### 2.4 Leave
+
+- Apply for leave
 - View leave records
-- Apply for leave, if permitted
-- Validate leave dates
-- Cancel leave request, if permitted
-- Verify leave request status
+- Search and filter leave records
+- Verify leave application status
+- Approve leave applications
+- Reject leave applications
+- Cancel leave applications
+- Verify leave entitlements
+- Add and view leave entitlements
+- View leave reports
+- Configure leave period
+- Configure leave types
+- Configure work week
+- Configure holidays
+- Assign leave to employees
+- Validate leave dates and leave period restrictions
+- Verify employee access to leave functionality
 
-### Recruitment
+### 2.5 Recruitment
+
 - View candidate records
 - Search candidates
-- Add candidate, if permitted
+- Add candidates
 - Validate mandatory fields
 - View candidate details
+- Update candidate details
+- Change candidate status
+- Verify available candidate actions
+- Verify updated candidate information
 
-### Additional Exploratory Coverage
-- Dashboard
-- Time
-- My Info
+## 3. Additional Exploratory Coverage
 
-## 2. Testing Types
-# Testing Scope – OrangeHRM
-
-## 1. Introduction
-
-This document defines the scope of manual testing for the OrangeHRM application.
-
-It identifies the modules and functionalities included in the project, along with testing activities that are outside the current scope.
-
-## 2. In-Scope Modules
-
-The following modules are selected for functional and end-to-end testing.
-
-| Module | Functional Areas |
-|---|---|
-| Login | Valid login, invalid login, mandatory field validation, logout |
-| PIM | Employee list, employee creation, employee search, employee details, employee update, pagination, permissions |
-| Admin | User listing, user creation, user search, user update, roles, user status, permissions |
-| Leave | Leave application, leave list, leave status, leave approval and rejection, leave balance |
-| Recruitment | Candidate creation, candidate search, candidate details, candidate update, recruitment status |
-
-### Additional Exploratory Coverage
-
-The following modules may be included in exploratory testing depending on available access and time:
+The following modules are included for additional exploratory testing based on available access and time.
 
 | Module | Exploratory Areas |
 |---|---|
 | Dashboard | Dashboard display, navigation, available widgets |
-| Time | Time-related screens, available actions, validations |
+| Time | Time-related screens, available actions and validations |
 | My Info | Personal information display and available update options |
 
-## 3. In-Scope Testing Activities
+Exploratory observations will be documented separately from planned test case execution.
+
+## 4. In-Scope Testing Activities
 
 The following testing activities are included:
 
 ### Functional Testing
-Verify that the available application features work as expected.
+Verify that application features work as expected.
 
 ### Positive Testing
 Verify application behavior using valid input data.
@@ -94,100 +110,84 @@ Verify application behavior using invalid, missing, or unexpected input data.
 ### UI Testing
 Verify page elements, labels, buttons, fields, navigation, and displayed messages.
 
+### Input Validation Testing
+Verify field validations, mandatory fields, and accepted input formats.
+
+### Workflow Testing
+Verify that related application actions work correctly as part of a complete workflow.
+
 ### End-to-End Testing
-Validate complete workflows from the user's starting action to the expected outcome.
+Validate complete user workflows from the starting action to the expected outcome.
 
 ### Exploratory Testing
 Explore application functionality to identify issues not covered by predefined test cases.
 
 ### Regression Testing
-Re-test important existing functionality to verify that it continues to work as expected.
+Re-test selected important functionality to check whether existing features continue to work as expected.
 
-## 4. Out-of-Scope Activities
+## 5. Out-of-Scope Activities
 
-The following activities are not included in this project:
+The following activities are not included in this manual testing project:
 
 - Performance and load testing
 - Security penetration testing
 - API testing
 - Database testing
 - Source code testing
-- Mobile application testing
 - Automated testing
+- Mobile application testing
 - Third-party integration testing
 - Production environment testing
-- Accessibility certification and formal compliance testing
+- Formal accessibility certification and compliance testing
 
-## 5. Testing Boundaries and Limitations
+## 6. Testing Environment and Limitations
 
 - Testing will be performed using the public OrangeHRM demo application.
 - Only functionality available through the demo account will be tested.
 - Role-based scenarios will depend on available user accounts and permissions.
 - Shared demo records will not be modified or deleted unless created specifically for testing.
-- Application data may be reset or changed by other demo users.
+- Application data may be changed or reset by other demo users.
+- Some functionality may be restricted by the demo environment.
+- Email-related functionality may depend on the demo application's configuration.
 - Any unavailable functionality or access limitation will be documented.
 - Test results will reflect the behavior observed during actual execution.
 
-## 6. Scope Prioritization
-
-Testing will prioritize the following areas:
+## 7. Scope Prioritization
 
 | Priority | Testing Area | Reason |
 |---|---|---|
-| High | Login and PIM | Important application access and employee management workflows |
+| High | Login and PIM | Application access and employee management workflows |
 | High | Admin | User management and access control |
-| High | Leave | Important employee leave workflows |
-| Medium | Recruitment | Candidate and recruitment workflows |
+| High | Leave | Employee leave workflows and leave administration |
+| Medium | Recruitment | Candidate management and recruitment workflows |
 | Medium | Dashboard, Time, My Info | Additional exploratory coverage |
 
-## 7. Scope Completion
+## 8. Entry Criteria
 
-The scope will be considered covered when the selected functionality has:
+- The OrangeHRM demo application is accessible.
+- Valid demo login credentials are available.
+- Required modules are accessible.
+- Initial application exploration is completed.
+- Test scenarios and test cases are prepared for the selected functionality.
+
+## 9. Exit Criteria
+
+- Planned test cases are executed wherever possible.
+- Actual results and execution statuses are documented.
+- Identified defects are recorded with supporting details.
+- Failed, blocked, and pending verification cases are clearly identified.
+- Test execution results are reviewed.
+- The Test Summary Report is prepared.
+
+## 10. Scope Completion
+
+The selected testing scope will be considered covered when the relevant functionality has:
 
 - Documented requirements
 - Prepared test scenarios
 - Detailed test cases
 - Recorded execution results
 - Supporting evidence where applicable
-- Documented defects and limitations, if identified
+- Documented defects and environment limitations, if identified
 
-The actual coverage will be reflected in the Requirements Traceability Matrix and Test Summary Report.
-- Functional Testing
-- Positive Testing
-- Negative Testing
-- UI Testing
-- Input Validation Testing
-- Workflow Testing
-- Exploratory Testing
-- Regression Testing
-
-## 3. Out of Scope
-
-The following activities are excluded:
-
-- Performance and load testing
-- Security penetration testing
-- Automated testing
-- Database testing
-- Source code testing
-- Destructive testing
-- Testing restricted functionality without access
-
-## 4. Entry Criteria
-
-- Application is accessible.
-- Valid demo login credentials are available.
-- Required modules are accessible.
-- Initial application exploration is completed.
-
-## 5. Exit Criteria
-
-- Planned test cases are executed where possible.
-- Actual results are documented.
-- Defects are recorded with supporting evidence.
-- Blocked and unexecuted cases are identified.
-- Test execution summary is prepared.
-
-## 6. Environment Limitations
-
-The public demo may have shared data, restricted permissions or temporary availability issues. These limitations will be recorded in the execution report.
+Actual test coverage and execution status will be reflected in the Requirements Traceability Matrix and Test Summary Report.

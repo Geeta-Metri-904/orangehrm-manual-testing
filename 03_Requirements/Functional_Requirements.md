@@ -75,6 +75,16 @@ Existing PIM requirements are maintained in this project.
 | FR-LEAVE-013 | The application should support leave cancellation where permitted. |
 | FR-LEAVE-014 | The application should display available leave balance information. |
 | FR-LEAVE-015 | The application should restrict leave actions based on user permissions. |
+| FR-LEAVE-016 | The application should allow authorized users to add leave entitlements for employees. |
+| FR-LEAVE-017 | The application should display leave entitlement details for selected employees. |
+| FR-LEAVE-018 | The application should display leave entitlement details for the logged-in user. |
+| FR-LEAVE-019 | The application should generate leave entitlement and usage reports based on selected criteria. |
+| FR-LEAVE-020 | The application should generate leave entitlement and usage reports for the logged-in user. |
+| FR-LEAVE-021 | The application should display leave period configuration details. |
+| FR-LEAVE-022 | The application should display available leave types and their management options. |
+| FR-LEAVE-023 | The application should display and support work week configuration. |
+| FR-LEAVE-024 | The application should display configured holidays and available management options. |
+| FR-LEAVE-025 | The application should allow authorized users to assign leave to employees. |
 
 ## 6. Recruitment Module
 
@@ -95,3 +105,4 @@ Existing PIM requirements are maintained in this project.
 | FR-REC-013 | The application should allow users to add notes to candidate records where available. |
 | FR-REC-014 | The application should display the updated candidate status. |
 | FR-REC-015 | The application should support candidate list pagination. |
+

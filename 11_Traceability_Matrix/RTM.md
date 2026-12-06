@@ -26,13 +26,13 @@ It helps track test coverage and identify requirements that do not have correspo
 | FR-PIM-001 | TS-PIM-001 | TC_PIM_001 | PASS |
 | FR-PIM-002 | TS-PIM-002 | TC_PIM_002 | PASS |
 | FR-PIM-003 | TS-PIM-003 | TC_PIM_003 | PASS |
-| FR-PIM-004 | TS-PIM-004 | TC_PIM_004, TC_PIM_005 | PASS |
-| FR-PIM-005 | TS-PIM-005 | TC_PIM_007 | PASS |
-| FR-PIM-006 | TS-PIM-006 | TC_PIM_008 | PASS |
-| FR-PIM-007 | TS-PIM-007 | TC_PIM_009 | PASS |
-| FR-PIM-008 | TS-PIM-008 | TC_PIM_006 | PASS |
-| FR-PIM-009 | TS-PIM-009 | TC_PIM_010 | PASS |
-| FR-PIM-010 | TS-PIM-010 | TC_PIM_006 | PASS |
+| FR-PIM-004 | TS-PIM-004, TS-PIM-005 | TC_PIM_004, TC_PIM_005 | PASS |
+| FR-PIM-005 | TS-PIM-007 | TC_PIM_007 | PASS |
+| FR-PIM-006 | TS-PIM-008 | TC_PIM_008 | PASS |
+| FR-PIM-007 | TS-PIM-009 | TC_PIM_009 | PASS |
+| FR-PIM-008 | TS-PIM-013 | TC_PIM_013 | NOT RUN |
+| FR-PIM-009 | TS-PIM-010 | TC_PIM_010 | PASS |
+| FR-PIM-010 | TS-PIM-006 | TC_PIM_006 | PASS |
 | FR-PIM-011 | TS-PIM-011 | TC_PIM_011 | PASS |
 | FR-PIM-012 | TS-PIM-012 | TC_PIM_012 | BLOCKED |
 
@@ -49,7 +49,7 @@ It helps track test coverage and identify requirements that do not have correspo
 | FR-ADMIN-007 | TS-ADMIN-010 | TC-ADMIN-010 | Covered |
 | FR-ADMIN-008 | TS-ADMIN-011, TS-ADMIN-012 | TC-ADMIN-011, TC-ADMIN-012 | Covered |
 | FR-ADMIN-009 | TS-ADMIN-013 | TC-ADMIN-013 | Covered |
-| FR-ADMIN-010 | TS-ADMIN-014 | TC-ADMIN-014 | Covered |
+| FR-ADMIN-010 | TS-ADMIN-014, TS-ADMIN-015 | TC-ADMIN-014, TC-ADMIN-018 | Covered |
 | FR-ADMIN-011 | TS-ADMIN-016 | TC-ADMIN-015 | Covered |
 | FR-ADMIN-012 | TS-ADMIN-017 | TC-ADMIN-016 | Covered |
 | FR-ADMIN-013 | TS-ADMIN-018 | TC-ADMIN-017 | Covered |
@@ -58,21 +58,31 @@ It helps track test coverage and identify requirements that do not have correspo
 
 | Requirement ID | Scenario ID | Test Case ID | Coverage |
 |---|---|---|---|
-| FR-LEAVE-001 | TS-LEAVE-001 | TC-LEAVE-001 | Covered |
-| FR-LEAVE-002 | TS-LEAVE-002 | TC-LEAVE-002 | Covered |
-| FR-LEAVE-003 | TS-LEAVE-003 | TC-LEAVE-003 | Covered |
-| FR-LEAVE-004 | TS-LEAVE-004 | TC-LEAVE-004 | Covered |
-| FR-LEAVE-005 | TS-LEAVE-005 | TC-LEAVE-005 | Covered |
-| FR-LEAVE-006 | TS-LEAVE-006, TS-LEAVE-007, TS-LEAVE-008 | TC-LEAVE-006, TC-LEAVE-007 | Covered |
-| FR-LEAVE-007 | TS-LEAVE-009 | TC-LEAVE-008 | Covered |
-| FR-LEAVE-008 | TS-LEAVE-010 | TC-LEAVE-009 | Covered |
-| FR-LEAVE-009 | TS-LEAVE-011 | TC-LEAVE-010 | Covered |
-| FR-LEAVE-010 | TS-LEAVE-012 | TC-LEAVE-011 | Covered |
-| FR-LEAVE-011 | TS-LEAVE-013 | TC-LEAVE-012 | Covered |
-| FR-LEAVE-012 | TS-LEAVE-014 | TC-LEAVE-013 | Covered |
-| FR-LEAVE-013 | TS-LEAVE-015 | TC-LEAVE-014 | Covered |
-| FR-LEAVE-014 | TS-LEAVE-016 | TC-LEAVE-015 | Covered |
-| FR-LEAVE-015 | TS-LEAVE-018 | TC-LEAVE-017 | Covered |
+| FR-LEAVE-001 | TS-LEAVE-001 | TC-LEAVE-001, TC-LEAVE-019 | Covered |
+| FR-LEAVE-002 | TS-LEAVE-002 | TC-LEAVE-014 | Covered |
+| FR-LEAVE-003 | TS-LEAVE-003, TS-LEAVE-006 | TC-LEAVE-002, TC-LEAVE-020 | Covered |
+| FR-LEAVE-004 | TS-LEAVE-004 | TC-LEAVE-021 | Covered |
+| FR-LEAVE-005 | TS-LEAVE-005 | TC-LEAVE-022 | Covered |
+| FR-LEAVE-006 | TS-LEAVE-007, TS-LEAVE-008 | TC-LEAVE-023 | Covered |
+| FR-LEAVE-007 | TS-LEAVE-009 | TC-LEAVE-024 | Covered |
+| FR-LEAVE-008 | TS-LEAVE-010 | TC-LEAVE-015 | Covered |
+| FR-LEAVE-009 | TS-LEAVE-011, TS-LEAVE-028 | TC-LEAVE-003, TC-LEAVE-015, TC-LEAVE-025 | Covered |
+| FR-LEAVE-010 | TS-LEAVE-012, TS-LEAVE-017 | TC-LEAVE-004, TC-LEAVE-026 | Covered |
+| FR-LEAVE-011 | TS-LEAVE-013 | TC-LEAVE-016 | Covered |
+| FR-LEAVE-012 | TS-LEAVE-014 | TC-LEAVE-017 | Covered |
+| FR-LEAVE-013 | TS-LEAVE-015 | TC-LEAVE-027 | Covered |
+| FR-LEAVE-014 | TS-LEAVE-016, TS-LEAVE-021 | TC-LEAVE-007, TC-LEAVE-028 | Covered |
+| FR-LEAVE-015 | TS-LEAVE-018 | TC-LEAVE-030 | Covered |
+| FR-LEAVE-016 | TS-LEAVE-019 | TC-LEAVE-005 | Covered |
+| FR-LEAVE-017 | TS-LEAVE-020 | TC-LEAVE-006 | Covered |
+| FR-LEAVE-018 | TS-LEAVE-021 | TC-LEAVE-007, TC-LEAVE-028 | Covered |
+| FR-LEAVE-019 | TS-LEAVE-022 | TC-LEAVE-008 | Covered |
+| FR-LEAVE-020 | TS-LEAVE-022 | TC-LEAVE-009, TC-LEAVE-029 | Covered |
+| FR-LEAVE-021 | TS-LEAVE-023 | TC-LEAVE-010 | Covered |
+| FR-LEAVE-022 | TS-LEAVE-024 | TC-LEAVE-011 | Covered |
+| FR-LEAVE-023 | TS-LEAVE-025 | TC-LEAVE-012 | Covered |
+| FR-LEAVE-024 | TS-LEAVE-026 | TC-LEAVE-013 | Covered |
+| FR-LEAVE-025 | TS-LEAVE-027 | TC-LEAVE-018 | Covered |
 
 ## 6. Recruitment Module
 
@@ -109,7 +119,7 @@ It helps track test coverage and identify requirements that do not have correspo
 | Login | 8 | Mapped |
 | PIM | 12 | Mapped |
 | Admin | 13 | Mapped |
-| Leave | 15 | Mapped |
+| Leave | 25 | Mapped |
 | Recruitment | 15 | Mapped |
-| **Total** | **63** | **Mapped** |
+| **Total** | **73** | **Mapped** |
 

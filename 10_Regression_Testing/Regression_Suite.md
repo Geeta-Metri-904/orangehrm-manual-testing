@@ -25,9 +25,9 @@ The following test cases are selected for the initial regression suite.
 | REG-011 | Admin | TC-ADMIN-002 | System Users page | High |
 | REG-012 | Admin | TC-ADMIN-008 | User creation | High |
 | REG-013 | Admin | TC-ADMIN-014 | User information update | High |
-| REG-014 | Leave | TC-LEAVE-003 | Leave application | High |
-| REG-015 | Leave | TC-LEAVE-011 | Leave application status | High |
-| REG-016 | Leave | TC-LEAVE-012 | Leave approval | High |
+| REG-014 | Leave | TC-LEAVE-020 | Employee leave application with valid details | High |
+| REG-015 | Leave | TC-LEAVE-026 | Verify submitted leave application status | High |
+| REG-016 | Leave | TC-LEAVE-016 | Verify approval of employee leave application | High |
 | REG-017 | Recruitment | TC-REC-007 | Candidate creation | High |
 | REG-018 | Recruitment | TC-REC-012 | Candidate details | Medium |
 | REG-019 | Recruitment | TC-REC-013 | Candidate information update | High |
@@ -59,9 +59,9 @@ Regression testing should be performed when:
 | REG-011 | TC-ADMIN-002 | Not Executed | NOT RUN | — |
 | REG-012 | TC-ADMIN-008 | Not Executed | NOT RUN | — |
 | REG-013 | TC-ADMIN-014 | Not Executed | NOT RUN | — |
-| REG-014 | TC-LEAVE-003 | Not Executed | NOT RUN | — |
-| REG-015 | TC-LEAVE-011 | Not Executed | NOT RUN | — |
-| REG-016 | TC-LEAVE-012 | Not Executed | NOT RUN | — |
+| REG-014 | TC-LEAVE-020 | Not Executed | NOT RUN | — |
+| REG-015 | TC-LEAVE-026 | Not Executed | NOT RUN | — |
+| REG-016 | TC-LEAVE-016 | Not Executed | NOT RUN | — |
 | REG-017 | TC-REC-007 | Not Executed | NOT RUN | — |
 | REG-018 | TC-REC-012 | Not Executed | NOT RUN | — |
 | REG-019 | TC-REC-013 | Not Executed | NOT RUN | — |

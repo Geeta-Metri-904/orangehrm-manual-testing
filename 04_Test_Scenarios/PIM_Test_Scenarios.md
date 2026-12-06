@@ -8,6 +8,7 @@
 | TS-PIM-004 | Verify employee search using employee name. | FR-PIM-004 | High |
 | TS-PIM-005 | Verify employee search using employee ID. | FR-PIM-004 | High |
 | TS-PIM-006 | Verify the application behavior when no employee matches the search criteria. | FR-PIM-010 | Medium |
+| TS-PIM-013 | Verify the application behavior when invalid employee search inputs are entered. | FR-PIM-008 | Medium |
 | TS-PIM-007 | Verify that employee details are displayed when a record is opened. | FR-PIM-005 | High |
 | TS-PIM-008 | Verify that employee information can be updated. | FR-PIM-006 | High |
 | TS-PIM-009 | Verify that updated employee information is retained after saving. | FR-PIM-007 | High |

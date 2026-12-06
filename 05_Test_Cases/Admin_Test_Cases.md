@@ -337,15 +337,38 @@ The Admin module allows authorized users to manage application users, roles, and
 
 ---
 
+### TC-ADMIN-018: Verify Changing an Existing User's Status
+
+**Preconditions:** An existing test user is available and the logged-in account has permission to edit users.
+
+**Steps:**
+1. Open Admin → User Management → Users.
+2. Search for an existing test username.
+3. Click the Edit action for the user.
+4. Change the user status to another available status.
+5. Click Save.
+6. Search for the same user again.
+7. Verify the updated status.
+
+**Test Data:** Existing test username and an available alternate status (Enabled or Disabled).
+
+**Expected Result:** The selected user status should be updated successfully and displayed correctly in the user list.
+
+**Actual Result:** The selected user status updated successfully and displayed correctly in the user list.
+
+**Status:** PASS
+
+---
+
 ## Admin Module Execution Summary
 
 | Metric | Count |
-|---|---:|
-| Total Test Cases | 17 |
-| Passed | 17 |
-| Failed | 0 |
-| Blocked | 0 |
-| Not Run | 0 |
-| Pass Percentage | 100% |
+|---|------:|
+| Total Test Cases |    18 |
+| Passed |    18 |
+| Failed |     0 |
+| Blocked |     0 |
+| Not Run |     0 |
+| Pass Percentage |  100% |
 
 **Overall Result:** PASS

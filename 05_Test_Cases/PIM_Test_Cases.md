@@ -380,3 +380,51 @@
 **Actual Result:** Access restriction could not be verified because a separate restricted user account was not available.
 **Status:** BLOCKED
 
+---
+
+## Test Case 13
+
+**Test Case ID:** TC_PIM_013  
+**Requirement ID:** FR-PIM-008  
+**Scenario ID:** TS-PIM-013  
+**Title:** Verify employee search with invalid input  
+**Priority:** Medium  
+**Type:** Negative
+
+**Preconditions:**
+- User is logged in.
+- Employee List page is accessible.
+
+**Test Data:** Invalid or unsupported search input.
+
+**Test Steps:**
+1. Navigate to PIM.
+2. Open Employee List.
+3. Enter invalid input in an employee search field.
+4. Click Search.
+5. Observe the application response.
+
+**Expected Result:**
+- The application should handle invalid search input appropriately.
+- It should not display unrelated employee records.
+- Any applicable validation message or empty result should be displayed.
+
+**Actual Result:** The application handled invalid search input appropriately and not displayed unrelated employee records.
+
+**Status:** PASS
+
+---
+
+## PIM Execution Summary
+
+| Metric | Count |
+|---|---:|
+| Total Test Cases | 13 |
+| Passed | 11 |
+| Failed | 0 |
+| Blocked | 1 |
+| Not Run | 1 |
+| **Execution Coverage** | **92.31%** |
+| **Pass Percentage (Executed Cases)** | **91.67%** |
+
+**Overall Result:** One test case is blocked and one test case is pending execution.
