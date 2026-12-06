@@ -187,7 +187,7 @@
 - The application should show an appropriate no-records-found message or empty result.
 - Existing employee records should not be displayed as matching results.
 
-**Actual Result:** The application did not display any unrelated employee records for the non-matching search criteria.  
+**Actual Result:** The application displayed an empty result for the non-matching employee search criteria and did not display unrelated employee records.
 **Status:** PASS
 
 ---
@@ -349,7 +349,7 @@
 - The employee records displayed on the next page should be different from the previous page, where enough records are available.
 - Pagination should not display duplicate or missing records during navigation.
 
-**Actual Result:** Pagination controls were available and allowed navigation between employee list pages.  
+**Actual Result:** Pagination worked successfully. The next page displayed different employee records, and navigating back displayed the original records.  
 **Status:** PASS
 
 ---

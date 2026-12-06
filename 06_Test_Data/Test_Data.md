@@ -1,38 +1,67 @@
-# PIM – Test Data
+# Test Data – OrangeHRM
 
-## 1. Test Data Guidelines
+## 1. Introduction
 
-- Use synthetic employee information only.
-- Use a unique prefix to identify records created for this project.
-- Do not modify existing demo employee records.
-- Do not use real personal information.
-- Record generated employee IDs after successful creation.
+This document maintains the sample test data required for executing OrangeHRM manual test cases.
 
-## 2. Sample Test Data
+Only synthetic test data should be used.
 
-| Field | Sample Value |
-|---|---|
-| First Name | QA |
-| Middle Name | Test |
-| Last Name | Employee |
-| Employee ID | Unique ID, if manually supported |
-| Updated Middle Name | QAUpdated |
-| Search Name | QA Test Employee |
-| Invalid Search | QA_NoRecord_999 |
+## 2. Login Test Data
 
-## 3. Test Data Usage
+| Data ID | Username | Password | Purpose |
+|---|---|---|---|
+| TD-LOGIN-001 | Valid demo username | Valid demo password | Valid login |
+| TD-LOGIN-002 | InvalidUser123 | Invalid password | Invalid username |
+| TD-LOGIN-003 | Valid demo username | InvalidPassword123 | Invalid password |
+| TD-LOGIN-004 | Empty | Empty | Mandatory validation |
 
-| Test Case | Data Usage |
-|---|---|
-| TC_PIM_002 | Create a synthetic employee |
-| TC_PIM_003 | Empty mandatory fields |
-| TC_PIM_004 | Search by employee name |
-| TC_PIM_005 | Search by employee ID |
-| TC_PIM_006 | Search using non-matching data |
-| TC_PIM_008 | Update tester-created employee |
-| TC_PIM_009 | Verify saved employee information |
-| TC_PIM_010 | Cancel employee creation |
+**Note:** Use credentials supplied by the public demo. Do not commit passwords or credentials to GitHub.
 
-## 4. Data Cleanup
+## 3. PIM Test Data
 
-Only remove records created by the tester, and only if the demo permits safe cleanup. Existing shared records must not be modified or deleted.
+| Data ID | Test Data | Purpose |
+|---|---|---|
+| TD-PIM-001 | Geeta QA Tester | Employee creation and search |
+| TD-PIM-002 | Employee ID assigned during creation | Search by employee ID |
+| TD-PIM-003 | NoRecordXYZ | Search with no matching employee |
+| TD-PIM-004 | QAUpdated | Employee update |
+| TD-PIM-005 | Geeta Cancel Test | Cancel employee creation |
+
+Existing PIM test cases should continue using their recorded test data. Update this table if the actual values differ.
+
+## 4. Admin Test Data
+
+| Data ID | Test Data | Purpose |
+|---|---|---|
+| TD-ADMIN-001 | Unique synthetic username | User creation |
+| TD-ADMIN-002 | NoUserXYZ123 | Search with no matching user |
+| TD-ADMIN-003 | Existing demo username | Duplicate username validation |
+| TD-ADMIN-004 | Available user role | Role selection |
+| TD-ADMIN-005 | Available user status | Status selection |
+| TD-ADMIN-006 | Valid synthetic employee | Employee selection during user creation |
+
+## 5. Leave Test Data
+
+| Data ID | Test Data | Purpose |
+|---|---|---|
+| TD-LEAVE-001 | Available leave type | Leave application |
+| TD-LEAVE-002 | Valid future date range | Valid leave application |
+| TD-LEAVE-003 | Start date later than end date | Invalid date range |
+| TD-LEAVE-004 | Empty leave type | Mandatory validation |
+| TD-LEAVE-005 | Date range exceeding available balance | Leave balance validation |
+| TD-LEAVE-006 | Pending test leave application | Approval and rejection |
+
+Use only leave types and balances available in the demo.
+
+## 6. Recruitment Test Data
+
+| Data ID | Test Data | Purpose |
+|---|---|---|
+| TD-REC-001 | Geeta Candidate | Candidate creation |
+| TD-REC-002 | geeta.candidate@example.com | Valid email format |
+| TD-REC-003 | candidate@invalid | Invalid email format |
+| TD-REC-004 | NoCandidateXYZ123 | Candidate search |
+| TD-REC-005 | Synthetic contact number | Contact validation |
+| TD-REC-006 | Synthetic resume document | Resume upload |
+| TD-REC-007 | Sample candidate note | Notes functionality |
+

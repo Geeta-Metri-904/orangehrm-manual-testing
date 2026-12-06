@@ -1,37 +1,97 @@
-# PIM – Functional Requirements
+# Functional Requirements – OrangeHRM
 
-## 1. Module Overview
+## 1. Introduction
 
-The PIM (Personnel Information Management) module is used to manage employee information.
+This document defines the functional requirements identified for the selected OrangeHRM modules.
 
-The following functionality was identified during application exploration:
+Requirements are used as the basis for preparing test scenarios and detailed test cases.
 
-- Employee List
-- Add Employee
-- Search Employee
-- Employee Details
-- Edit Employee
+## 2. Login Module
 
-## 2. Functional Requirements
+| Requirement ID | Functional Requirement |
+|---|---|
+| FR-LOGIN-001 | The application should display the login page when the application URL is accessed. |
+| FR-LOGIN-002 | The application should allow users to log in using valid credentials. |
+| FR-LOGIN-003 | The application should prevent login using invalid credentials. |
+| FR-LOGIN-004 | The application should validate mandatory username and password fields. |
+| FR-LOGIN-005 | The password field should mask entered characters. |
+| FR-LOGIN-006 | The application should provide a Forgot Password option if available. |
+| FR-LOGIN-007 | The application should allow logged-in users to log out. |
+| FR-LOGIN-008 | Authenticated pages should not be accessible after logout without authentication. |
 
-| Requirement ID | Requirement Description | Priority |
-|---|---|---|
-| FR-PIM-001 | The application should display the employee list to authorized users. | High |
-| FR-PIM-002 | The application should allow authorized users to add a new employee. | High |
-| FR-PIM-003 | The application should validate mandatory employee fields during employee creation. | High |
-| FR-PIM-004 | The application should allow users to search employees using supported search fields. | High |
-| FR-PIM-005 | The application should display employee details when an employee record is opened. | High |
-| FR-PIM-006 | The application should allow authorized users to update employee information. | High |
-| FR-PIM-007 | The application should retain employee information after a successful save. | High |
-| FR-PIM-008 | The application should provide appropriate validation for invalid employee search input. | Medium |
-| FR-PIM-009 | The application should provide appropriate feedback when employee creation is cancelled. | Medium |
-| FR-PIM-010 | The application should display appropriate results when no employee matches the search criteria. | Medium |
-| FR-PIM-011 | The application should support employee list pagination, where available. | Medium |
-| FR-PIM-012 | The application should prevent unauthorized users from performing restricted employee operations. | High |
+## 3. PIM Module
 
-## 3. Requirement Notes
+Existing PIM requirements are maintained in this project.
 
-- Requirements are prepared for this independent portfolio testing project.
-- They are based on the functionality identified during initial exploration.
-- Detailed behavior and validation rules will be confirmed during test execution.
-- Any feature that is unavailable in the demo will be documented as a limitation.
+| Requirement ID | Functional Requirement |
+|---|---|
+| FR-PIM-001 | The application should display the employee list. |
+| FR-PIM-002 | The application should allow authorized users to create employees. |
+| FR-PIM-003 | The application should validate mandatory fields during employee creation. |
+| FR-PIM-004 | The application should support employee search by name and employee ID. |
+| FR-PIM-005 | The application should display employee details. |
+| FR-PIM-006 | The application should allow authorized users to update employee information. |
+| FR-PIM-007 | The application should retain updated employee information. |
+| FR-PIM-008 | The application should handle invalid employee search inputs appropriately. |
+| FR-PIM-009 | The application should allow users to cancel employee creation. |
+| FR-PIM-010 | The application should handle searches with no matching employee records. |
+| FR-PIM-011 | The application should support employee list pagination. |
+| FR-PIM-012 | The application should restrict employee operations based on user permissions. |
+
+## 4. Admin Module
+
+| Requirement ID | Functional Requirement |
+|---|---|
+| FR-ADMIN-001 | The application should provide access to the Admin module for authorized users. |
+| FR-ADMIN-002 | The application should display the available system users. |
+| FR-ADMIN-003 | The application should support user search by username. |
+| FR-ADMIN-004 | The application should support user filtering by role and status where available. |
+| FR-ADMIN-005 | The application should allow authorized users to create application users. |
+| FR-ADMIN-006 | The application should validate mandatory fields during user creation. |
+| FR-ADMIN-007 | The application should prevent duplicate usernames. |
+| FR-ADMIN-008 | The application should provide available user roles and statuses. |
+| FR-ADMIN-009 | The application should display saved user details. |
+| FR-ADMIN-010 | The application should allow authorized users to update user information. |
+| FR-ADMIN-011 | The application should support resetting user search filters. |
+| FR-ADMIN-012 | The application should support pagination in the user list. |
+| FR-ADMIN-013 | The application should restrict user management actions based on permissions. |
+
+## 5. Leave Module
+
+| Requirement ID | Functional Requirement |
+|---|---|
+| FR-LEAVE-001 | The application should provide access to Leave functionality based on user permissions. |
+| FR-LEAVE-002 | The application should display the Leave List page. |
+| FR-LEAVE-003 | The application should allow eligible users to apply for leave. |
+| FR-LEAVE-004 | The application should validate mandatory leave application fields. |
+| FR-LEAVE-005 | The application should validate the selected leave type. |
+| FR-LEAVE-006 | The application should validate the selected leave date range. |
+| FR-LEAVE-007 | The application should apply configured leave balance rules. |
+| FR-LEAVE-008 | The application should support searching leave records using available filters. |
+| FR-LEAVE-009 | The application should display leave records for the selected employee. |
+| FR-LEAVE-010 | The application should display the current status of a leave application. |
+| FR-LEAVE-011 | The application should allow authorized users to approve pending leave applications. |
+| FR-LEAVE-012 | The application should allow authorized users to reject pending leave applications. |
+| FR-LEAVE-013 | The application should support leave cancellation where permitted. |
+| FR-LEAVE-014 | The application should display available leave balance information. |
+| FR-LEAVE-015 | The application should restrict leave actions based on user permissions. |
+
+## 6. Recruitment Module
+
+| Requirement ID | Functional Requirement |
+|---|---|
+| FR-REC-001 | The application should provide access to Recruitment functionality based on user permissions. |
+| FR-REC-002 | The application should display the Candidates page. |
+| FR-REC-003 | The application should support candidate search by name. |
+| FR-REC-004 | The application should support candidate filtering by available vacancy and status. |
+| FR-REC-005 | The application should allow authorized users to add candidates. |
+| FR-REC-006 | The application should validate mandatory candidate details. |
+| FR-REC-007 | The application should validate candidate email format where applicable. |
+| FR-REC-008 | The application should validate candidate contact details where applicable. |
+| FR-REC-009 | The application should support resume upload where available. |
+| FR-REC-010 | The application should display saved candidate details. |
+| FR-REC-011 | The application should allow authorized users to update candidate information. |
+| FR-REC-012 | The application should support recruitment status changes through available actions. |
+| FR-REC-013 | The application should allow users to add notes to candidate records where available. |
+| FR-REC-014 | The application should display the updated candidate status. |
+| FR-REC-015 | The application should support candidate list pagination. |
