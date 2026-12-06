@@ -1,12 +1,16 @@
 # Login – Detailed Test Cases
 
-## Module Overview
+## 1. Module Overview
 
 The Login module allows users to access OrangeHRM using valid login credentials.
 
-**Application URL:** https://opensource-demo.orangehrmlive.com/
+**Application URL:** https://opensource-demo.orangehrmlive.com/web/index.php/auth/login
 
-## Test Cases
+**Demo Credentials:**
+- Username: `Admin`
+- Password: `admin123`
+
+## 2. Test Cases
 
 ### TC-LOGIN-001: Verify Login Page Display
 
@@ -16,32 +20,35 @@ The Login module allows users to access OrangeHRM using valid login credentials.
 1. Open the OrangeHRM application URL.
 2. Observe the login page.
 
-**Test Data:** Application URL
+**Test Data:** Application URL.
 
 **Expected Result:** Login page should be displayed with Username, Password, and Login button.
 
-**Actual Result:** Not Executed
+**Actual Result:** Login page is displayed with Username, Password, and Login button.
 
-**Status:** NOT RUN
+**Status:** PASS
 
 ---
 
 ### TC-LOGIN-002: Verify Login with Valid Credentials
 
-**Preconditions:** Valid demo credentials are available.
+**Preconditions:** Login page is displayed.
 
 **Steps:**
 1. Open the login page.
-2. Enter a valid username and password.
-3. Click Login.
+2. Enter the valid username.
+3. Enter the valid password.
+4. Click Login.
 
-**Test Data:** Valid demo username and password.
+**Test Data:**
+- Username: `Admin`
+- Password: `admin123`
 
-**Expected Result:** User should be logged in successfully and Dashboard should be displayed.
+**Expected Result:** User should be logged in successfully and the Dashboard should be displayed.
 
-**Actual Result:** Not Executed
+**Actual Result:** User logged in successfully, and the Dashboard page was displayed.
 
-**Status:** NOT RUN
+**Status:** PASS
 
 ---
 
@@ -54,13 +61,15 @@ The Login module allows users to access OrangeHRM using valid login credentials.
 2. Enter a password.
 3. Click Login.
 
-**Test Data:** Username: `InvalidUser123`; Password: Invalid password.
+**Test Data:**
+- Username: `Geeta`
+- Password: `admin123`
 
 **Expected Result:** Login should fail and an appropriate error message should be displayed.
 
-**Actual Result:** Not Executed
+**Actual Result:** Login was unsuccessful, and the application displayed the error message "Invalid credentials".
 
-**Status:** NOT RUN
+**Status:** PASS
 
 ---
 
@@ -73,13 +82,15 @@ The Login module allows users to access OrangeHRM using valid login credentials.
 2. Enter an invalid password.
 3. Click Login.
 
-**Test Data:** Valid demo username; Password: `InvalidPassword123`.
+**Test Data:**
+- Username: `Admin`
+- Password: `InvalidPassword123`
 
 **Expected Result:** Login should fail and an appropriate error message should be displayed.
 
-**Actual Result:** Not Executed
+**Actual Result:** Login was unsuccessful, and the application displayed the error message "Invalid credentials".
 
-**Status:** NOT RUN
+**Status:** PASS
 
 ---
 
@@ -88,16 +99,19 @@ The Login module allows users to access OrangeHRM using valid login credentials.
 **Preconditions:** Login page is displayed.
 
 **Steps:**
-1. Enter an invalid username and password.
-2. Click Login.
+1. Enter an invalid username.
+2. Enter an invalid password.
+3. Click Login.
 
-**Test Data:** Username: `InvalidUser123`; Password: `InvalidPassword123`.
+**Test Data:**
+- Username: `Geeta`
+- Password: `InvalidPassword123`
 
 **Expected Result:** Login should fail and an appropriate error message should be displayed.
 
-**Actual Result:** Not Executed
+**Actual Result:** Login was unsuccessful, and the application displayed the error message "Invalid credentials".
 
-**Status:** NOT RUN
+**Status:** PASS
 
 ---
 
@@ -107,16 +121,18 @@ The Login module allows users to access OrangeHRM using valid login credentials.
 
 **Steps:**
 1. Leave Username empty.
-2. Enter a password.
+2. Enter a valid password.
 3. Click Login.
 
-**Test Data:** Username: Empty; Password: Valid demo password.
+**Test Data:**
+- Username: Empty
+- Password: `admin123`
 
-**Expected Result:** Login should not proceed and required field validation should be displayed for Username.
+**Expected Result:** Login should not proceed and required-field validation should be displayed for Username.
 
-**Actual Result:** Not Executed
+**Actual Result:** Login was not successful. A required-field validation message was displayed for the Username field.
 
-**Status:** NOT RUN
+**Status:** PASS
 
 ---
 
@@ -125,17 +141,19 @@ The Login module allows users to access OrangeHRM using valid login credentials.
 **Preconditions:** Login page is displayed.
 
 **Steps:**
-1. Enter a username.
+1. Enter a valid username.
 2. Leave Password empty.
 3. Click Login.
 
-**Test Data:** Username: Valid demo username; Password: Empty.
+**Test Data:**
+- Username: `Admin`
+- Password: Empty
 
-**Expected Result:** Login should not proceed and required field validation should be displayed for Password.
+**Expected Result:** Login should not proceed and required-field validation should be displayed for Password.
 
-**Actual Result:** Not Executed
+**Actual Result:** Login was not successful. A required-field validation message was displayed for the Password field.
 
-**Status:** NOT RUN
+**Status:** PASS
 
 ---
 
@@ -147,13 +165,15 @@ The Login module allows users to access OrangeHRM using valid login credentials.
 1. Leave both fields empty.
 2. Click Login.
 
-**Test Data:** Username: Empty; Password: Empty.
+**Test Data:**
+- Username: Empty
+- Password: Empty
 
-**Expected Result:** Login should not proceed and required field validations should be displayed.
+**Expected Result:** Login should not proceed and required-field validation messages should be displayed for both fields.
 
-**Actual Result:** Not Executed
+**Actual Result:** Login was not successful. Required-field validation messages were displayed for both Username and Password fields.
 
-**Status:** NOT RUN
+**Status:** PASS
 
 ---
 
@@ -169,46 +189,52 @@ The Login module allows users to access OrangeHRM using valid login credentials.
 
 **Expected Result:** Password characters should be masked.
 
-**Actual Result:** Not Executed
+**Actual Result:** The entered password characters were masked in the Password field.
 
-**Status:** NOT RUN
+**Status:** PASS
 
 ---
 
 ### TC-LOGIN-010: Verify Login Using Enter Key
 
-**Preconditions:** Valid demo credentials are available.
+**Preconditions:** Login page is displayed.
 
 **Steps:**
 1. Enter a valid username.
 2. Enter the corresponding password.
 3. Press Enter.
 
-**Test Data:** Valid demo credentials.
+**Test Data:**
+- Username: `Admin`
+- Password: `admin123`
 
 **Expected Result:** Login should be triggered and the user should be logged in successfully.
 
-**Actual Result:** Not Executed
+**Actual Result:** Pressing the Enter key triggered the login process, and the user was successfully redirected to the Dashboard.
 
-**Status:** NOT RUN
+**Status:** PASS
 
 ---
 
-### TC-LOGIN-011: Verify Forgot Password Navigation
+### TC-LOGIN-011: Verify Forgot Password Functionality
 
 **Preconditions:** Login page is displayed.
 
 **Steps:**
-1. Click the Forgot your password? link.
-2. Observe the displayed page.
+1. Click the "Forgot your password?" link.
+2. Enter the username on the Reset Password page.
+3. Submit the password reset request.
+4. Observe the displayed message.
 
-**Test Data:** Not Required.
+**Test Data:** Username: `Admin`.
 
-**Expected Result:** Forgot Password page should be displayed.
+**Expected Result:** The application should process the password reset request and display the appropriate confirmation message.
 
-**Actual Result:** Not Executed
+**Actual Result:** The password reset link was not sent. The application displayed the following error message:
 
-**Status:** NOT RUN
+"Your reset password link was not sent due to an error. Please contact your administrator to reset your password."
+
+**Status:** FAIL – Observed failure in the demo environment.
 
 ---
 
@@ -221,13 +247,13 @@ The Login module allows users to access OrangeHRM using valid login credentials.
 2. Select Logout.
 3. Observe the displayed page.
 
-**Test Data:** Logged-in demo account.
+**Test Data:** Logged-in demo account (`Admin`).
 
-**Expected Result:** User should be logged out and redirected to the login page.
+**Expected Result:** User should be logged out and redirected to the Login page.
 
-**Actual Result:** Not Executed
+**Actual Result:** User was logged out successfully and redirected to the Login page.
 
-**Status:** NOT RUN
+**Status:** PASS
 
 ---
 
@@ -237,16 +263,28 @@ The Login module allows users to access OrangeHRM using valid login credentials.
 
 **Steps:**
 1. Log in to the application.
-2. Navigate to Dashboard.
+2. Navigate to the Dashboard.
 3. Log out.
 4. Click the browser Back button.
+5. Try to access a page or perform an action.
 
-**Test Data:** Logged-in demo account.
+**Test Data:** Logged-in demo account (`Admin`).
 
-**Expected Result:** Authenticated pages should not be accessible without logging in again.
+**Expected Result:** Authenticated pages and their protected content should not be accessible without logging in again.
 
-**Actual Result:** Not Executed
+**Actual Result:** After logout, clicking the browser Back button displayed the previously visited page. However, when attempting to access a page or perform an action, the application redirected the user to the Login page.
 
-**Status:** NOT RUN
+**Status:** NEEDS FURTHER VERIFICATION
 
+---
 
+## 3. Execution Summary
+
+| Status | Count |
+|---|---:|
+| PASS | 10 |
+| FAIL | 1 |
+| BLOCKED | 0 |
+| NEEDS FURTHER VERIFICATION | 1 |
+| NOT RUN | 0 |
+| **Total** | **12** |
