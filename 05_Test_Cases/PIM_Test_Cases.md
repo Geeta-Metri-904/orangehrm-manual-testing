@@ -1,0 +1,364 @@
+# PIM – Detailed Test Cases
+
+## Test Case 1
+
+**Test Case ID:** TC_PIM_001  
+**Requirement ID:** FR-PIM-001  
+**Scenario ID:** TS-PIM-001  
+**Title:** Verify Employee List is displayed  
+**Priority:** High  
+**Type:** Functional
+
+**Preconditions:**
+- User is logged in.
+- User has access to PIM.
+
+**Test Steps:**
+1. Navigate to PIM.
+2. Open Employee List.
+3. Observe the employee list page.
+
+**Expected Result:**
+- Employee List page should be displayed.
+- Employee records should be displayed when records are available.
+- Search and available list controls should be visible.
+
+**Actual Result:** To be updated after execution.  
+**Status:** Not Run
+
+---
+
+## Test Case 2
+
+**Test Case ID:** TC_PIM_002  
+**Requirement ID:** FR-PIM-002  
+**Scenario ID:** TS-PIM-002  
+**Title:** Verify employee creation with valid details  
+**Priority:** High  
+**Type:** Positive
+
+**Preconditions:**
+- User is logged in.
+- User has permission to add employees.
+- Add Employee form is accessible.
+
+**Test Data:**
+- First Name: QA
+- Middle Name: Test
+- Last Name: Employee
+- Employee ID: Use a unique ID if manual entry is supported.
+
+**Test Steps:**
+1. Navigate to PIM.
+2. Open Add Employee.
+3. Enter the test employee details.
+4. Click Save.
+5. Observe the application response.
+
+**Expected Result:**
+- Employee should be created successfully.
+- Appropriate success feedback should be displayed.
+- The application should display the newly created employee details or profile.
+
+**Actual Result:** To be updated after execution.  
+**Status:** Not Run
+
+---
+
+## Test Case 3
+
+**Test Case ID:** TC_PIM_003  
+**Requirement ID:** FR-PIM-003  
+**Scenario ID:** TS-PIM-003  
+**Title:** Verify mandatory field validation during employee creation  
+**Priority:** High  
+**Type:** Negative
+
+**Preconditions:**
+- User is logged in.
+- Add Employee form is open.
+
+**Test Steps:**
+1. Leave the First Name field empty.
+2. Enter a valid Last Name.
+3. Click Save.
+4. Observe the validation message.
+5. If possible, repeat with First Name entered and Last Name empty.
+
+**Expected Result:**
+- The application should prevent employee creation when a mandatory field is empty.
+- Appropriate validation messages should be displayed.
+- An employee record should not be created.
+
+**Actual Result:** To be updated after execution.  
+**Status:** Not Run
+
+---
+
+## Test Case 4
+
+**Test Case ID:** TC_PIM_004  
+**Requirement ID:** FR-PIM-004  
+**Scenario ID:** TS-PIM-004  
+**Title:** Verify employee search using employee name  
+**Priority:** High  
+**Type:** Functional
+
+**Preconditions:**
+- User is logged in.
+- At least one known employee record is available.
+
+**Test Data:** Use a known employee name or the employee created in TC_PIM_002.
+
+**Test Steps:**
+1. Navigate to PIM.
+2. Open Employee List.
+3. Enter the employee name in the supported name search field.
+4. Click Search.
+5. Observe the results.
+
+**Expected Result:**
+- Matching employee records should be displayed.
+- The displayed employee information should match the search criteria.
+
+**Actual Result:** To be updated after execution.  
+**Status:** Not Run
+
+---
+
+## Test Case 5
+
+**Test Case ID:** TC_PIM_005  
+**Requirement ID:** FR-PIM-004  
+**Scenario ID:** TS-PIM-005  
+**Title:** Verify employee search using employee ID  
+**Priority:** High  
+**Type:** Functional
+
+**Preconditions:**
+- User is logged in.
+- A known employee ID is available.
+
+**Test Data:** Use a known employee ID.
+
+**Test Steps:**
+1. Navigate to PIM.
+2. Open Employee List.
+3. Enter the employee ID in the Employee Id search field.
+4. Click Search.
+5. Observe the results.
+
+**Expected Result:**
+- The matching employee record should be displayed.
+- The employee ID should match the entered search value.
+
+**Actual Result:** To be updated after execution.  
+**Status:** Not Run
+
+---
+
+## Test Case 6
+
+**Test Case ID:** TC_PIM_006  
+**Requirement ID:** FR-PIM-010  
+**Scenario ID:** TS-PIM-006  
+**Title:** Verify employee search when no matching record exists  
+**Priority:** Medium  
+**Type:** Negative
+
+**Preconditions:**
+- User is logged in.
+- Employee List page is accessible.
+
+**Test Data:** Use a search value that does not match an existing employee.
+
+**Test Steps:**
+1. Navigate to PIM.
+2. Open Employee List.
+3. Enter a non-matching employee name.
+4. Click Search.
+5. Observe the results.
+
+**Expected Result:**
+- No unrelated employee records should be displayed.
+- The application should show an appropriate no-records-found message or empty result.
+
+**Actual Result:** To be updated after execution.  
+**Status:** Not Run
+
+---
+
+## Test Case 7
+
+**Test Case ID:** TC_PIM_007  
+**Requirement ID:** FR-PIM-005  
+**Scenario ID:** TS-PIM-007  
+**Title:** Verify employee details are displayed  
+**Priority:** High  
+**Type:** Functional
+
+**Preconditions:**
+- User is logged in.
+- A known employee record is available.
+
+**Test Steps:**
+1. Navigate to PIM.
+2. Search for a known employee.
+3. Open the matching employee record.
+4. Observe the employee details page.
+
+**Expected Result:**
+- The selected employee details should be displayed.
+- The displayed information should belong to the selected employee.
+
+**Actual Result:** To be updated after execution.  
+**Status:** Not Run
+
+---
+
+## Test Case 8
+
+**Test Case ID:** TC_PIM_008  
+**Requirement ID:** FR-PIM-006  
+**Scenario ID:** TS-PIM-008  
+**Title:** Verify employee information can be updated  
+**Priority:** High  
+**Type:** Positive
+
+**Preconditions:**
+- User is logged in.
+- A test employee created by the tester is available.
+- User has permission to edit employee details.
+
+**Test Data:** Update the Middle Name of the test employee to `QAUpdated`.
+
+**Test Steps:**
+1. Navigate to PIM.
+2. Search for the test employee.
+3. Open the employee details.
+4. Navigate to the editable employee information section.
+5. Update the selected field.
+6. Click Save.
+7. Observe the application response.
+
+**Expected Result:**
+- Employee information should be updated successfully.
+- Appropriate success feedback should be displayed.
+
+**Actual Result:** To be updated after execution.  
+**Status:** Not Run
+
+---
+
+## Test Case 9
+
+**Test Case ID:** TC_PIM_009  
+**Requirement ID:** FR-PIM-007  
+**Scenario ID:** TS-PIM-009  
+**Title:** Verify updated employee information is retained  
+**Priority:** High  
+**Type:** Functional
+
+**Preconditions:**
+- TC_PIM_008 has been executed successfully.
+
+**Test Steps:**
+1. Navigate to PIM.
+2. Search for the updated test employee.
+3. Open the employee details.
+4. Verify the updated field.
+
+**Expected Result:**
+- The updated information should be displayed.
+- The saved value should remain unchanged after reopening the employee record.
+
+**Actual Result:** To be updated after execution.  
+**Status:** Not Run
+
+---
+
+## Test Case 10
+
+**Test Case ID:** TC_PIM_010  
+**Requirement ID:** FR-PIM-009  
+**Scenario ID:** TS-PIM-010  
+**Title:** Verify cancel operation during employee creation  
+**Priority:** Medium  
+**Type:** Functional
+
+**Preconditions:**
+- User is logged in.
+- Add Employee form is open.
+
+**Test Steps:**
+1. Enter synthetic employee details.
+2. Click Cancel instead of Save.
+3. Observe the application response.
+4. Navigate back to Employee List.
+5. Search for the test employee if necessary.
+
+**Expected Result:**
+- Employee creation should be cancelled.
+- The employee record should not be created.
+
+**Actual Result:** To be updated after execution.  
+**Status:** Not Run
+
+---
+
+## Test Case 11
+
+**Test Case ID:** TC_PIM_011  
+**Requirement ID:** FR-PIM-011  
+**Scenario ID:** TS-PIM-011  
+**Title:** Verify employee list pagination  
+**Priority:** Medium  
+**Type:** Functional
+
+**Preconditions:**
+- User is logged in.
+- Employee List contains enough records to display multiple pages.
+
+**Test Steps:**
+1. Navigate to PIM.
+2. Open Employee List.
+3. Observe the pagination controls.
+4. Navigate to the next page.
+5. Observe the employee records.
+
+**Expected Result:**
+- Pagination controls should be displayed when multiple pages are available.
+- The next page should display the corresponding employee records.
+
+**Actual Result:** To be updated after execution.  
+**Status:** Not Run
+
+---
+
+## Test Case 12
+
+**Test Case ID:** TC_PIM_012  
+**Requirement ID:** FR-PIM-012  
+**Scenario ID:** TS-PIM-012  
+**Title:** Verify employee operations based on user permissions  
+**Priority:** High  
+**Type:** Access Control
+
+**Preconditions:**
+- A user account with restricted PIM permissions is available.
+- The account can be used safely in the demo environment.
+
+**Test Steps:**
+1. Log in using the restricted user account.
+2. Navigate to PIM.
+3. Observe the available employee operations.
+4. Attempt an operation that the user is not permitted to perform, if accessible.
+
+**Expected Result:**
+- Restricted operations should not be available to unauthorized users.
+- The application should prevent unauthorized changes.
+
+**Actual Result:** To be updated after execution.  
+**Status:** Not Run
+
+**Execution Note:** If a restricted user account is unavailable, mark the test case as Blocked. Do not change permissions on shared accounts to execute this case.
