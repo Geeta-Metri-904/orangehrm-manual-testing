@@ -19,11 +19,12 @@
 3. Observe the employee list page.
 
 **Expected Result:**
-- Employee List page should be displayed.
+- Employee List page should be displayed successfully.
 - Employee records should be displayed when records are available.
-- Search and available list controls should be visible.
+- Employee Name, Employee ID and other available search fields should be visible.
+- Search, Reset and available list controls should be displayed.
 
-**Actual Result:** Employee List page was displayed successfully. The employee list was accessible  
+**Actual Result:** Employee List page was displayed successfully, and the employee list was accessible.
 **Status:** PASS
 
 ---
@@ -43,9 +44,9 @@
 - Add Employee form is accessible.
 
 **Test Data:**
-- First Name: QA
-- Middle Name: Test
-- Last Name: Employee
+- First Name: Geeta
+- Middle Name: QA
+- Last Name: Tester
 - Employee ID: Use a unique ID if manual entry is supported.
 
 **Test Steps:**
@@ -60,7 +61,7 @@
 - Appropriate success feedback should be displayed.
 - The application should display the newly created employee details or profile.
 
-**Actual Result:** A new employee was created successfully using valid test data. The application accepted the details and completed the employee creation  
+**Actual Result:** Employee "Geeta QA Tester" was created successfully using valid test data. The application accepted the entered details and completed employee creation.
 **Status:** PASS
 
 ---
@@ -86,11 +87,11 @@
 5. If possible, repeat with First Name entered and Last Name empty.
 
 **Expected Result:**
-- The application should prevent employee creation when a mandatory field is empty.
-- Appropriate validation messages should be displayed.
-- An employee record should not be created.
+- The application should prevent employee creation when First Name or Last Name is empty.
+- Appropriate validation messages should be displayed for the missing mandatory fields.
+- The employee record should not be created with incomplete details.
 
-**Actual Result:** The application displayed validation for the missing mandatory field and prevented employee creation with incomplete details..  
+**Actual Result:** The application displayed validation for the missing mandatory field and prevented employee creation with incomplete details.
 **Status:** PASS
 
 ---
@@ -108,7 +109,7 @@
 - User is logged in.
 - At least one known employee record is available.
 
-**Test Data:** Use a known employee name or the employee created in TC_PIM_002.
+**Test Data:** Geeta QA Tester (employee created in TC_PIM_002).
 
 **Test Steps:**
 1. Navigate to PIM.
@@ -118,10 +119,11 @@
 5. Observe the results.
 
 **Expected Result:**
-- Matching employee records should be displayed.
-- The displayed employee information should match the search criteria.
+- The matching employee record should be displayed.
+- The displayed employee name should match Geeta QA Tester.
+- No unrelated employee records should be displayed.
 
-**Actual Result:** Employee search using the employee name returned the matching employee record successfully..  
+**Actual Result:** Employee search using the employee name returned the matching employee record successfully.
 **Status:** PASS
 
 ---
@@ -139,7 +141,7 @@
 - User is logged in.
 - A known employee ID is available.
 
-**Test Data:** Use a known employee ID.
+**Test Data:** Employee ID assigned to Geeta QA Tester during employee creation.
 
 **Test Steps:**
 1. Navigate to PIM.
@@ -150,7 +152,8 @@
 
 **Expected Result:**
 - The matching employee record should be displayed.
-- The employee ID should match the entered search value.
+- The displayed Employee ID should match the entered search value.
+- The employee name should be Geeta QA Tester.
 
 **Actual Result:** Employee search using the employee ID returned the matching employee record successfully.  
 **Status:** PASS
@@ -170,7 +173,7 @@
 - User is logged in.
 - Employee List page is accessible.
 
-**Test Data:** Use a search value that does not match an existing employee.
+**Test Data:** Use a search value that does not match an existing employee i.e NoRecordXYZ
 
 **Test Steps:**
 1. Navigate to PIM.
@@ -180,8 +183,9 @@
 5. Observe the results.
 
 **Expected Result:**
-- No unrelated employee records should be displayed.
+- No matching employee record should be displayed.
 - The application should show an appropriate no-records-found message or empty result.
+- Existing employee records should not be displayed as matching results.
 
 **Actual Result:** The application did not display any unrelated employee records for the non-matching search criteria.  
 **Status:** PASS
@@ -201,6 +205,8 @@
 - User is logged in.
 - A known employee record is available.
 
+**Test Data:** Geeta QA Tester
+
 **Test Steps:**
 1. Navigate to PIM.
 2. Search for a known employee.
@@ -208,8 +214,8 @@
 4. Observe the employee details page.
 
 **Expected Result:**
-- The selected employee details should be displayed.
-- The displayed information should belong to the selected employee.
+- The displayed employee name should match Geeta QA Tester.
+- Employee details should belong to the selected employee.
 
 **Actual Result:** Employee details page opened successfully and displayed the selected employee's information.  
 **Status:** PASS
@@ -230,7 +236,11 @@
 - A test employee created by the tester is available.
 - User has permission to edit employee details.
 
-**Test Data:** Update the Middle Name of the test employee to `QAUpdated`.
+**Test Data:**
+- Employee Name: Geeta QA Tester
+- Field to Update: Middle Name
+- Existing Value: QA
+- New Value: QAUpdated
 
 **Test Steps:**
 1. Navigate to PIM.
@@ -245,7 +255,7 @@
 - Employee information should be updated successfully.
 - Appropriate success feedback should be displayed.
 
-**Actual Result:** Employee information was updated successfully, and the application displayed the updated details after saving  
+**Actual Result:** The Middle Name of employee Geeta QA Tester was updated from QA to QAUpdated successfully. The application displayed the updated information after saving.
 **Status:** PASS
 
 ---
@@ -260,17 +270,20 @@
 **Type:** Functional
 
 **Preconditions:**
+- Employee Geeta QAUpdated Tester is available.
 - TC_PIM_008 has been executed successfully.
 
 **Test Steps:**
 1. Navigate to PIM.
-2. Search for the updated test employee.
+2. Search for Geeta QAUpdated Tester.
 3. Open the employee details.
-4. Verify the updated field.
+4. Verify the updated Middle Name.
+5. Refresh the page.
+6. Verify the Middle Name again.
 
 **Expected Result:**
-- The updated information should be displayed.
-- The saved value should remain unchanged after reopening the employee record.
+- The employee record should display the updated Middle Name as QAUpdated.
+- The updated value should remain unchanged after reopening or refreshing the employee record.
 
 **Actual Result:** Updated employee information was retained and displayed correctly after reopening the employee record.  
 **Status:** PASS
@@ -290,6 +303,11 @@
 - User is logged in.
 - Add Employee form is open.
 
+**Test Data:**
+- First Name: Geeta
+- Middle Name: Cancel
+- Last Name: Test
+
 **Test Steps:**
 1. Enter synthetic employee details.
 2. Click Cancel instead of Save.
@@ -299,7 +317,8 @@
 
 **Expected Result:**
 - Employee creation should be cancelled.
-- The employee record should not be created.
+- No employee record named Geeta Cancel Test should be created.
+- The application should return to the previous page or appropriate screen.
 
 **Actual Result:** Employee creation was cancelled successfully. No new employee record was created.  
 **Status:** PASS
@@ -327,8 +346,8 @@
 5. Observe the employee records.
 
 **Expected Result:**
-- Pagination controls should be displayed when multiple pages are available.
-- The next page should display the corresponding employee records.
+- The employee records displayed on the next page should be different from the previous page, where enough records are available.
+- Pagination should not display duplicate or missing records during navigation.
 
 **Actual Result:** Pagination controls were available and allowed navigation between employee list pages.  
 **Status:** PASS
@@ -358,6 +377,6 @@
 - Restricted operations should not be available to unauthorized users.
 - The application should prevent unauthorized changes.
 
-**Actual Result:** Access restriction could not be verified because a separate restricted user account was not available.  
-**Status:** PASS
+**Actual Result:** Access restriction could not be verified because a separate restricted user account was not available.
+**Status:** BLOCKED
 
