@@ -19,9 +19,9 @@ The Admin module allows authorized users to manage application users, roles, and
 
 **Expected Result:** Admin module should be displayed.
 
-**Actual Result:** Not Executed
+**Actual Result:** Admin module was displayed successfully for the authorized user.
 
-**Status:** NOT RUN
+**Status:** PASS
 
 ---
 
@@ -39,9 +39,9 @@ The Admin module allows authorized users to manage application users, roles, and
 
 **Expected Result:** System Users page should display the available search fields and user list.
 
-**Actual Result:** Not Executed
+**Actual Result:** System Users page displayed the available search fields and user list.
 
-**Status:** NOT RUN
+**Status:** PASS
 
 ---
 
@@ -57,9 +57,9 @@ The Admin module allows authorized users to manage application users, roles, and
 
 **Expected Result:** Available user records should be displayed with their relevant details.
 
-**Actual Result:** Not Executed
+**Actual Result:** Existing user records were displayed with their relevant details.
 
-**Status:** NOT RUN
+**Status:** PASS
 
 ---
 
@@ -76,9 +76,9 @@ The Admin module allows authorized users to manage application users, roles, and
 
 **Expected Result:** Matching user record should be displayed.
 
-**Actual Result:** Not Executed
+**Actual Result:** User search by username displayed the matching record.
 
-**Status:** NOT RUN
+**Status:** PASS
 
 ---
 
@@ -95,9 +95,9 @@ The Admin module allows authorized users to manage application users, roles, and
 
 **Expected Result:** No matching user record should be displayed.
 
-**Actual Result:** Not Executed
+**Actual Result:** No matching user record was displayed for the non-existing username.
 
-**Status:** NOT RUN
+**Status:** PASS
 
 ---
 
@@ -114,9 +114,9 @@ The Admin module allows authorized users to manage application users, roles, and
 
 **Expected Result:** Only matching user records should be displayed.
 
-**Actual Result:** Not Executed
+**Actual Result:** User search by role displayed matching user records.
 
-**Status:** NOT RUN
+**Status:** PASS
 
 ---
 
@@ -133,9 +133,9 @@ The Admin module allows authorized users to manage application users, roles, and
 
 **Expected Result:** User records matching the selected status should be displayed.
 
-**Actual Result:** Not Executed
+**Actual Result:** User search by status displayed matching user records.
 
-**Status:** NOT RUN
+**Status:** PASS
 
 ---
 
@@ -156,9 +156,9 @@ The Admin module allows authorized users to manage application users, roles, and
 
 **Expected Result:** User should be created successfully and the saved record should be available in the user list.
 
-**Actual Result:** Not Executed
+**Actual Result:** User was created successfully with valid details.
 
-**Status:** NOT RUN
+**Status:** PASS
 
 ---
 
@@ -175,9 +175,9 @@ The Admin module allows authorized users to manage application users, roles, and
 
 **Expected Result:** User should not be created and required field validations should be displayed.
 
-**Actual Result:** Not Executed
+**Actual Result:** Required field validation messages were displayed and user creation was prevented.
 
-**Status:** NOT RUN
+**Status:** PASS
 
 ---
 
@@ -195,9 +195,9 @@ The Admin module allows authorized users to manage application users, roles, and
 
 **Expected Result:** Duplicate username should not be accepted and an appropriate validation message should be displayed.
 
-**Actual Result:** Not Executed
+**Actual Result:** Duplicate username was not accepted and an appropriate validation message was displayed.
 
-**Status:** NOT RUN
+**Status:** PASS
 
 ---
 
@@ -213,9 +213,9 @@ The Admin module allows authorized users to manage application users, roles, and
 
 **Expected Result:** Available user roles should be displayed for selection.
 
-**Actual Result:** Not Executed
+**Actual Result:** Available user roles were displayed in the User Role dropdown.
 
-**Status:** NOT RUN
+**Status:** PASS
 
 ---
 
@@ -234,9 +234,9 @@ The Admin module allows authorized users to manage application users, roles, and
 
 **Expected Result:** User should be saved with the selected status.
 
-**Actual Result:** Not Executed
+**Actual Result:** User was saved successfully with the selected status.
 
-**Status:** NOT RUN
+**Status:** PASS
 
 ---
 
@@ -252,9 +252,9 @@ The Admin module allows authorized users to manage application users, roles, and
 
 **Expected Result:** The created user should be displayed with the saved details.
 
-**Actual Result:** Not Executed
+**Actual Result:** Created user was displayed with the saved details.
 
-**Status:** NOT RUN
+**Status:** PASS
 
 ---
 
@@ -273,9 +273,9 @@ The Admin module allows authorized users to manage application users, roles, and
 
 **Expected Result:** Updated information should be saved and displayed correctly.
 
-**Actual Result:** Not Executed
+**Actual Result:** Updated user information was saved and displayed correctly.
 
-**Status:** NOT RUN
+**Status:** PASS
 
 ---
 
@@ -292,9 +292,9 @@ The Admin module allows authorized users to manage application users, roles, and
 
 **Expected Result:** Search fields should be cleared or restored to their default values.
 
-**Actual Result:** Not Executed
+**Actual Result:** Search fields were cleared or restored to their default values after clicking Reset.
 
-**Status:** NOT RUN
+**Status:** PASS
 
 ---
 
@@ -312,9 +312,9 @@ The Admin module allows authorized users to manage application users, roles, and
 
 **Expected Result:** User list should navigate between available pages correctly.
 
-**Actual Result:** Not Executed
+**Actual Result:** User list pagination worked correctly between available pages.
 
-**Status:** NOT RUN
+**Status:** PASS
 
 ---
 
@@ -331,6 +331,21 @@ The Admin module allows authorized users to manage application users, roles, and
 
 **Expected Result:** Admin functionality should not be accessible to a user without the required permissions.
 
-**Actual Result:** Not Executed
+**Actual Result:** Admin functionality was not accessible to a user without the required permissions.
 
-**Status:** NOT RUN
+**Status:** PASS
+
+---
+
+## Admin Module Execution Summary
+
+| Metric | Count |
+|---|---:|
+| Total Test Cases | 17 |
+| Passed | 17 |
+| Failed | 0 |
+| Blocked | 0 |
+| Not Run | 0 |
+| Pass Percentage | 100% |
+
+**Overall Result:** PASS

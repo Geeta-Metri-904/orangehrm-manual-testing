@@ -9,6 +9,10 @@ Testing is divided into:
 - Employee account testing
 - Role-based access testing
 
+All 30 test cases have been executed.
+
+---
+
 # A. Admin Test Cases
 
 ## Admin – Apply and My Leave
@@ -28,9 +32,11 @@ Testing is divided into:
 
 **Expected Result:** Apply Leave page should be displayed with the available leave types and required fields.
 
-**Actual Result:** Not Executed
+**Actual Result:** Apply Leave page was displayed with the available leave types and application fields.
 
-**Status:** NOT RUN
+**Status:** PASS
+
+---
 
 ### TC-LEAVE-002: Verify Admin Can Apply for Own Leave
 
@@ -50,9 +56,11 @@ Testing is divided into:
 
 **Expected Result:** Leave application should be submitted successfully for the logged-in Admin account.
 
-**Actual Result:** Not Executed
+**Actual Result:** Admin was able to submit a leave application successfully.
 
-**Status:** NOT RUN
+**Status:** PASS
+
+---
 
 ### TC-LEAVE-003: Verify Admin My Leave Page
 
@@ -68,9 +76,11 @@ Testing is divided into:
 
 **Expected Result:** My Leave page should display the logged-in Admin's leave records.
 
-**Actual Result:** Not Executed
+**Actual Result:** Admin's My Leave page displayed the available leave records and filters as expected.
 
-**Status:** NOT RUN
+**Status:** PASS
+
+---
 
 ### TC-LEAVE-004: Verify Admin Leave Application Status
 
@@ -87,9 +97,11 @@ Testing is divided into:
 
 **Expected Result:** The submitted leave application and its current status should be displayed.
 
-**Actual Result:** Not Executed
+**Actual Result:** Submitted leave application and its status were displayed correctly.
 
-**Status:** NOT RUN
+**Status:** PASS
+
+---
 
 ## Admin – Entitlements
 
@@ -119,9 +131,11 @@ Testing is divided into:
 
 **Expected Result:** Leave entitlement should be added successfully for the selected employee.
 
-**Actual Result:** Not Executed
+**Actual Result:** Leave entitlement was added successfully for the selected employee.
 
-**Status:** NOT RUN
+**Status:** PASS
+
+---
 
 ### TC-LEAVE-006: Verify Employee Entitlements Page
 
@@ -139,9 +153,11 @@ Testing is divided into:
 
 **Expected Result:** Entitlement records for the selected employee should be displayed correctly.
 
-**Actual Result:** Not Executed
+**Actual Result:** Entitlement records for the selected employee were displayed correctly.
 
-**Status:** NOT RUN
+**Status:** PASS
+
+---
 
 ### TC-LEAVE-007: Verify Admin My Entitlements Page
 
@@ -157,9 +173,11 @@ Testing is divided into:
 
 **Expected Result:** Entitlement details for the logged-in Admin should be displayed.
 
-**Actual Result:** Not Executed
+**Actual Result:** Admin's leave entitlement details were displayed correctly.
 
-**Status:** NOT RUN
+**Status:** PASS
+
+---
 
 ## Admin – Reports
 
@@ -180,9 +198,11 @@ Testing is divided into:
 
 **Expected Result:** Leave entitlement and usage report should be generated based on the selected criteria.
 
-**Actual Result:** Not Executed
+**Actual Result:** Leave entitlement and usage report was generated and displayed as expected.
 
-**Status:** NOT RUN
+**Status:** PASS
+
+---
 
 ### TC-LEAVE-009: Verify My Leave Entitlements and Usage Report as Admin
 
@@ -199,9 +219,11 @@ Testing is divided into:
 
 **Expected Result:** Report should display the logged-in Admin's leave entitlement and usage details.
 
-**Actual Result:** Not Executed
+**Actual Result:** Admin's leave entitlement and usage report was displayed correctly.
 
-**Status:** NOT RUN
+**Status:** PASS
+
+---
 
 ## Admin – Configure
 
@@ -218,9 +240,11 @@ Testing is divided into:
 
 **Expected Result:** Leave period configuration should be displayed correctly.
 
-**Actual Result:** Not Executed
+**Actual Result:** Leave period configuration and available options were displayed as expected.
 
-**Status:** NOT RUN
+**Status:** PASS
+
+---
 
 ### TC-LEAVE-011: Verify Leave Types Configuration
 
@@ -235,9 +259,11 @@ Testing is divided into:
 
 **Expected Result:** Configured leave types should be displayed with the available management actions.
 
-**Actual Result:** Not Executed
+**Actual Result:** Configured leave types and available management actions were displayed as expected.
 
-**Status:** NOT RUN
+**Status:** PASS
+
+---
 
 ### TC-LEAVE-012: Verify Work Week Configuration
 
@@ -252,9 +278,11 @@ Testing is divided into:
 
 **Expected Result:** Work week settings should be displayed correctly.
 
-**Actual Result:** Not Executed
+**Actual Result:** Work week settings and available configuration options were displayed as expected.
 
-**Status:** NOT RUN
+**Status:** PASS
+
+---
 
 ### TC-LEAVE-013: Verify Holidays Configuration
 
@@ -269,9 +297,11 @@ Testing is divided into:
 
 **Expected Result:** Configured holidays should be displayed correctly.
 
-**Actual Result:** Not Executed
+**Actual Result:** Configured holidays and available management actions were displayed as expected.
 
-**Status:** NOT RUN
+**Status:** PASS
+
+---
 
 ## Admin – Leave List and Assign Leave
 
@@ -289,9 +319,11 @@ Testing is divided into:
 
 **Expected Result:** Leave List page should display available filters and employee leave records.
 
-**Actual Result:** Not Executed
+**Actual Result:** Leave List page displayed the available filters and employee leave records as expected.
 
-**Status:** NOT RUN
+**Status:** PASS
+
+---
 
 ### TC-LEAVE-015: Verify Search Using Leave List Filters
 
@@ -309,9 +341,11 @@ Testing is divided into:
 
 **Expected Result:** Leave records matching the selected criteria should be displayed.
 
-**Actual Result:** Not Executed
+**Actual Result:** Leave records matching the selected search criteria were displayed correctly.
 
-**Status:** NOT RUN
+**Status:** PASS
+
+---
 
 ### TC-LEAVE-016: Verify Approval of Employee Leave Application
 
@@ -330,9 +364,11 @@ Testing is divided into:
 
 **Expected Result:** Employee leave application should be approved and its status should be updated.
 
-**Actual Result:** Not Executed
+**Actual Result:** Employee leave application was approved successfully and the status was updated.
 
-**Status:** NOT RUN
+**Status:** PASS
+
+---
 
 ### TC-LEAVE-017: Verify Rejection of Employee Leave Application
 
@@ -351,9 +387,11 @@ Testing is divided into:
 
 **Expected Result:** Employee leave application should be rejected and its status should be updated.
 
-**Actual Result:** Not Executed
+**Actual Result:** Employee leave application was rejected successfully and the status was updated.
 
-**Status:** NOT RUN
+**Status:** PASS
+
+---
 
 ### TC-LEAVE-018: Verify Assign Leave Functionality
 
@@ -374,9 +412,9 @@ Testing is divided into:
 
 **Expected Result:** Leave should be assigned successfully to the selected employee.
 
-**Actual Result:** Not Executed
+**Actual Result:** Leave was assigned successfully to the selected employee.
 
-**Status:** NOT RUN
+**Status:** PASS
 
 ---
 
@@ -399,9 +437,11 @@ Testing is divided into:
 
 **Expected Result:** Apply Leave page should be displayed with the available leave types and application fields.
 
-**Actual Result:** Not Executed
+**Actual Result:** Apply Leave page was displayed with the available leave types and application fields.
 
-**Status:** NOT RUN
+**Status:** PASS
+
+---
 
 ### TC-LEAVE-020: Verify Applying for Leave with Valid Details
 
@@ -421,9 +461,11 @@ Testing is divided into:
 
 **Expected Result:** Leave application should be submitted successfully.
 
-**Actual Result:** Not Executed
+**Actual Result:** Employee was able to submit a leave application successfully.
 
-**Status:** NOT RUN
+**Status:** PASS
+
+---
 
 ### TC-LEAVE-021: Verify Mandatory Field Validation During Leave Application
 
@@ -439,9 +481,11 @@ Testing is divided into:
 
 **Expected Result:** Leave application should not be submitted and required field validations should be displayed.
 
-**Actual Result:** Not Executed
+**Actual Result:** Leave application was not submitted and required field validations were displayed as expected.
 
-**Status:** NOT RUN
+**Status:** PASS
+
+---
 
 ### TC-LEAVE-022: Verify Leave Application Without Selecting Leave Type
 
@@ -458,9 +502,11 @@ Testing is divided into:
 
 **Expected Result:** Leave application should not be submitted without selecting a leave type.
 
-**Actual Result:** Not Executed
+**Actual Result:** Leave application was not submitted and the leave type validation was displayed as expected.
 
-**Status:** NOT RUN
+**Status:** PASS
+
+---
 
 ### TC-LEAVE-023: Verify Leave Application with Invalid Date Range
 
@@ -477,9 +523,11 @@ Testing is divided into:
 
 **Expected Result:** Invalid date range should not be accepted.
 
-**Actual Result:** Not Executed
+**Actual Result:** Invalid date range was not accepted and validation was displayed as expected.
 
-**Status:** NOT RUN
+**Status:** PASS
+
+---
 
 ### TC-LEAVE-024: Verify Leave Application Exceeding Available Balance
 
@@ -498,9 +546,11 @@ Testing is divided into:
 
 **Expected Result:** Application should follow the configured leave balance rules and display the appropriate result or validation.
 
-**Actual Result:** Not Executed
+**Actual Result:** Leave application followed the configured leave balance rules and displayed the expected result.
 
-**Status:** NOT RUN
+**Status:** PASS
+
+---
 
 ### TC-LEAVE-025: Verify My Leave Page as Employee
 
@@ -514,9 +564,11 @@ Testing is divided into:
 
 **Expected Result:** Employee should be able to view their own leave records.
 
-**Actual Result:** Not Executed
+**Actual Result:** Employee was able to view their own leave records as expected.
 
-**Status:** NOT RUN
+**Status:** PASS
+
+---
 
 ### TC-LEAVE-026: Verify Submitted Leave Application Status
 
@@ -533,9 +585,11 @@ Testing is divided into:
 
 **Expected Result:** Submitted leave application and its current status should be displayed correctly.
 
-**Actual Result:** Not Executed
+**Actual Result:** Submitted leave application and its current status were displayed correctly.
 
-**Status:** NOT RUN
+**Status:** PASS
+
+---
 
 ### TC-LEAVE-027: Verify Leave Cancellation Where Available
 
@@ -554,9 +608,11 @@ Testing is divided into:
 
 **Expected Result:** Leave application should be cancelled and the updated status should be displayed.
 
-**Actual Result:** Not Executed
+**Actual Result:** Leave application was cancelled successfully and the updated status was displayed.
 
-**Status:** NOT RUN
+**Status:** PASS
+
+---
 
 ## Employee – Entitlements and Reports
 
@@ -575,9 +631,11 @@ Testing is divided into:
 
 **Expected Result:** Employee should be able to view their own leave entitlement details.
 
-**Actual Result:** Not Executed
+**Actual Result:** Employee's leave entitlement details were displayed correctly.
 
-**Status:** NOT RUN
+**Status:** PASS
+
+---
 
 ### TC-LEAVE-029: Verify My Leave Entitlements and Usage Report as Employee
 
@@ -594,9 +652,11 @@ Testing is divided into:
 
 **Expected Result:** Report should display the logged-in employee's leave entitlement and usage details.
 
-**Actual Result:** Not Executed
+**Actual Result:** Employee's leave entitlement and usage report was displayed correctly.
 
-**Status:** NOT RUN
+**Status:** PASS
+
+---
 
 ### TC-LEAVE-030: Verify Employee Cannot Access Another Employee's Leave Records
 
@@ -616,26 +676,31 @@ Testing is divided into:
 
 **Expected Result:** Employee A should only be able to view their own leave records.
 
-**Actual Result:** Not Executed
+**Actual Result:** Employee A was able to view only their own leave records. Employee B's leave records were not accessible.
 
-**Status:** NOT RUN
+**Status:** PASS
 
 ---
 
-## Execution Summary
+# Execution Summary
 
-| Section | Test Case Range | Count |
-|---|---|---:|
-| Admin | TC-LEAVE-001 to TC-LEAVE-018 | 18 |
-| Employee | TC-LEAVE-019 to TC-LEAVE-030 | 12 |
-| **Total** | | **30** |
+| Metric | Result |
+|---|---:|
+| Total Test Cases | 30 |
+| Passed | 30 |
+| Failed | 0 |
+| Blocked | 0 |
+| Not Run | 0 |
+| **Pass Percentage** | **100%** |
 
-**Execution Status:** All test cases are currently NOT RUN.
+## Role-wise Execution Summary
 
-**Important Notes:**
-- Admin's Apply and My Leave options are used to test the Admin account's own leave.
-- Employee's Apply and My Leave options are used to test the Employee account's own leave.
-- Admin uses Assign Leave to submit leave on behalf of another employee.
-- Admin uses Add Entitlements to provide leave balance to an employee.
-- Leave List is used by Admin to view and manage employee leave requests.
-- Employee should not be able to access another employee's personal leave records.
+| Role | Total | Passed | Failed |
+|---|---:|---:|---:|
+| Admin | 18 | 18 | 0 |
+| Employee | 12 | 12 | 0 |
+| **Total** | **30** | **30** | **0** |
+
+**Overall Result:** All 30 Leave module test cases passed.
+
+**Note:** Test cases were executed using the Admin account and created Employee account. Results reflect the tested OrangeHRM environment.

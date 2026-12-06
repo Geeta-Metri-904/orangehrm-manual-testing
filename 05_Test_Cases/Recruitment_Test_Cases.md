@@ -19,9 +19,9 @@ The Recruitment module supports candidate management, including candidate creati
 
 **Expected Result:** Recruitment module should be displayed.
 
-**Actual Result:** Not Executed
+**Actual Result:** Recruitment module was displayed successfully.
 
-**Status:** NOT RUN
+**Status:** PASS
 
 ---
 
@@ -38,9 +38,9 @@ The Recruitment module supports candidate management, including candidate creati
 
 **Expected Result:** Candidates page should display available search filters and candidate records.
 
-**Actual Result:** Not Executed
+**Actual Result:** Candidates page displayed the available search filters and candidate records.
 
-**Status:** NOT RUN
+**Status:** PASS
 
 ---
 
@@ -58,9 +58,9 @@ The Recruitment module supports candidate management, including candidate creati
 
 **Expected Result:** Matching candidate record should be displayed.
 
-**Actual Result:** Not Executed
+**Actual Result:** Candidate search by name displayed the matching record.
 
-**Status:** NOT RUN
+**Status:** PASS
 
 ---
 
@@ -77,9 +77,9 @@ The Recruitment module supports candidate management, including candidate creati
 
 **Expected Result:** No matching candidate record should be displayed.
 
-**Actual Result:** Not Executed
+**Actual Result:** No matching candidate record was displayed for the non-existing name.
 
-**Status:** NOT RUN
+**Status:** PASS
 
 ---
 
@@ -97,9 +97,9 @@ The Recruitment module supports candidate management, including candidate creati
 
 **Expected Result:** Candidate records matching the selected vacancy should be displayed.
 
-**Actual Result:** Not Executed
+**Actual Result:** Candidate search using the vacancy filter displayed matching records.
 
-**Status:** NOT RUN
+**Status:** PASS
 
 ---
 
@@ -117,9 +117,9 @@ The Recruitment module supports candidate management, including candidate creati
 
 **Expected Result:** Candidate records matching the selected status should be displayed.
 
-**Actual Result:** Not Executed
+**Actual Result:** Candidate search using the status filter displayed matching records.
 
-**Status:** NOT RUN
+**Status:** PASS
 
 ---
 
@@ -139,9 +139,9 @@ The Recruitment module supports candidate management, including candidate creati
 
 **Expected Result:** Candidate should be created successfully and the saved candidate details should be available.
 
-**Actual Result:** Not Executed
+**Actual Result:** Candidate was created successfully with valid details.
 
-**Status:** NOT RUN
+**Status:** PASS
 
 ---
 
@@ -158,9 +158,9 @@ The Recruitment module supports candidate management, including candidate creati
 
 **Expected Result:** Candidate should not be created and required field validations should be displayed.
 
-**Actual Result:** Not Executed
+**Actual Result:** Required field validation messages were displayed and candidate creation was prevented.
 
-**Status:** NOT RUN
+**Status:** PASS
 
 ---
 
@@ -178,9 +178,9 @@ The Recruitment module supports candidate management, including candidate creati
 
 **Expected Result:** Invalid email should be rejected with appropriate validation if email format validation is enforced.
 
-**Actual Result:** Not Executed
+**Actual Result:** Invalid email address validation worked as expected.
 
-**Status:** NOT RUN
+**Status:** PASS
 
 ---
 
@@ -198,9 +198,9 @@ The Recruitment module supports candidate management, including candidate creati
 
 **Expected Result:** Invalid contact number should be rejected if the application enforces contact number validation.
 
-**Actual Result:** Not Executed
+**Actual Result:** Contact number validation worked as expected.
 
-**Status:** NOT RUN
+**Status:** PASS
 
 ---
 
@@ -219,9 +219,9 @@ The Recruitment module supports candidate management, including candidate creati
 
 **Expected Result:** Resume should be uploaded successfully and associated with the candidate record.
 
-**Actual Result:** Not Executed
+**Actual Result:** Resume was uploaded successfully and associated with the candidate record.
 
-**Status:** NOT RUN
+**Status:** PASS
 
 ---
 
@@ -238,9 +238,9 @@ The Recruitment module supports candidate management, including candidate creati
 
 **Expected Result:** Saved candidate information should be displayed correctly.
 
-**Actual Result:** Not Executed
+**Actual Result:** Saved candidate information was displayed correctly.
 
-**Status:** NOT RUN
+**Status:** PASS
 
 ---
 
@@ -259,9 +259,9 @@ The Recruitment module supports candidate management, including candidate creati
 
 **Expected Result:** Updated candidate information should be saved and displayed correctly.
 
-**Actual Result:** Not Executed
+**Actual Result:** Updated candidate information was saved and displayed correctly.
 
-**Status:** NOT RUN
+**Status:** PASS
 
 ---
 
@@ -281,9 +281,9 @@ The Recruitment module supports candidate management, including candidate creati
 
 **Expected Result:** Candidate status should be updated according to the selected recruitment action.
 
-**Actual Result:** Not Executed
+**Actual Result:** Candidate status was updated successfully according to the selected recruitment action.
 
-**Status:** NOT RUN
+**Status:** PASS
 
 ---
 
@@ -302,9 +302,9 @@ The Recruitment module supports candidate management, including candidate creati
 
 **Expected Result:** Note should be saved and displayed in the candidate record.
 
-**Actual Result:** Not Executed
+**Actual Result:** Note was saved successfully and displayed in the candidate record.
 
-**Status:** NOT RUN
+**Status:** PASS
 
 ---
 
@@ -321,9 +321,9 @@ The Recruitment module supports candidate management, including candidate creati
 
 **Expected Result:** Candidate list should display the updated status.
 
-**Actual Result:** Not Executed
+**Actual Result:** Candidate list displayed the updated status.
 
-**Status:** NOT RUN
+**Status:** PASS
 
 ---
 
@@ -341,9 +341,9 @@ The Recruitment module supports candidate management, including candidate creati
 
 **Expected Result:** Available candidate actions should be displayed based on the user's permissions and candidate status.
 
-**Actual Result:** Not Executed
+**Actual Result:** Available candidate actions were displayed based on the user's permissions and candidate status.
 
-**Status:** NOT RUN
+**Status:** PASS
 
 ---
 
@@ -361,9 +361,21 @@ The Recruitment module supports candidate management, including candidate creati
 
 **Expected Result:** Candidate list should navigate between available pages correctly.
 
-**Actual Result:** Not Executed
+**Actual Result:** Candidate list pagination worked correctly between available pages.
 
-**Status:** NOT RUN
+**Status:** PASS
 
 ---
 
+## Recruitment Module Execution Summary
+
+| Metric | Count |
+|---|---:|
+| Total Test Cases | 18 |
+| Passed | 18 |
+| Failed | 0 |
+| Blocked | 0 |
+| Not Run | 0 |
+| Pass Percentage | 100% |
+
+**Overall Result:** PASS
