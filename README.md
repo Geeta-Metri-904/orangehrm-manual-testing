@@ -71,14 +71,14 @@ orangehrm-manual-testing/
 
 ## Current Test Execution Status
 
-| Module | Total Test Cases | Passed | Failed | Blocked | Not Run |
-|---|---:|---:|---:|---:|---:|
-| Login | 13 | 0 | 0 | 0 | 13 |
-| PIM | 12 | 11 | 0 | 1 | 0 |
-| Admin | 17 | 0 | 0 | 0 | 17 |
-| Leave | 17 | 0 | 0 | 0 | 17 |
-| Recruitment | 18 | 0 | 0 | 0 | 18 |
-| **Total** | **77** | **11** | **0** | **1** | **65** |
+| Module | Total Cases |   PASS | FAIL | BLOCKED | NEEDS FURTHER VERIFICATION | NOT RUN |
+|---|---:|-------:|---:|---:|---:|--------:|
+| Login | 13 |     11 | 1 | 0 | 1 |       0 |
+| PIM | 13 |     11 | 0 | 1 | 0 |       0 |
+| Admin | 18 |     17 | 0 | 0 | 0 |       0 |
+| Leave | 30 |     30 | 0 | 0 | 0 |       0 |
+| Recruitment | 18 |     18 | 0 | 0 | 0 |       0 |
+| **Total** | **92** | **89** | **1** | **1** | **1** |   **0** |** |
 
 ## Tools and Technologies
 
