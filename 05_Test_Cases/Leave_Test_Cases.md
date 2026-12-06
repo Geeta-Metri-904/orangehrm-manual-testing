@@ -2,63 +2,377 @@
 
 ## Module Overview
 
-The Leave module supports employee leave applications and leave-related activities such as viewing leave records and managing leave statuses.
+The Leave module supports leave applications, entitlement management, leave approvals, reports, and leave configuration.
 
-## Test Cases
+Testing is divided into:
+- Admin account testing
+- Employee account testing
+- Role-based access testing
 
-### TC-LEAVE-001: Verify Leave Module Access
+# A. Admin Test Cases
 
-**Preconditions:** User is logged in with access to the Leave module.
+## Admin – Apply and My Leave
+
+### TC-LEAVE-001: Verify Apply Leave Page as Admin
+
+**Login as:** Admin
+
+**Navigation:** Leave → Apply
+
+**Preconditions:** Admin account is logged in.
 
 **Steps:**
-1. Log in to OrangeHRM.
-2. Click the Leave menu.
-3. Observe the page.
+1. Navigate to Leave → Apply.
+2. Observe the Apply Leave page.
+3. Check the available leave types and application fields.
 
-**Test Data:** Authorized demo account.
-
-**Expected Result:** Leave module should be displayed.
+**Expected Result:** Apply Leave page should be displayed with the available leave types and required fields.
 
 **Actual Result:** Not Executed
 
 **Status:** NOT RUN
 
----
+### TC-LEAVE-002: Verify Admin Can Apply for Own Leave
 
-### TC-LEAVE-002: Verify Leave List Page
+**Login as:** Admin
 
-**Preconditions:** Leave module is accessible.
+**Navigation:** Leave → Apply
+
+**Preconditions:** Admin has an available leave entitlement.
 
 **Steps:**
-1. Open Leave.
-2. Navigate to Leave List.
-3. Observe the page.
+1. Navigate to Leave → Apply.
+2. Select a leave type.
+3. Enter a valid From Date and To Date.
+4. Add comments if required.
+5. Click Apply.
+6. Observe the confirmation message.
 
-**Test Data:** Not Required.
-
-**Expected Result:** Leave List page should display available search filters and leave records, if any.
+**Expected Result:** Leave application should be submitted successfully for the logged-in Admin account.
 
 **Actual Result:** Not Executed
 
 **Status:** NOT RUN
 
----
+### TC-LEAVE-003: Verify Admin My Leave Page
 
-### TC-LEAVE-003: Verify Applying for Leave with Valid Details
+**Login as:** Admin
 
-**Preconditions:** User is logged in and has access to Apply Leave. A suitable leave type is available.
+**Navigation:** Leave → My Leave
+
+**Preconditions:** Admin account is logged in.
 
 **Steps:**
-1. Open Leave.
-2. Select Apply.
+1. Navigate to Leave → My Leave.
+2. Observe the available filters and leave records.
+
+**Expected Result:** My Leave page should display the logged-in Admin's leave records.
+
+**Actual Result:** Not Executed
+
+**Status:** NOT RUN
+
+### TC-LEAVE-004: Verify Admin Leave Application Status
+
+**Login as:** Admin
+
+**Navigation:** Leave → My Leave
+
+**Preconditions:** Admin has submitted a leave application.
+
+**Steps:**
+1. Navigate to Leave → My Leave.
+2. Search for the submitted leave application.
+3. Observe its status.
+
+**Expected Result:** The submitted leave application and its current status should be displayed.
+
+**Actual Result:** Not Executed
+
+**Status:** NOT RUN
+
+## Admin – Entitlements
+
+### TC-LEAVE-005: Verify Adding Leave Entitlement for an Employee
+
+**Login as:** Admin
+
+**Navigation:** Leave → Entitlements → Add
+
+**Preconditions:**
+- Employee record exists.
+- A leave type is available.
+
+**Steps:**
+1. Navigate to Leave → Entitlements → Add.
+2. Select the employee.
 3. Select a leave type.
-4. Enter a valid From Date and To Date.
-5. Enter comments if required.
-6. Click Apply.
+4. Enter the entitlement amount.
+5. Select the applicable leave period.
+6. Click Save.
+7. Observe the confirmation message.
 
-**Test Data:** Available leave type and valid future date range.
+**Test Data:**
+- Employee: Geeta
+- Leave Type: Annual Leave
+- Entitlement: 10 days
 
-**Expected Result:** Leave application should be submitted successfully if the user meets the application's leave rules.
+**Expected Result:** Leave entitlement should be added successfully for the selected employee.
+
+**Actual Result:** Not Executed
+
+**Status:** NOT RUN
+
+### TC-LEAVE-006: Verify Employee Entitlements Page
+
+**Login as:** Admin
+
+**Navigation:** Leave → Entitlements → Employee
+
+**Preconditions:** Leave entitlement exists for an employee.
+
+**Steps:**
+1. Navigate to Leave → Entitlements → Employee.
+2. Enter the employee details.
+3. Click Search.
+4. Observe the entitlement records.
+
+**Expected Result:** Entitlement records for the selected employee should be displayed correctly.
+
+**Actual Result:** Not Executed
+
+**Status:** NOT RUN
+
+### TC-LEAVE-007: Verify Admin My Entitlements Page
+
+**Login as:** Admin
+
+**Navigation:** Leave → Entitlements → My Entitlements
+
+**Preconditions:** Admin has a leave entitlement.
+
+**Steps:**
+1. Navigate to Leave → Entitlements → My Entitlements.
+2. Observe the entitlement details.
+
+**Expected Result:** Entitlement details for the logged-in Admin should be displayed.
+
+**Actual Result:** Not Executed
+
+**Status:** NOT RUN
+
+## Admin – Reports
+
+### TC-LEAVE-008: Verify Leave Entitlements and Usage Report
+
+**Login as:** Admin
+
+**Navigation:** Leave → Reports → Leave Entitlements and Usage Report
+
+**Preconditions:** Leave entitlement records are available.
+
+**Steps:**
+1. Navigate to Leave → Reports → Leave Entitlements and Usage Report.
+2. Observe the available report filters.
+3. Enter the required search criteria.
+4. Generate the report.
+5. Observe the report results.
+
+**Expected Result:** Leave entitlement and usage report should be generated based on the selected criteria.
+
+**Actual Result:** Not Executed
+
+**Status:** NOT RUN
+
+### TC-LEAVE-009: Verify My Leave Entitlements and Usage Report as Admin
+
+**Login as:** Admin
+
+**Navigation:** Leave → Reports → My Leave Entitlements and Usage Report
+
+**Preconditions:** Admin has leave entitlement or usage records.
+
+**Steps:**
+1. Navigate to Leave → Reports → My Leave Entitlements and Usage Report.
+2. Generate the report.
+3. Observe the displayed details.
+
+**Expected Result:** Report should display the logged-in Admin's leave entitlement and usage details.
+
+**Actual Result:** Not Executed
+
+**Status:** NOT RUN
+
+## Admin – Configure
+
+### TC-LEAVE-010: Verify Leave Period Configuration
+
+**Login as:** Admin
+
+**Navigation:** Leave → Configure → Leave Period
+
+**Steps:**
+1. Navigate to Leave → Configure → Leave Period.
+2. Observe the current leave period settings.
+3. Verify the available configuration options.
+
+**Expected Result:** Leave period configuration should be displayed correctly.
+
+**Actual Result:** Not Executed
+
+**Status:** NOT RUN
+
+### TC-LEAVE-011: Verify Leave Types Configuration
+
+**Login as:** Admin
+
+**Navigation:** Leave → Configure → Leave Types
+
+**Steps:**
+1. Navigate to Leave → Configure → Leave Types.
+2. Observe the available leave types.
+3. Verify the available actions for managing leave types.
+
+**Expected Result:** Configured leave types should be displayed with the available management actions.
+
+**Actual Result:** Not Executed
+
+**Status:** NOT RUN
+
+### TC-LEAVE-012: Verify Work Week Configuration
+
+**Login as:** Admin
+
+**Navigation:** Leave → Configure → Work Week
+
+**Steps:**
+1. Navigate to Leave → Configure → Work Week.
+2. Observe the configured working days.
+3. Verify the available configuration options.
+
+**Expected Result:** Work week settings should be displayed correctly.
+
+**Actual Result:** Not Executed
+
+**Status:** NOT RUN
+
+### TC-LEAVE-013: Verify Holidays Configuration
+
+**Login as:** Admin
+
+**Navigation:** Leave → Configure → Holidays
+
+**Steps:**
+1. Navigate to Leave → Configure → Holidays.
+2. Observe the configured holidays.
+3. Verify the available actions for managing holidays.
+
+**Expected Result:** Configured holidays should be displayed correctly.
+
+**Actual Result:** Not Executed
+
+**Status:** NOT RUN
+
+## Admin – Leave List and Assign Leave
+
+### TC-LEAVE-014: Verify Leave List Page as Admin
+
+**Login as:** Admin
+
+**Navigation:** Leave → Leave List
+
+**Preconditions:** Admin account has access to Leave List.
+
+**Steps:**
+1. Navigate to Leave → Leave List.
+2. Observe the available filters and leave records.
+
+**Expected Result:** Leave List page should display available filters and employee leave records.
+
+**Actual Result:** Not Executed
+
+**Status:** NOT RUN
+
+### TC-LEAVE-015: Verify Search Using Leave List Filters
+
+**Login as:** Admin
+
+**Navigation:** Leave → Leave List
+
+**Preconditions:** Leave records exist.
+
+**Steps:**
+1. Navigate to Leave → Leave List.
+2. Enter employee details or other available search criteria.
+3. Click Search.
+4. Observe the results.
+
+**Expected Result:** Leave records matching the selected criteria should be displayed.
+
+**Actual Result:** Not Executed
+
+**Status:** NOT RUN
+
+### TC-LEAVE-016: Verify Approval of Employee Leave Application
+
+**Login as:** Admin
+
+**Navigation:** Leave → Leave List
+
+**Preconditions:** A pending employee leave application exists.
+
+**Steps:**
+1. Navigate to Leave → Leave List.
+2. Search for the employee's pending leave application.
+3. Select Approve.
+4. Confirm the action if prompted.
+5. Observe the updated status.
+
+**Expected Result:** Employee leave application should be approved and its status should be updated.
+
+**Actual Result:** Not Executed
+
+**Status:** NOT RUN
+
+### TC-LEAVE-017: Verify Rejection of Employee Leave Application
+
+**Login as:** Admin
+
+**Navigation:** Leave → Leave List
+
+**Preconditions:** A pending employee leave application exists.
+
+**Steps:**
+1. Navigate to Leave → Leave List.
+2. Search for the employee's pending leave application.
+3. Select Reject.
+4. Confirm the action if prompted.
+5. Observe the updated status.
+
+**Expected Result:** Employee leave application should be rejected and its status should be updated.
+
+**Actual Result:** Not Executed
+
+**Status:** NOT RUN
+
+### TC-LEAVE-018: Verify Assign Leave Functionality
+
+**Login as:** Admin
+
+**Navigation:** Leave → Assign Leave
+
+**Preconditions:** Employee record and suitable leave type are available.
+
+**Steps:**
+1. Navigate to Leave → Assign Leave.
+2. Select an employee.
+3. Select a leave type.
+4. Enter the leave dates.
+5. Add comments if required.
+6. Click Assign.
+7. Observe the result.
+
+**Expected Result:** Leave should be assigned successfully to the selected employee.
 
 **Actual Result:** Not Executed
 
@@ -66,16 +380,62 @@ The Leave module supports employee leave applications and leave-related activiti
 
 ---
 
-### TC-LEAVE-004: Verify Mandatory Field Validation During Leave Application
+# B. Employee Test Cases
 
-**Preconditions:** Apply Leave page is displayed.
+## Employee – Apply and My Leave
+
+### TC-LEAVE-019: Verify Apply Leave Page as Employee
+
+**Login as:** Employee
+
+**Navigation:** Leave → Apply
+
+**Preconditions:** Employee account is available.
 
 **Steps:**
-1. Leave the required fields empty.
-2. Click Apply.
-3. Observe the validation messages.
+1. Log in using the employee account.
+2. Navigate to Leave → Apply.
+3. Observe the available leave types and application fields.
 
-**Test Data:** Required fields left empty.
+**Expected Result:** Apply Leave page should be displayed with the available leave types and application fields.
+
+**Actual Result:** Not Executed
+
+**Status:** NOT RUN
+
+### TC-LEAVE-020: Verify Applying for Leave with Valid Details
+
+**Login as:** Employee
+
+**Navigation:** Leave → Apply
+
+**Preconditions:** Employee has an available leave entitlement.
+
+**Steps:**
+1. Navigate to Leave → Apply.
+2. Select a leave type.
+3. Enter a valid From Date and To Date.
+4. Add comments if required.
+5. Click Apply.
+6. Observe the confirmation message.
+
+**Expected Result:** Leave application should be submitted successfully.
+
+**Actual Result:** Not Executed
+
+**Status:** NOT RUN
+
+### TC-LEAVE-021: Verify Mandatory Field Validation During Leave Application
+
+**Login as:** Employee
+
+**Navigation:** Leave → Apply
+
+**Steps:**
+1. Navigate to Leave → Apply.
+2. Leave the required fields empty.
+3. Click Apply.
+4. Observe the validation messages.
 
 **Expected Result:** Leave application should not be submitted and required field validations should be displayed.
 
@@ -83,77 +443,58 @@ The Leave module supports employee leave applications and leave-related activiti
 
 **Status:** NOT RUN
 
----
+### TC-LEAVE-022: Verify Leave Application Without Selecting Leave Type
 
-### TC-LEAVE-005: Verify Leave Application Without Selecting Leave Type
+**Login as:** Employee
 
-**Preconditions:** Apply Leave page is displayed.
+**Navigation:** Leave → Apply
 
 **Steps:**
-1. Leave Leave Type unselected.
-2. Enter valid dates.
-3. Click Apply.
+1. Navigate to Leave → Apply.
+2. Leave Leave Type unselected.
+3. Enter valid dates.
+4. Click Apply.
+5. Observe the validation message.
 
-**Test Data:** Valid date range; no leave type selected.
-
-**Expected Result:** Leave application should not be submitted and leave type validation should be displayed.
+**Expected Result:** Leave application should not be submitted without selecting a leave type.
 
 **Actual Result:** Not Executed
 
 **Status:** NOT RUN
 
----
+### TC-LEAVE-023: Verify Leave Application with Invalid Date Range
 
-### TC-LEAVE-006: Verify Leave Application with a Valid Date Range
+**Login as:** Employee
 
-**Preconditions:** Apply Leave page is displayed and a leave type is available.
+**Navigation:** Leave → Apply
 
 **Steps:**
-1. Select a leave type.
-2. Enter a valid start date.
-3. Enter an end date later than or equal to the start date.
-4. Submit the application.
+1. Navigate to Leave → Apply.
+2. Select a leave type.
+3. Enter a From Date later than the To Date.
+4. Click Apply.
+5. Observe the validation message.
 
-**Test Data:** Valid future date range.
-
-**Expected Result:** The selected date range should be accepted if it meets the application's leave rules.
+**Expected Result:** Invalid date range should not be accepted.
 
 **Actual Result:** Not Executed
 
 **Status:** NOT RUN
 
----
+### TC-LEAVE-024: Verify Leave Application Exceeding Available Balance
 
-### TC-LEAVE-007: Verify Leave Application with Start Date Later Than End Date
+**Login as:** Employee
 
-**Preconditions:** Apply Leave page is displayed.
+**Navigation:** Leave → Apply
 
-**Steps:**
-1. Select a leave type.
-2. Enter an end date earlier than the start date.
-3. Submit the application.
-
-**Test Data:** From Date later than To Date.
-
-**Expected Result:** Invalid date range should not be accepted and appropriate validation should be displayed.
-
-**Actual Result:** Not Executed
-
-**Status:** NOT RUN
-
----
-
-### TC-LEAVE-008: Verify Leave Application for Dates Outside Available Balance
-
-**Preconditions:** User has a leave balance lower than the requested leave duration.
+**Preconditions:** Employee has an available leave balance lower than the requested duration.
 
 **Steps:**
-1. Open Apply Leave.
-2. Select a leave type with an available balance.
+1. Navigate to Leave → Apply.
+2. Select a leave type.
 3. Select dates exceeding the available balance.
-4. Submit the application.
-
-**Test Data:** Requested leave duration greater than available balance.
+4. Click Apply.
+5. Observe the result.
 
 **Expected Result:** Application should follow the configured leave balance rules and display the appropriate result or validation.
 
@@ -161,120 +502,55 @@ The Leave module supports employee leave applications and leave-related activiti
 
 **Status:** NOT RUN
 
----
+### TC-LEAVE-025: Verify My Leave Page as Employee
 
-### TC-LEAVE-009: Verify Search Using Leave List Filters
+**Login as:** Employee
 
-**Preconditions:** Leave List page is displayed.
+**Navigation:** Leave → My Leave
 
 **Steps:**
-1. Enter available search criteria.
-2. Click Search.
-3. Observe the results.
+1. Navigate to Leave → My Leave.
+2. Observe the available filters and leave records.
 
-**Test Data:** Available employee, leave type, date, or status filters.
-
-**Expected Result:** Leave records matching the selected search criteria should be displayed.
+**Expected Result:** Employee should be able to view their own leave records.
 
 **Actual Result:** Not Executed
 
 **Status:** NOT RUN
 
----
+### TC-LEAVE-026: Verify Submitted Leave Application Status
 
-### TC-LEAVE-010: Verify Leave Records for a Selected Employee
+**Login as:** Employee
 
-**Preconditions:** Leave records are available for a known employee.
+**Navigation:** Leave → My Leave
 
-**Steps:**
-1. Open Leave List.
-2. Select or enter the employee details in the available filter.
-3. Click Search.
-4. Observe the results.
-
-**Test Data:** Employee with an existing leave record.
-
-**Expected Result:** Leave records for the selected employee should be displayed.
-
-**Actual Result:** Not Executed
-
-**Status:** NOT RUN
-
----
-
-### TC-LEAVE-011: Verify Leave Application Status After Submission
-
-**Preconditions:** A leave application has been submitted successfully.
+**Preconditions:** Employee has submitted a leave application.
 
 **Steps:**
-1. Open the relevant leave list or My Leave page.
+1. Navigate to Leave → My Leave.
 2. Search for the submitted application.
 3. Observe its status.
 
-**Test Data:** Leave application created in TC-LEAVE-003.
-
-**Expected Result:** The application should display the appropriate status based on the application's workflow.
+**Expected Result:** Submitted leave application and its current status should be displayed correctly.
 
 **Actual Result:** Not Executed
 
 **Status:** NOT RUN
 
----
+### TC-LEAVE-027: Verify Leave Cancellation Where Available
 
-### TC-LEAVE-012: Verify Approval of a Pending Leave Application
+**Login as:** Employee
 
-**Preconditions:** A pending leave application exists and the logged-in user has approval permission.
+**Navigation:** Leave → My Leave
 
-**Steps:**
-1. Log in with an authorized approver account.
-2. Open the Leave List.
-3. Search for a pending application.
-4. Select the Approve action.
-5. Observe the result.
-
-**Test Data:** Pending test leave application.
-
-**Expected Result:** Leave application should be approved and its status should be updated accordingly.
-
-**Actual Result:** Not Executed
-
-**Status:** NOT RUN
-
----
-
-### TC-LEAVE-013: Verify Rejection of a Pending Leave Application
-
-**Preconditions:** A pending leave application exists and the logged-in user has approval permission.
+**Preconditions:** An application exists in a status that allows cancellation.
 
 **Steps:**
-1. Log in with an authorized approver account.
-2. Open the Leave List.
-3. Search for a pending application.
-4. Select the Reject action.
-5. Observe the result.
-
-**Test Data:** Pending test leave application.
-
-**Expected Result:** Leave application should be rejected and its status should be updated accordingly.
-
-**Actual Result:** Not Executed
-
-**Status:** NOT RUN
-
----
-
-### TC-LEAVE-014: Verify Leave Cancellation Where Available
-
-**Preconditions:** A leave application exists in a status that allows cancellation.
-
-**Steps:**
-1. Open the relevant leave page.
+1. Navigate to Leave → My Leave.
 2. Search for the test leave application.
-3. Select the Cancel action if available.
+3. Select Cancel if available.
 4. Confirm the action if prompted.
-5. Observe the updated record.
-
-**Test Data:** Test leave application eligible for cancellation.
+5. Observe the updated status.
 
 **Expected Result:** Leave application should be cancelled and the updated status should be displayed.
 
@@ -282,21 +558,63 @@ The Leave module supports employee leave applications and leave-related activiti
 
 **Status:** NOT RUN
 
----
+## Employee – Entitlements and Reports
 
-### TC-LEAVE-015: Verify Leave Balance Display
+### TC-LEAVE-028: Verify My Entitlements Page as Employee
 
-**Preconditions:** User has access to view leave balances.
+**Login as:** Employee
+
+**Navigation:** Leave → Entitlements → My Entitlements
+
+**Preconditions:** Leave entitlement has been added for the employee.
 
 **Steps:**
-1. Open the Leave module.
-2. Navigate to the available leave balance or entitlement view.
-3. Select the relevant employee or leave type if required.
-4. Observe the displayed balance.
+1. Navigate to Leave → Entitlements → My Entitlements.
+2. Observe the entitlement details.
+3. Verify the leave type and entitlement amount.
 
-**Test Data:** Employee with an available leave entitlement.
+**Expected Result:** Employee should be able to view their own leave entitlement details.
 
-**Expected Result:** Leave balance information should be displayed for the selected employee and leave type.
+**Actual Result:** Not Executed
+
+**Status:** NOT RUN
+
+### TC-LEAVE-029: Verify My Leave Entitlements and Usage Report as Employee
+
+**Login as:** Employee
+
+**Navigation:** Leave → Reports → My Leave Entitlements and Usage Report
+
+**Preconditions:** Employee has leave entitlement or usage records.
+
+**Steps:**
+1. Navigate to Leave → Reports → My Leave Entitlements and Usage Report.
+2. Generate the report.
+3. Observe the displayed details.
+
+**Expected Result:** Report should display the logged-in employee's leave entitlement and usage details.
+
+**Actual Result:** Not Executed
+
+**Status:** NOT RUN
+
+### TC-LEAVE-030: Verify Employee Cannot Access Another Employee's Leave Records
+
+**Login as:** Employee A
+
+**Navigation:** Leave → My Leave
+
+**Preconditions:**
+- Employee A and Employee B accounts are available.
+- Employee B has leave records.
+
+**Steps:**
+1. Log in using Employee A's account.
+2. Navigate to Leave → My Leave.
+3. Observe the displayed records.
+4. Check whether Employee B's leave records are accessible.
+
+**Expected Result:** Employee A should only be able to view their own leave records.
 
 **Actual Result:** Not Executed
 
@@ -304,41 +622,20 @@ The Leave module supports employee leave applications and leave-related activiti
 
 ---
 
-### TC-LEAVE-016: Verify Leave Status After Approval or Rejection
+## Execution Summary
 
-**Preconditions:** A test leave application has been approved or rejected.
+| Section | Test Case Range | Count |
+|---|---|---:|
+| Admin | TC-LEAVE-001 to TC-LEAVE-018 | 18 |
+| Employee | TC-LEAVE-019 to TC-LEAVE-030 | 12 |
+| **Total** | | **30** |
 
-**Steps:**
-1. Open the relevant Leave List page.
-2. Search for the test application.
-3. Observe the status.
+**Execution Status:** All test cases are currently NOT RUN.
 
-**Test Data:** Application updated in TC-LEAVE-012 or TC-LEAVE-013.
-
-**Expected Result:** The latest leave status should be displayed correctly.
-
-**Actual Result:** Not Executed
-
-**Status:** NOT RUN
-
----
-
-### TC-LEAVE-017: Verify Leave Actions for a User Without Approval Permission
-
-**Preconditions:** A user account without leave approval permission is available.
-
-**Steps:**
-1. Log in using the restricted account.
-2. Open the Leave module.
-3. Locate a pending leave application if accessible.
-4. Check whether approval or rejection actions are available.
-
-**Test Data:** Restricted user account and pending test application.
-
-**Expected Result:** User should not be able to approve or reject leave applications without the required permission.
-
-**Actual Result:** Not Executed
-
-**Status:** NOT RUN
-
----
+**Important Notes:**
+- Admin's Apply and My Leave options are used to test the Admin account's own leave.
+- Employee's Apply and My Leave options are used to test the Employee account's own leave.
+- Admin uses Assign Leave to submit leave on behalf of another employee.
+- Admin uses Add Entitlements to provide leave balance to an employee.
+- Leave List is used by Admin to view and manage employee leave requests.
+- Employee should not be able to access another employee's personal leave records.
