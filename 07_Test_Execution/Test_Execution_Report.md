@@ -14,14 +14,14 @@ This document tracks the execution status of OrangeHRM manual test cases.
 
 ## 2. Module-wise Execution Summary
 
-| Module | Total Cases | PASS | FAIL | BLOCKED | NEEDS FURTHER VERIFICATION | NOT RUN |
-|---|---:|---:|---:|---:|---:|---:|
-| Login | 13 | 11 | 1 | 0 | 1 | 0 |
-| PIM | 13 | 11 | 0 | 1 | 0 | 1 |
-| Admin | 18 | 17 | 0 | 0 | 0 | 1 |
-| Leave | 30 | 30 | 0 | 0 | 0 | 0 |
-| Recruitment | 18 | 18 | 0 | 0 | 0 | 0 |
-| **Total** | **92** | **87** | **1** | **1** | **1** | **2** |
+| Module | Total Cases |   PASS | FAIL | BLOCKED | NEEDS FURTHER VERIFICATION | NOT RUN |
+|---|---:|-------:|---:|---:|---:|--------:|
+| Login | 13 |     11 | 1 | 0 | 1 |       0 |
+| PIM | 13 |     11 | 0 | 1 | 0 |       0 |
+| Admin | 18 |     17 | 0 | 0 | 0 |       0 |
+| Leave | 30 |     30 | 0 | 0 | 0 |       0 |
+| Recruitment | 18 |     18 | 0 | 0 | 0 |       0 |
+| **Total** | **92** | **89** | **1** | **1** | **1** |   **0** |
 
 ## 3. Login Execution Details
 
@@ -36,11 +36,11 @@ The remaining 11 Login test cases passed.
 
 ## 4. PIM Execution Details
 
-| Test Case ID | Description | Status |
-|---|---|---|
-| TC_PIM_001 to TC_PIM_011 | Employee management and list operations | PASS |
+| Test Case ID | Description | Status  |
+|---|---|---------|
+| TC_PIM_001 to TC_PIM_011 | Employee management and list operations | PASS    |
 | TC_PIM_012 | Verify Employee Operations by Permissions | BLOCKED |
-| TC_PIM_013 | Verify Employee Search with Invalid Input | NOT RUN |
+| TC_PIM_013 | Verify Employee Search with Invalid Input | PASS    |
 
 **Blocked Reason:** Restricted user account was unavailable for permission verification.
 

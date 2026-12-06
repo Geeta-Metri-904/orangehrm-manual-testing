@@ -409,7 +409,7 @@
 - It should not display unrelated employee records.
 - Any applicable validation message or empty result should be displayed.
 
-**Actual Result:** The application handled invalid search input appropriately and not displayed unrelated employee records.
+**Actual Result:** The application handled the invalid search input appropriately and did not display unrelated employee records.
 
 **Status:** PASS
 
@@ -417,14 +417,14 @@
 
 ## PIM Execution Summary
 
-| Metric | Count |
-|---|---:|
-| Total Test Cases | 13 |
-| Passed | 11 |
-| Failed | 0 |
-| Blocked | 1 |
-| Not Run | 1 |
-| **Execution Coverage** | **92.31%** |
-| **Pass Percentage (Executed Cases)** | **91.67%** |
+| Metric |      Count |
+|---|-----------:|
+| Total Test Cases |         13 |
+| Passed |         12 |
+| Failed |          0 |
+| Blocked |          1 |
+| Not Run |          0 |
+| **Execution Coverage** | **92.30%** |
+| **Pass Percentage (Executed Cases)** | **92.30%** |
 
 **Overall Result:** One test case is blocked and one test case is pending execution.

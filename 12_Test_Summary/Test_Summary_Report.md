@@ -26,14 +26,14 @@ The project covers:
 
 The following results reflect the current recorded execution status.
 
-| Module | Total | PASS | FAIL | BLOCKED | NOT RUN |
-|---|---:|---:|---:|---:|---:|
-| Login | 13 | 0 | 0 | 0 | 13 |
-| PIM | 12 | 11 | 0 | 1 | 0 |
-| Admin | 17 | 0 | 0 | 0 | 17 |
-| Leave | 17 | 0 | 0 | 0 | 17 |
-| Recruitment | 18 | 0 | 0 | 0 | 18 |
-| **Total** | **77** | **11** | **0** | **1** | **65** |
+| Module |  Total |   PASS |  FAIL | BLOCKED | NOT RUN | NEEDS FURTHER VERIFICATION |
+|---|-------:|-------:|------:|--------:|--------:|---------------------------:|
+| Login |     13 |     11 |     1 |       0 |       0 |                          1 |
+| PIM |     13 |     11 |     0 |       1 |       0 |                          0 |
+| Admin |     18 |     17 |     0 |       0 |       0 |                          0 |
+| Leave |     30 |     30 |     0 |       0 |       0 |                          0 |
+| Recruitment |     18 |     18 |     0 |       0 |       0 |                          0 |
+| **Total** | **92** | **89** | **1** |   **1** |   **0** |                      **1** |
 
 ## 4. PIM Testing Summary
 

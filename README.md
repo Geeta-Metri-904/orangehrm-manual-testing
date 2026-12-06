@@ -80,8 +80,6 @@ orangehrm-manual-testing/
 | Recruitment | 18 | 0 | 0 | 0 | 18 |
 | **Total** | **77** | **11** | **0** | **1** | **65** |
 
-These are the currently recorded results. Execution of the remaining modules is pending.
-
 ## Tools and Technologies
 
 - OrangeHRM Open Source Demo

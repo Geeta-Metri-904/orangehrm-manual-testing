@@ -40,21 +40,22 @@ Existing PIM requirements are maintained in this project.
 
 ## 4. Admin Module
 
-| Requirement ID | Functional Requirement |
-|---|---|
-| FR-ADMIN-001 | The application should provide access to the Admin module for authorized users. |
-| FR-ADMIN-002 | The application should display the available system users. |
-| FR-ADMIN-003 | The application should support user search by username. |
+| Requirement ID | Functional Requirement                                                            |
+|---|-----------------------------------------------------------------------------------|
+| FR-ADMIN-001 | The application should provide access to the Admin module for authorized users.   |
+| FR-ADMIN-002 | The application should display the available system users.                        |
+| FR-ADMIN-003 | The application should support user search by username.                           |
 | FR-ADMIN-004 | The application should support user filtering by role and status where available. |
-| FR-ADMIN-005 | The application should allow authorized users to create application users. |
-| FR-ADMIN-006 | The application should validate mandatory fields during user creation. |
-| FR-ADMIN-007 | The application should prevent duplicate usernames. |
-| FR-ADMIN-008 | The application should provide available user roles and statuses. |
-| FR-ADMIN-009 | The application should display saved user details. |
-| FR-ADMIN-010 | The application should allow authorized users to update user information. |
-| FR-ADMIN-011 | The application should support resetting user search filters. |
-| FR-ADMIN-012 | The application should support pagination in the user list. |
-| FR-ADMIN-013 | The application should restrict user management actions based on permissions. |
+| FR-ADMIN-005 | The application should allow authorized users to create application users.        |
+| FR-ADMIN-006 | The application should validate mandatory fields during user creation.            |
+| FR-ADMIN-007 | The application should prevent duplicate usernames.                               |
+| FR-ADMIN-008 | The application should provide available user roles and statuses.                 |
+| FR-ADMIN-009 | The application should display saved user details.                                |
+| FR-ADMIN-010 | The application should allow authorized users to update user information.         |
+| FR-ADMIN-011 | The application should support resetting user search filters.                     |
+| FR-ADMIN-012 | The application should support pagination in the user list.                       |
+| FR-ADMIN-013 | The application should restrict user management actions based on permissions.     |
+| FR-ADMIN-014 | Changing an existing user's status.                                               |
 
 ## 5. Leave Module
 

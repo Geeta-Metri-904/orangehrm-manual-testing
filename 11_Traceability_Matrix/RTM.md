@@ -22,37 +22,38 @@ It helps track test coverage and identify requirements that do not have correspo
 ## 3. PIM Module
 
 | Requirement ID | Scenario ID | Test Case ID | Execution Status |
-|---|---|---|---|
-| FR-PIM-001 | TS-PIM-001 | TC_PIM_001 | PASS |
-| FR-PIM-002 | TS-PIM-002 | TC_PIM_002 | PASS |
-| FR-PIM-003 | TS-PIM-003 | TC_PIM_003 | PASS |
-| FR-PIM-004 | TS-PIM-004, TS-PIM-005 | TC_PIM_004, TC_PIM_005 | PASS |
-| FR-PIM-005 | TS-PIM-007 | TC_PIM_007 | PASS |
-| FR-PIM-006 | TS-PIM-008 | TC_PIM_008 | PASS |
-| FR-PIM-007 | TS-PIM-009 | TC_PIM_009 | PASS |
-| FR-PIM-008 | TS-PIM-013 | TC_PIM_013 | NOT RUN |
-| FR-PIM-009 | TS-PIM-010 | TC_PIM_010 | PASS |
-| FR-PIM-010 | TS-PIM-006 | TC_PIM_006 | PASS |
-| FR-PIM-011 | TS-PIM-011 | TC_PIM_011 | PASS |
-| FR-PIM-012 | TS-PIM-012 | TC_PIM_012 | BLOCKED |
+|---|---|---|------------------|
+| FR-PIM-001 | TS-PIM-001 | TC_PIM_001 | PASS             |
+| FR-PIM-002 | TS-PIM-002 | TC_PIM_002 | PASS             |
+| FR-PIM-003 | TS-PIM-003 | TC_PIM_003 | PASS             |
+| FR-PIM-004 | TS-PIM-004, TS-PIM-005 | TC_PIM_004, TC_PIM_005 | PASS             |
+| FR-PIM-005 | TS-PIM-007 | TC_PIM_007 | PASS             |
+| FR-PIM-006 | TS-PIM-008 | TC_PIM_008 | PASS             |
+| FR-PIM-007 | TS-PIM-009 | TC_PIM_009 | PASS             |
+| FR-PIM-008 | TS-PIM-013 | TC_PIM_013 | PASS             |
+| FR-PIM-009 | TS-PIM-010 | TC_PIM_010 | PASS             |
+| FR-PIM-010 | TS-PIM-006 | TC_PIM_006 | PASS             |
+| FR-PIM-011 | TS-PIM-011 | TC_PIM_011 | PASS             |
+| FR-PIM-012 | TS-PIM-012 | TC_PIM_012 | BLOCKED          |
 
 ## 4. Admin Module
 
 | Requirement ID | Scenario ID | Test Case ID | Coverage |
-|---|---|---|---|
-| FR-ADMIN-001 | TS-ADMIN-001 | TC-ADMIN-001 | Covered |
-| FR-ADMIN-002 | TS-ADMIN-002, TS-ADMIN-003 | TC-ADMIN-002, TC-ADMIN-003 | Covered |
-| FR-ADMIN-003 | TS-ADMIN-004, TS-ADMIN-005 | TC-ADMIN-004, TC-ADMIN-005 | Covered |
-| FR-ADMIN-004 | TS-ADMIN-006, TS-ADMIN-007 | TC-ADMIN-006, TC-ADMIN-007 | Covered |
-| FR-ADMIN-005 | TS-ADMIN-008 | TC-ADMIN-008 | Covered |
-| FR-ADMIN-006 | TS-ADMIN-009 | TC-ADMIN-009 | Covered |
-| FR-ADMIN-007 | TS-ADMIN-010 | TC-ADMIN-010 | Covered |
-| FR-ADMIN-008 | TS-ADMIN-011, TS-ADMIN-012 | TC-ADMIN-011, TC-ADMIN-012 | Covered |
-| FR-ADMIN-009 | TS-ADMIN-013 | TC-ADMIN-013 | Covered |
-| FR-ADMIN-010 | TS-ADMIN-014, TS-ADMIN-015 | TC-ADMIN-014, TC-ADMIN-018 | Covered |
-| FR-ADMIN-011 | TS-ADMIN-016 | TC-ADMIN-015 | Covered |
-| FR-ADMIN-012 | TS-ADMIN-017 | TC-ADMIN-016 | Covered |
-| FR-ADMIN-013 | TS-ADMIN-018 | TC-ADMIN-017 | Covered |
+|----------------|---|---|---|
+| FR-ADMIN-001   | TS-ADMIN-001 | TC-ADMIN-001 | Covered |
+| FR-ADMIN-002   | TS-ADMIN-002, TS-ADMIN-003 | TC-ADMIN-002, TC-ADMIN-003 | Covered |
+| FR-ADMIN-003   | TS-ADMIN-004, TS-ADMIN-005 | TC-ADMIN-004, TC-ADMIN-005 | Covered |
+| FR-ADMIN-004   | TS-ADMIN-006, TS-ADMIN-007 | TC-ADMIN-006, TC-ADMIN-007 | Covered |
+| FR-ADMIN-005   | TS-ADMIN-008 | TC-ADMIN-008 | Covered |
+| FR-ADMIN-006   | TS-ADMIN-009 | TC-ADMIN-009 | Covered |
+| FR-ADMIN-007   | TS-ADMIN-010 | TC-ADMIN-010 | Covered |
+| FR-ADMIN-008   | TS-ADMIN-011, TS-ADMIN-012 | TC-ADMIN-011, TC-ADMIN-012 | Covered |
+| FR-ADMIN-009   | TS-ADMIN-013 | TC-ADMIN-013 | Covered |
+| FR-ADMIN-010   | TS-ADMIN-014, TS-ADMIN-015 | TC-ADMIN-014, TC-ADMIN-018 | Covered |
+| FR-ADMIN-011   | TS-ADMIN-016 | TC-ADMIN-015 | Covered |
+| FR-ADMIN-012   | TS-ADMIN-017 | TC-ADMIN-016 | Covered |
+| FR-ADMIN-013   | TS-ADMIN-018 | TC-ADMIN-017 | Covered |
+| FR-ADMIN-014   | TS-ADMIN-015 | TC-ADMIN-018 | Covered |
 
 ## 5. Leave Module
 

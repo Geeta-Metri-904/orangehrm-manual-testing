@@ -8,7 +8,7 @@ The Login module allows users to access OrangeHRM using valid login credentials.
 
 **Demo Credentials:**
 - Username: `Admin`
-- Password: `admin123`
+- Password: Refer to the official public demo credentials
 
 ## 2. Test Cases
 
@@ -42,7 +42,7 @@ The Login module allows users to access OrangeHRM using valid login credentials.
 
 **Test Data:**
 - Username: `Admin`
-- Password: `admin123`
+- Password: Refer to the official public demo credentials
 
 **Expected Result:** User should be logged in successfully and the Dashboard should be displayed.
 
@@ -63,7 +63,7 @@ The Login module allows users to access OrangeHRM using valid login credentials.
 
 **Test Data:**
 - Username: `Geeta`
-- Password: `admin123`
+- Password: Refer to the official public demo credentials
 
 **Expected Result:** Login should fail and an appropriate error message should be displayed.
 
@@ -126,7 +126,7 @@ The Login module allows users to access OrangeHRM using valid login credentials.
 
 **Test Data:**
 - Username: Empty
-- Password: `admin123`
+- Password: Refer to the official public demo credentials
 
 **Expected Result:** Login should not proceed and required-field validation should be displayed for Username.
 
@@ -206,7 +206,7 @@ The Login module allows users to access OrangeHRM using valid login credentials.
 
 **Test Data:**
 - Username: `Admin`
-- Password: `admin123`
+- Password: Refer to the official public demo credentials
 
 **Expected Result:** Login should be triggered and the user should be logged in successfully.
 
@@ -226,7 +226,7 @@ The Login module allows users to access OrangeHRM using valid login credentials.
 3. Submit the password reset request.
 4. Observe the displayed message.
 
-**Test Data:** Username: `Admin`.
+**Test Data:** Username: `Geeta`.
 
 **Expected Result:** The application should process the password reset request and display the appropriate confirmation message.
 
@@ -280,11 +280,11 @@ The Login module allows users to access OrangeHRM using valid login credentials.
 
 ## 3. Execution Summary
 
-| Status | Count |
-|---|---:|
-| PASS | 10 |
-| FAIL | 1 |
-| BLOCKED | 0 |
-| NEEDS FURTHER VERIFICATION | 1 |
-| NOT RUN | 0 |
-| **Total** | **12** |
+| Status |  Count |
+|---|-------:|
+| PASS |     11 |
+| FAIL |      1 |
+| BLOCKED |      0 |
+| NEEDS FURTHER VERIFICATION |      1 |
+| NOT RUN |      0 |
+| **Total** | **13** |
