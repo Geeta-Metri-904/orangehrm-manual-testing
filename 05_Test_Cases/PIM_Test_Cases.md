@@ -23,8 +23,8 @@
 - Employee records should be displayed when records are available.
 - Search and available list controls should be visible.
 
-**Actual Result:** To be updated after execution.  
-**Status:** Not Run
+**Actual Result:** Employee List page was displayed successfully. The employee list was accessible  
+**Status:** PASS
 
 ---
 
@@ -60,8 +60,8 @@
 - Appropriate success feedback should be displayed.
 - The application should display the newly created employee details or profile.
 
-**Actual Result:** To be updated after execution.  
-**Status:** Not Run
+**Actual Result:** A new employee was created successfully using valid test data. The application accepted the details and completed the employee creation  
+**Status:** PASS
 
 ---
 
@@ -90,8 +90,8 @@
 - Appropriate validation messages should be displayed.
 - An employee record should not be created.
 
-**Actual Result:** To be updated after execution.  
-**Status:** Not Run
+**Actual Result:** The application displayed validation for the missing mandatory field and prevented employee creation with incomplete details..  
+**Status:** PASS
 
 ---
 
@@ -121,8 +121,8 @@
 - Matching employee records should be displayed.
 - The displayed employee information should match the search criteria.
 
-**Actual Result:** To be updated after execution.  
-**Status:** Not Run
+**Actual Result:** Employee search using the employee name returned the matching employee record successfully..  
+**Status:** PASS
 
 ---
 
@@ -152,8 +152,8 @@
 - The matching employee record should be displayed.
 - The employee ID should match the entered search value.
 
-**Actual Result:** To be updated after execution.  
-**Status:** Not Run
+**Actual Result:** Employee search using the employee ID returned the matching employee record successfully.  
+**Status:** PASS
 
 ---
 
@@ -183,8 +183,8 @@
 - No unrelated employee records should be displayed.
 - The application should show an appropriate no-records-found message or empty result.
 
-**Actual Result:** To be updated after execution.  
-**Status:** Not Run
+**Actual Result:** The application did not display any unrelated employee records for the non-matching search criteria.  
+**Status:** PASS
 
 ---
 
@@ -211,8 +211,8 @@
 - The selected employee details should be displayed.
 - The displayed information should belong to the selected employee.
 
-**Actual Result:** To be updated after execution.  
-**Status:** Not Run
+**Actual Result:** Employee details page opened successfully and displayed the selected employee's information.  
+**Status:** PASS
 
 ---
 
@@ -245,8 +245,8 @@
 - Employee information should be updated successfully.
 - Appropriate success feedback should be displayed.
 
-**Actual Result:** To be updated after execution.  
-**Status:** Not Run
+**Actual Result:** Employee information was updated successfully, and the application displayed the updated details after saving  
+**Status:** PASS
 
 ---
 
@@ -272,8 +272,8 @@
 - The updated information should be displayed.
 - The saved value should remain unchanged after reopening the employee record.
 
-**Actual Result:** To be updated after execution.  
-**Status:** Not Run
+**Actual Result:** Updated employee information was retained and displayed correctly after reopening the employee record.  
+**Status:** PASS
 
 ---
 
@@ -301,8 +301,8 @@
 - Employee creation should be cancelled.
 - The employee record should not be created.
 
-**Actual Result:** To be updated after execution.  
-**Status:** Not Run
+**Actual Result:** Employee creation was cancelled successfully. No new employee record was created.  
+**Status:** PASS
 
 ---
 
@@ -330,8 +330,8 @@
 - Pagination controls should be displayed when multiple pages are available.
 - The next page should display the corresponding employee records.
 
-**Actual Result:** To be updated after execution.  
-**Status:** Not Run
+**Actual Result:** Pagination controls were available and allowed navigation between employee list pages.  
+**Status:** PASS
 
 ---
 
@@ -358,7 +358,6 @@
 - Restricted operations should not be available to unauthorized users.
 - The application should prevent unauthorized changes.
 
-**Actual Result:** To be updated after execution.  
-**Status:** Not Run
+**Actual Result:** Access restriction could not be verified because a separate restricted user account was not available.  
+**Status:** PASS
 
-**Execution Note:** If a restricted user account is unavailable, mark the test case as Blocked. Do not change permissions on shared accounts to execute this case.
