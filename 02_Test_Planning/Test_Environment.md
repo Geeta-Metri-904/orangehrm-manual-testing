@@ -2,9 +2,9 @@
 
 ## 1. Environment Overview
 
-Testing will be performed using the publicly available OrangeHRM Open Source Demo application.
+Testing was performed using the publicly available OrangeHRM Open Source Demo application.
 
-The environment details will be maintained to ensure that test execution can be understood and reproduced.
+The environment details are documented to provide context for the test execution results and their limitations.
 
 ## 2. Application Details
 
@@ -14,7 +14,7 @@ The environment details will be maintained to ensure that test execution can be 
 | Application Type | Web Application |
 | Application URL | https://opensource-demo.orangehrmlive.com/ |
 | Environment | Public Demo |
-| Application Version | Public demo version; exact version not confirmed |
+| Application Version | Exact version not confirmed |
 | Testing Type | Manual Testing |
 
 ## 3. Hardware and Software Details
@@ -23,33 +23,33 @@ The environment details will be maintained to ensure that test execution can be 
 |---|---|
 | Operating System | Windows |
 | Browser | Google Chrome |
-| Browser Version | Record the installed version during testing |
+| Browser Version | Not recorded |
 | Device | Desktop / Laptop |
 | Network | Internet connection |
 | Testing Tool | Web Browser |
 
 ## 4. Test Access
 
-- Access the application through the public demo URL.
-- Use the login credentials provided by the OrangeHRM demo.
-- Verify that the required module is accessible before starting execution.
-- Use available roles and permissions for role-based testing.
+- The application was accessed through the public demo URL.
+- Login credentials provided by the OrangeHRM demo were used.
+- Module access was checked before executing the relevant test cases.
+- Available application roles and permissions were used for role-related testing.
 
-**Note:** Credentials will not be stored in this repository.
+**Note:** Login credentials were not stored in this repository.
 
 ## 5. Test Data Environment
 
-- Use synthetic employee, user, leave, and candidate details.
-- Prefer unique names and identifiers when creating records.
-- Maintain test data in `06_Test_Data/Test_Data.md`.
-- Avoid using personal or confidential information.
-- Do not modify or delete existing shared demo records unless they were created specifically for the test.
+- Synthetic employee, user, leave, and candidate details were used.
+- Unique names and identifiers were used when creating records.
+- Test data was documented in `06_Test_Data/Test_Data.md`.
+- Personal and confidential information was avoided.
+- Existing shared demo records were not intentionally modified unless required by a test scenario.
 
 ## 6. Browser and Compatibility Testing
 
-The primary browser for this project is Google Chrome.
+Google Chrome was used as the primary browser.
 
-Basic UI checks may include:
+The following basic UI checks were included:
 
 - Page loading and navigation
 - Field visibility and usability
@@ -58,26 +58,36 @@ Basic UI checks may include:
 - Display of validation messages
 - Layout consistency
 
-Cross-browser testing may be considered if additional browsers are available.
+Cross-browser compatibility testing was not included in the completed project.
 
 ## 7. Environment Limitations
 
-- The public demo environment may be unavailable temporarily.
-- Demo data may be reset periodically.
-- Other users may modify shared records.
-- Some user roles and permissions may not be available.
-- Application features may change without notice.
-- Exact application version information may not be available.
+The following limitations applied to the test environment:
 
-## 8. Environment Readiness Checklist
+- The public demo environment could become temporarily unavailable.
+- Demo data could be reset periodically.
+- Other users could modify shared records.
+- Some user roles and permissions were not available.
+- Application features could change without notice.
+- Exact application and browser version details were not recorded.
+- Restricted-account access was unavailable for the PIM permission test case.
 
-| Check | Status |
+## 8. Environment Readiness Summary
+
+| Check | Result |
 |---|---|
-| Application URL is accessible | To Verify |
-| Login is successful | To Verify |
-| Required module is accessible | To Verify |
-| Test data is available | To Verify |
-| Browser is working | To Verify |
-| Screenshots can be captured | To Verify |
+| Application URL accessibility | Verified during test execution |
+| Login access | Verified |
+| Required module access | Verified for the modules tested |
+| Test data availability | Synthetic test data prepared and used |
+| Browser availability | Google Chrome used |
+| Evidence capture | Relevant screenshots documented |
+| Restricted PIM account access | Not available |
 
-Environment readiness should be verified before starting each testing session.
+## 9. Environment Conclusion
+
+The public OrangeHRM demo environment was used to execute the planned manual test cases.
+
+The environment supported testing of the selected modules. However, restricted user access and the limitations of a shared public demo affected some scenarios.
+
+These limitations were considered while recording the final test execution results.

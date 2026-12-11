@@ -8,32 +8,39 @@ The Leave module supports employee leave applications, leave records, entitlemen
 
 | Scenario ID | Test Scenario | Expected Result |
 |---|---|---|
-| TS-LEAVE-001 | Verify that the Leave module is accessible to an authorized user | Leave module should be displayed |
-| TS-LEAVE-002 | Verify the Leave List page | Leave records and available filters should be displayed |
-| TS-LEAVE-003 | Verify applying for leave with valid details | Leave application should be submitted successfully |
-| TS-LEAVE-004 | Verify leave application with mandatory fields left empty | Required field validations should be displayed |
-| TS-LEAVE-005 | Verify leave application without selecting a leave type | Required field validation should be displayed |
-| TS-LEAVE-006 | Verify leave application using a valid date range | Selected leave dates should be accepted |
-| TS-LEAVE-007 | Verify leave application with an invalid date range | Invalid date selection should be prevented or appropriate validation should be displayed |
-| TS-LEAVE-008 | Verify leave application with a start date later than the end date | Application should not be submitted with an invalid date range |
-| TS-LEAVE-009 | Verify leave application with a date range exceeding the available leave balance | Application should follow the configured leave balance rules |
-| TS-LEAVE-010 | Verify leave records using available search filters | Matching leave records should be displayed |
-| TS-LEAVE-011 | Verify leave records for a selected employee | Records for the selected employee should be displayed |
-| TS-LEAVE-012 | Verify leave application status after submission | Appropriate application status should be displayed |
-| TS-LEAVE-013 | Verify approval of a pending leave application | Leave status should be updated to the approved state |
-| TS-LEAVE-014 | Verify rejection of a pending leave application | Leave status should be updated to the rejected state |
-| TS-LEAVE-015 | Verify leave cancellation where the action is available | Leave application should be cancelled successfully |
-| TS-LEAVE-016 | Verify leave balance information | Available leave balance should be displayed correctly |
-| TS-LEAVE-017 | Verify leave records after status changes | Updated leave status should be reflected in the leave records |
-| TS-LEAVE-018 | Verify leave actions for users without required permissions | Restricted actions should not be available or should be denied |
-| TS-LEAVE-019 | Verify adding leave entitlement for an employee | Leave entitlement should be added successfully |
-| TS-LEAVE-020 | Verify viewing leave entitlements for a selected employee | Selected employee's entitlement details should be displayed |
-| TS-LEAVE-021 | Verify viewing leave entitlements for the logged-in user | Logged-in user's entitlement details should be displayed |
-| TS-LEAVE-022 | Verify generating leave entitlement and usage reports | Reports should display details based on the selected report criteria |
-| TS-LEAVE-023 | Verify Leave Period configuration | Leave period configuration details should be displayed |
-| TS-LEAVE-024 | Verify Leave Types configuration | Configured leave types and available actions should be displayed |
-| TS-LEAVE-025 | Verify Work Week configuration | Configured working days and available options should be displayed |
-| TS-LEAVE-026 | Verify Holidays configuration | Configured holidays and available actions should be displayed |
-| TS-LEAVE-027 | Verify assigning leave to an employee | Leave should be assigned successfully to the selected employee |
-| TS-LEAVE-028 | Verify My Leave page for Admin and Employee | Logged-in user's leave records should be displayed |
+| TS-LEAVE-001 | Verify Apply Leave page access as Admin | Apply Leave page should be displayed |
+| TS-LEAVE-002 | Verify Admin can apply for own leave | Leave application should be submitted successfully |
+| TS-LEAVE-003 | Verify Admin My Leave page | Admin's own leave records should be displayed |
+| TS-LEAVE-004 | Verify Admin leave application status | Current leave application status should be displayed correctly |
+| TS-LEAVE-005 | Verify adding leave entitlement for an employee | Leave entitlement should be added successfully |
+| TS-LEAVE-006 | Verify Employee Entitlements page | Selected employee's leave entitlement details should be displayed |
+| TS-LEAVE-007 | Verify Admin My Entitlements page | Admin's own leave entitlement details should be displayed |
+| TS-LEAVE-008 | Verify leave entitlement and usage report | Report should display details based on the selected employee and criteria |
+| TS-LEAVE-009 | Verify My Leave Entitlements and Usage Report as Admin | Admin's leave entitlement and usage details should be displayed |
+| TS-LEAVE-010 | Verify Leave Period configuration | Leave period configuration details should be displayed |
+| TS-LEAVE-011 | Verify Leave Types configuration | Configured leave types and available management options should be displayed |
+| TS-LEAVE-012 | Verify Work Week configuration | Configured working days and available options should be displayed |
+| TS-LEAVE-013 | Verify Holidays configuration | Configured holidays and available management options should be displayed |
+| TS-LEAVE-014 | Verify Leave List page as Admin | Leave List page should display available filters and employee leave records |
+| TS-LEAVE-015 | Verify search using Leave List filters | Leave records matching the selected criteria should be displayed |
+| TS-LEAVE-016 | Verify approval of employee leave application | Leave application should be approved and its status should be updated |
+| TS-LEAVE-017 | Verify rejection of employee leave application | Leave application should be rejected and its status should be updated |
+| TS-LEAVE-018 | Verify Assign Leave functionality | Leave should be assigned successfully to the selected employee |
+| TS-LEAVE-019 | Verify Apply Leave page access as Employee | Apply Leave page should be displayed with available leave types and application fields |
+| TS-LEAVE-020 | Verify applying for leave with valid details | Leave application should be submitted successfully |
+| TS-LEAVE-021 | Verify mandatory field validation during leave application | Required field validations should be displayed and submission should be prevented |
+| TS-LEAVE-022 | Verify leave application without selecting a leave type | Leave application should not be submitted without selecting a leave type |
+| TS-LEAVE-023 | Verify leave application with an invalid date range | Invalid date range should not be accepted |
+| TS-LEAVE-024 | Verify leave application exceeding available balance | Application should follow the configured leave balance rules |
+| TS-LEAVE-025 | Verify My Leave page as Employee | Employee's own leave records should be displayed |
+| TS-LEAVE-026 | Verify submitted leave application status | Submitted leave application and its current status should be displayed correctly |
+| TS-LEAVE-027 | Verify leave cancellation where available | Leave application should be cancelled and the updated status should be displayed |
+| TS-LEAVE-028 | Verify My Entitlements page as Employee | Employee's own leave entitlement details should be displayed |
+| TS-LEAVE-029 | Verify My Leave Entitlements and Usage Report as Employee | Logged-in employee's leave entitlement and usage details should be displayed |
+| TS-LEAVE-030 | Verify Employee cannot access another employee's leave records | Employee should only be able to view their own leave records |
 
+## Scenario Coverage
+
+The scenarios cover Admin and Employee leave workflows, including leave application, leave approval and rejection, leave cancellation, leave entitlement management, reports, configuration, and employee-level access restrictions.
+
+Detailed test cases are maintained in `05_Test_Cases/Leave_Test_Cases.md`.

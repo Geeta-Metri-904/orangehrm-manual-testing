@@ -43,7 +43,7 @@ This project demonstrates practical QA skills in the following areas:
 
 ## 4. Project Deliverables
 
-The following deliverables will be maintained:
+The following deliverables are maintained:
 
 | Deliverable | Purpose |
 |---|---|

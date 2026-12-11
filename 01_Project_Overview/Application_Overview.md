@@ -51,7 +51,7 @@ The availability of user roles and permissions depends on the accounts provided 
 
 ## 5. Testing Activities
 
-The application will be evaluated through the following manual testing activities:
+The application was evaluated through the following manual testing activities:
 
 - Functional Testing
 - Positive and Negative Testing

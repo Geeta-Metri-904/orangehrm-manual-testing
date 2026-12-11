@@ -172,7 +172,7 @@ The following activities are not included in this manual testing project:
 
 ## 9. Exit Criteria
 
-- All planned test cases are executed, or their final status is documented as Pass, Fail, Blocked, or Requires Further Verification.
+- All planned test cases are executed, or their final status is documented as Pass, Fail, Blocked.
 - Actual results and execution statuses are documented.
 - Identified defects are recorded with supporting details.
 - Failed, blocked, and pending verification cases are clearly identified.

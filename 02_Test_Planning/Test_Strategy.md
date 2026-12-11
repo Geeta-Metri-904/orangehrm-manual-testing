@@ -2,110 +2,112 @@
 
 ## 1. Introduction
 
-This document describes the overall testing strategy for the OrangeHRM manual testing project.
+This document describes the testing strategy followed for the OrangeHRM manual testing project.
 
-The strategy defines the testing types, coverage, execution approach, and defect reporting process used to validate the application's important HR workflows.
+The strategy covers the testing types, module-wise approach, test design techniques, execution process, and defect reporting followed during the project.
 
 ## 2. Testing Types
 
-The following testing types will be performed:
+The following testing types were included:
 
 | Testing Type | Description |
 |---|---|
-| Functional Testing | Verify that application features work according to expected behavior |
-| Positive Testing | Verify functionality using valid inputs |
-| Negative Testing | Verify behavior using invalid or missing inputs |
-| UI Testing | Verify page elements, labels, buttons, fields, and navigation |
-| Integration Testing | Verify workflows involving multiple related modules |
-| End-to-End Testing | Validate complete user workflows across the application |
-| Exploratory Testing | Explore application behavior without depending only on predefined test cases |
-| Regression Testing | Verify that existing functionality continues to work after changes |
+| Functional Testing | Verified that application features worked according to expected behavior |
+| Positive Testing | Verified functionality using valid inputs |
+| Negative Testing | Checked behavior using invalid or missing inputs |
+| UI Testing | Checked page elements, labels, buttons, fields, and navigation |
+| End-to-End Testing | Validated complete user workflows across the application |
+| Exploratory Testing | Explored application behavior beyond predefined test cases |
+| Regression Testing | Re-tested important workflows to identify unexpected behavior |
 
 ## 3. Module-wise Testing Strategy
 
 ### Login
 
-- Verify login with valid credentials.
-- Verify login with invalid credentials.
-- Check mandatory field validations.
-- Verify logout functionality.
-- Verify navigation after successful login.
+- Verified login with valid credentials.
+- Checked login behavior with invalid credentials.
+- Verified mandatory field validations.
+- Tested logout functionality.
+- Checked navigation after successful login.
+- Checked browser navigation after logout.
 
 ### PIM
 
-- Verify employee listing and employee details.
-- Create employees using valid and invalid inputs.
-- Verify mandatory field validations.
-- Search employees using name and employee ID.
-- Update employee information.
-- Verify updated information is retained.
-- Check pagination and available employee actions.
-- Verify access restrictions where suitable test accounts are available.
+- Verified employee listing and employee details.
+- Created employees using valid and invalid inputs.
+- Checked mandatory field validations.
+- Searched employees using name and employee ID.
+- Updated employee information.
+- Verified whether updated information was retained.
+- Checked pagination and available employee actions.
+- Evaluated access restrictions where suitable test accounts were available.
 
 ### Admin
 
-- Verify user listing and search functionality.
-- Create users with valid details.
-- Verify mandatory field validations.
-- Check available user roles and statuses.
-- Verify user details and update functionality.
-- Verify role-based access where suitable accounts are available.
+- Verified user listing and search functionality.
+- Created users with valid details.
+- Checked mandatory field validations.
+- Verified available user roles and statuses.
+- Tested user details and update functionality.
+- Checked available role-related functionality.
 
 ### Leave
 
-- Verify leave application functionality.
-- Check leave type and date selection.
-- Verify leave list and application status.
-- Check leave approval or rejection workflows where access is available.
-- Verify leave balance information where applicable.
+- Verified leave application functionality.
+- Checked leave type and date selection.
+- Verified leave list and application status.
+- Checked leave approval or rejection workflows where access was available.
+- Verified leave balance information where applicable.
 
 ### Recruitment
 
-- Verify candidate listing and search.
-- Add candidates with valid details.
-- Check mandatory field validations.
-- Verify candidate details and updates.
-- Check recruitment status changes and available actions.
+- Verified candidate listing and search.
+- Added candidates with valid details.
+- Checked mandatory field validations.
+- Verified candidate details and updates.
+- Checked recruitment status changes and available actions.
 
 ## 4. Test Design Techniques
 
-The following test design techniques will be used where applicable:
+The following test design techniques were used where applicable:
 
-1. **Equivalence Partitioning:** Divide input data into valid and invalid groups.
-2. **Boundary Value Analysis:** Verify minimum, maximum, and boundary input values.
-3. **Decision Table Testing:** Validate combinations of conditions and expected outcomes.
-4. **State Transition Testing:** Verify application behavior when a record changes from one status to another.
-5. **Use Case Testing:** Validate complete user workflows.
-6. **Error Guessing:** Explore areas where defects are more likely based on application behavior.
+1. **Equivalence Partitioning:** Grouped input data into valid and invalid categories.
+2. **Boundary Value Analysis:** Checked minimum, maximum, and boundary input values.
+3. **Decision Table Testing:** Evaluated combinations of conditions and expected outcomes.
+4. **State Transition Testing:** Checked application behavior when a record changed from one status to another.
+5. **Use Case Testing:** Validated complete user workflows.
+6. **Error Guessing:** Explored areas where defects were more likely based on application behavior.
 
 ## 5. Test Execution Approach
 
-- Review the functionality before preparing test cases.
-- Prepare test scenarios for each module.
-- Create detailed test cases with preconditions, steps, and expected results.
-- Prepare the required test data.
-- Execute test cases against the application.
-- Record actual results and execution status.
-- Capture screenshots for important execution results.
-- Report reproducible defects.
-- Re-test fixes when available.
-- Perform regression testing on impacted functionality.
+The following execution process was followed:
+
+1. Reviewed the application functionality.
+2. Prepared test scenarios for the selected modules.
+3. Created detailed test cases with preconditions, steps, and expected results.
+4. Prepared synthetic test data.
+5. Executed test cases against the application.
+6. Recorded actual results and execution status.
+7. Captured screenshots for relevant execution results.
+8. Documented reproducible issues.
+9. Recorded blocked and further-verification cases.
+10. Performed regression testing on selected workflows.
 
 ## 6. Defect Management Strategy
 
-Defects identified during testing will be documented with clear reproduction steps and supporting evidence.
+Issues identified during testing were documented with clear reproduction steps and supporting evidence.
 
-Severity will indicate the impact of the defect on application functionality.
+- **Severity** indicated the impact of the issue on application functionality.
+- **Priority** indicated how urgently the issue should be addressed.
+- **Defect Status** represented the issue's tracking state.
 
-Priority will indicate how urgently the defect should be addressed.
+Issues were documented only when there was a clear observation or sufficient supporting information.
 
-Defect status will be updated based on the observed testing lifecycle.
-
-No defect will be reported without a reproducible observation or sufficient supporting details.
+Cases that could not be completed because of access limitations were marked as BLOCKED. Cases requiring additional validation were marked as NEEDS FURTHER VERIFICATION.
 
 ## 7. Regression Testing Strategy
 
-Regression testing will focus on important application workflows, including:
+Regression testing focused on important application workflows, including:
 
 - Login and logout
 - Employee creation and update
@@ -114,25 +116,27 @@ Regression testing will focus on important application workflows, including:
 - Leave application and status updates
 - Candidate creation and updates
 
-The regression suite will be maintained in `10_Regression_Testing/Regression_Suite.md`.
+The regression suite is maintained in `10_Regression_Testing/Regression_Suite.md`.
 
 ## 8. Test Completion
 
-Testing completion will be evaluated based on:
+Project completion was evaluated based on:
 
 - Planned test coverage
-- Test execution status
-- Defects identified
+- Test execution results
+- Issues identified
 - Blocked test cases
-- Outstanding limitations
-- Regression results
+- Cases requiring further verification
+- Not-run test cases
+- Documented testing limitations
 
-The final testing outcome will be documented in the Test Summary Report.
+The final testing outcome is documented in the Test Summary Report.
 
 ## 9. Assumptions and Limitations
 
-- Testing will be performed on the publicly available OrangeHRM demo.
-- Application features may vary based on available demo access.
-- Some role-based scenarios may require additional user accounts.
-- Shared demo data may change or reset.
-- Performance, security, and API testing are outside the scope of this project.
+- Testing was performed on the publicly available OrangeHRM demo.
+- Application features depended on the available demo access.
+- Some role-based scenarios required additional user accounts.
+- Shared demo data could change or reset.
+- Application behavior could change without notice.
+- Performance, security, and API testing were outside the scope of this project.

@@ -2,15 +2,15 @@
 
 ## 1. Project Overview
 
-This project focuses on end-to-end manual testing of the OrangeHRM application. The objective is to validate important HR workflows, identify defects, and document testing activities using standard QA practices.
+This project involved end-to-end manual testing of the OrangeHRM application. The objective was to validate important HR workflows, identify defects, and document testing activities using standard QA practices.
 
 | Item | Details |
 |---|---|
 | Application | OrangeHRM Open Source Demo |
 | Application URL | https://opensource-demo.orangehrmlive.com/ |
 | Testing Type | Manual Testing |
-| Testing Approach | End-to-End Testing |
-| Project Status | In Progress |
+| Testing Approach | Functional and End-to-End Testing |
+| Project Status | Completed |
 
 ## 2. Testing Objectives
 
@@ -18,8 +18,8 @@ This project focuses on end-to-end manual testing of the OrangeHRM application. 
 - Validate important end-to-end HR workflows.
 - Verify positive and negative scenarios.
 - Check field validations and error messages.
-- Verify data creation, update, search, and deletion where applicable.
-- Identify and document reproducible defects.
+- Verify data creation, update, search, and other available operations.
+- Identify and document reproducible issues.
 - Perform regression testing on important workflows.
 - Maintain test cases, test data, execution results, and traceability.
 
@@ -27,7 +27,7 @@ This project focuses on end-to-end manual testing of the OrangeHRM application. 
 
 ### In Scope
 
-The following modules are planned for testing:
+The following modules were covered during testing:
 
 | Module | Testing Coverage |
 |---|---|
@@ -37,7 +37,7 @@ The following modules are planned for testing:
 | Leave | Leave application, leave list, leave status, leave balance |
 | Recruitment | Candidate creation, candidate search, candidate details, recruitment status |
 
-Additional exploratory testing may be performed on Dashboard, Time, and My Info modules depending on application access.
+Exploratory testing was also performed on Dashboard, Time, and My Info based on available application access.
 
 ### Out of Scope
 
@@ -50,19 +50,19 @@ Additional exploratory testing may be performed on Dashboard, Time, and My Info 
 
 ## 4. Testing Approach
 
-The following testing activities will be performed:
+The following testing activities were performed:
 
-1. **Functional Testing:** Verify that application features work as expected.
-2. **Positive Testing:** Verify application behavior with valid inputs.
-3. **Negative Testing:** Verify application behavior with invalid, missing, or unexpected inputs.
-4. **UI Testing:** Check page layouts, labels, buttons, fields, and navigation.
-5. **Integration Testing:** Verify workflows involving multiple related application features.
-6. **Exploratory Testing:** Explore application behavior beyond documented test cases.
-7. **Regression Testing:** Re-test important functionality after changes or fixes.
+1. **Functional Testing:** Verified that application features worked according to expected behavior.
+2. **Positive Testing:** Verified functionality using valid inputs.
+3. **Negative Testing:** Checked application behavior using invalid, missing, or unexpected inputs.
+4. **UI Testing:** Checked page layouts, labels, buttons, fields, and navigation.
+5. **End-to-End Testing:** Validated complete user workflows across related application features.
+6. **Exploratory Testing:** Explored application behavior beyond documented test cases.
+7. **Regression Testing:** Re-tested important functionality to check for unexpected behavior.
 
 ## 5. Test Environment
 
-Testing will be performed using the publicly available OrangeHRM demo application.
+Testing was performed using the publicly available OrangeHRM demo application.
 
 | Item | Details |
 |---|---|
@@ -77,7 +77,7 @@ Detailed environment information is maintained in `Test_Environment.md`.
 
 ## 6. Test Data
 
-Test data will be prepared based on the functionality being tested.
+Synthetic test data was prepared and used based on the functionality being tested.
 
 Examples include:
 
@@ -88,32 +88,33 @@ Examples include:
 - Candidate information
 - Invalid and boundary-value inputs
 
-Test data will be documented in `06_Test_Data/Test_Data.md`.
+Test data is documented in `06_Test_Data/Test_Data.md`.
 
 ## 7. Entry Criteria
 
-Testing can begin when:
+The following conditions were considered before test execution:
 
-- The application is accessible.
-- Required login access is available.
-- The functionality under test is available.
-- Relevant test scenarios and test cases are prepared.
-- Required test data is available.
+- The application was accessible.
+- Required login access was available.
+- The functionality under test was available.
+- Relevant test scenarios and test cases were prepared.
+- Required test data was available.
 
 ## 8. Exit Criteria
 
-Testing for a module can be considered complete when:
+Testing was considered complete when:
 
-- Planned test cases have been executed or their status is documented.
-- Actual results are recorded.
-- Failed test cases have defect reports where applicable.
-- Blocked and not-executed test cases are clearly identified.
-- Important defects and limitations are documented.
-- Test execution results are summarized.
+- Planned test cases were executed or their final status was documented.
+- Actual results were recorded.
+- Failed test cases and identified issues were documented.
+- Blocked test cases were clearly identified with their limitations.
+- Test cases requiring further verification were recorded.
+- Not-run test cases were identified.
+- Test execution results were summarized.
 
-## 9. Defect Reporting
+## 9. Defect and Issue Reporting
 
-Reproducible issues identified during testing will be documented with:
+Issues identified during testing were documented with relevant details, including:
 
 - Defect ID
 - Defect title
@@ -127,9 +128,13 @@ Reproducible issues identified during testing will be documented with:
 - Screenshots or supporting evidence
 - Defect status
 
-Defects will be maintained under `08_Bug_Reports/`.
+Defect reports are maintained under `08_Bug_Reports/`.
+
+Failed cases, blocked scenarios, and cases requiring further verification were tracked separately through their execution status and supporting notes.
 
 ## 10. Test Deliverables
+
+The project deliverables include:
 
 - Project Overview
 - Test Plan
@@ -152,14 +157,15 @@ Defects will be maintained under `08_Bug_Reports/`.
 
 | Status | Meaning |
 |---|---|
-| PASS | Actual result matches expected result |
-| FAIL | Actual result does not match expected result |
-| BLOCKED | Testing cannot be completed due to an access or environment limitation |
-| NOT RUN | Test case has not been executed |
-| NOT APPLICABLE | Test case does not apply to the available functionality |
+| PASS | Actual result matched the expected result |
+| FAIL | Actual result did not match the expected result |
+| BLOCKED | Testing could not be completed due to an access or environment limitation |
+| NEEDS FURTHER VERIFICATION | The observed behavior requires additional validation before a final conclusion |
+| NOT RUN | Test case was not executed |
+| NOT APPLICABLE | Test case did not apply to the available functionality |
 
-## 12. Project Status
+## 12. Project Completion
 
-The project is currently in progress. Test planning, test design, execution, and reporting documents will be updated as testing progresses.
+The planned manual testing activities were completed and the execution results were documented.
 
-Final test results will reflect actual execution activities.
+The final results include passed, failed, blocked, not-run, and further-verification cases. Identified issues and testing limitations were recorded in the relevant project documents.
