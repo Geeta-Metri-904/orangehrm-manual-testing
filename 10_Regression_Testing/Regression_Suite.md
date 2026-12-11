@@ -2,11 +2,11 @@
 
 ## 1. Introduction
 
-This document identifies important test cases to be considered during regression testing of the OrangeHRM application.
+This document contains the regression test cases selected for the OrangeHRM application.
 
-Regression testing helps verify that existing functionality continues to work after application changes or fixes.
+The regression suite covers important workflows across Login, PIM, Admin, Leave, and Recruitment modules to verify that existing functionality continues to work after application changes.
 
-## 2. Regression Test Selection
+## 2. Selected Regression Test Cases
 
 The following test cases are selected for the initial regression suite.
 

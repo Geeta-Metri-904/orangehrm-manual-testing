@@ -4,7 +4,7 @@
 
 This folder contains screenshots and supporting evidence captured during manual testing of the OrangeHRM application.
 
-Evidence is organized module-wise to make test execution results easier to review.
+Evidence is organized module-wise and linked to the corresponding test cases or defect reports.
 
 ## 2. Evidence Structure
 
@@ -41,4 +41,6 @@ Examples:
 
 ## 5. Evidence Status
 
-Evidence will be added as test execution progresses.
+Screenshots captured during test execution are organized by module and linked to the relevant test cases or defect reports.
+
+Only actual screenshots are included as supporting evidence.

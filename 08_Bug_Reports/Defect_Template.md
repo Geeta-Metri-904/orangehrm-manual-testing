@@ -12,6 +12,7 @@
 - **Environment:** 
 - **Browser:** 
 - **Application URL:** 
+- **Reported Date:**
 
 ## Description
 

@@ -193,4 +193,4 @@ The selected testing scope was evaluated based on the availability of documented
 - Supporting evidence where applicable
 - Documented defects and environment limitations, if identified
 
-Actual test coverage and execution status will be reflected in the Requirements Traceability Matrix and Test Summary Report.
+Actual test coverage and execution status are reflected in the Requirements Traceability Matrix and Test Summary Report.

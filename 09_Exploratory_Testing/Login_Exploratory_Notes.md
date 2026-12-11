@@ -7,6 +7,8 @@
 - **Application URL:** https://opensource-demo.orangehrmlive.com/web/index.php/auth/login
 - **Testing Type:** Exploratory Testing
 - **Focus Area:** Login page usability, validation and navigation
+- **Session ID:** ET-001
+- **Session Status:** Completed
 
 ## Observations
 

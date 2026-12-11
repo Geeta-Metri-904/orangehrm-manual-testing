@@ -106,6 +106,7 @@ The requirements were identified based on the functionality available in the pub
 | FR-REC-013 | The application should allow users to add notes to candidate records where available. |
 | FR-REC-014 | The application should display the updated candidate status. |
 | FR-REC-015 | The application should support candidate list pagination. |
+| FR-REC-016 | The application should display available candidate actions based on user permissions and candidate status. |
 
 ## 7. Requirement Coverage Notes
 

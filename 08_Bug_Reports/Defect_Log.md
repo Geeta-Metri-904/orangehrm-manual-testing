@@ -10,7 +10,9 @@ Detailed defect reports are tracked through GitHub Issues. Each defect is assign
 
 | Defect ID | Module | Defect Title | Severity | Priority | Status | Test Case | GitHub Issue |
 |---|---|---|---|---|---|---|--|
-| BUG-LOGIN-001 | Login | Password reset request fails to send reset link | TBD | TBD | Open – needs confirmation | TC-LOGIN-011 | https://github.com/Geeta-Metri-904/orangehrm-manual-testing/issues/1 |
+| BUG-LOGIN-001 | Login | Password reset request fails to send reset link | TBD | TBD | Open | TC-LOGIN-011 | https://github.com/Geeta-Metri-904/orangehrm-manual-testing/issues/1 |
+
+**Note:** The password reset failure was observed in the public demo environment. The cause has not yet been confirmed. The issue remains open for investigation.
 
 ## Defect Status Definitions
 

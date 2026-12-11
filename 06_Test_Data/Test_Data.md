@@ -10,9 +10,9 @@ Only synthetic test data should be used.
 
 | Data ID | Username | Password | Purpose |
 |---|---|---|---|
-| TD-LOGIN-001 | Valid demo username | Valid demo password | Valid login |
-| TD-LOGIN-002 | InvalidUser123 | Invalid password | Invalid username |
-| TD-LOGIN-003 | Valid demo username | InvalidPassword123 | Invalid password |
+| TD-LOGIN-001 | Admin | Official demo password | Valid login |
+| TD-LOGIN-002 | Geeta | Official demo password | Invalid username |
+| TD-LOGIN-003 | Admin | InvalidPassword123 | Invalid password |
 | TD-LOGIN-004 | Empty | Empty | Mandatory validation |
 
 **Note:** Use credentials supplied by the public demo. Do not commit passwords or credentials to GitHub.
@@ -26,8 +26,6 @@ Only synthetic test data should be used.
 | TD-PIM-003 | NoRecordXYZ | Search with no matching employee |
 | TD-PIM-004 | QAUpdated | Employee update |
 | TD-PIM-005 | Geeta Cancel Test | Cancel employee creation |
-
-Existing PIM test cases should continue using their recorded test data. Update this table if the actual values differ.
 
 ## 4. Admin Test Data
 
