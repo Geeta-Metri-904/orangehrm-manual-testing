@@ -10,7 +10,7 @@ The project demonstrates practical QA activities, including test planning, requi
 **Application URL:** https://opensource-demo.orangehrmlive.com/  
 **Testing Type:** Manual Testing  
 **Testing Approach:** End-to-End Product Testing  
-**Project Status:** In Progress
+**Project Status:** Completed
 
 ## Modules Covered
 
