@@ -142,15 +142,15 @@ The following activities are not included in this manual testing project:
 
 ## 6. Testing Environment and Limitations
 
-- Testing will be performed using the public OrangeHRM demo application.
-- Only functionality available through the demo account will be tested.
-- Role-based scenarios will depend on available user accounts and permissions.
-- Shared demo records will not be modified or deleted unless created specifically for testing.
-- Application data may be changed or reset by other demo users.
-- Some functionality may be restricted by the demo environment.
-- Email-related functionality may depend on the demo application's configuration.
-- Any unavailable functionality or access limitation will be documented.
-- Test results will reflect the behavior observed during actual execution.
+- Testing was performed using the public OrangeHRM demo application.
+- Only functionality available through the demo account was tested.
+- Role-based scenarios depended on available user accounts and permissions.
+- Shared demo records were not intentionally modified or deleted unless required for testing.
+- Application data could be changed or reset by other demo users.
+- Some functionality was restricted by the demo environment.
+- Email-related functionality depended on the demo application's configuration.
+- Unavailable functionality and access limitations were documented.
+- Test results reflected the behavior observed during actual execution.
 
 ## 7. Scope Prioritization
 
@@ -172,16 +172,19 @@ The following activities are not included in this manual testing project:
 
 ## 9. Exit Criteria
 
-- All planned test cases are executed, or their final status is documented as Pass, Fail, Blocked.
-- Actual results and execution statuses are documented.
-- Identified defects are recorded with supporting details.
-- Failed, blocked, and pending verification cases are clearly identified.
-- Test execution results are reviewed.
-- The Test Summary Report is prepared.
+Testing was considered complete when:
+
+- Planned test cases were executed, or their final status was documented.
+- Actual results and execution statuses were recorded.
+- Identified defects were documented with supporting details.
+- Failed, blocked, and further-verification cases were clearly identified.
+- Not-run test cases were documented.
+- Test execution results were reviewed.
+- The Test Summary Report was prepared.
 
 ## 10. Scope Completion
 
-The selected testing scope will be considered covered when the relevant functionality has:
+The selected testing scope was evaluated based on the availability of documented requirements, test scenarios, detailed test cases, execution results, supporting evidence, and documented defects or environment limitations.
 
 - Documented requirements
 - Prepared test scenarios

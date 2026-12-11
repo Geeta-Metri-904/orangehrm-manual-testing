@@ -178,7 +178,7 @@ The Recruitment module supports candidate management, including candidate creati
 
 **Expected Result:** Invalid email should be rejected with appropriate validation if email format validation is enforced.
 
-**Actual Result:** Invalid email address validation worked as expected.
+**Actual Result:** Invalid email address i.e Expected format: admin@example.com validation worked as expected.
 
 **Status:** PASS
 

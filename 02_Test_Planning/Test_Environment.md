@@ -20,11 +20,11 @@ The environment details are documented to provide context for the test execution
 ## 3. Hardware and Software Details
 
 | Item | Details |
-|---|---|
+|---|--|
 | Operating System | Windows |
 | Browser | Google Chrome |
-| Browser Version | Not recorded |
-| Device | Desktop / Laptop |
+| Browser Version | 158.0.8127.108 (Official Build) (64-bit) |
+| Device |  Laptop |
 | Network | Internet connection |
 | Testing Tool | Web Browser |
 

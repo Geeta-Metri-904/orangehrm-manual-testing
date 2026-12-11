@@ -2,7 +2,7 @@
 
 ## 1. Project Purpose
 
-The purpose of this project is to perform end-to-end manual testing of the OrangeHRM application and demonstrate practical knowledge of software testing activities.
+The purpose of this project was to perform end-to-end manual testing of the OrangeHRM application and demonstrate practical knowledge of software testing activities.
 
 The project focuses on validating important HR workflows, identifying application issues, and maintaining testing documentation throughout the testing process.
 
@@ -66,16 +66,16 @@ The following deliverables are maintained:
 | Test Summary Report | Summarizes testing results |
 | Test Evidence | Stores screenshots and supporting evidence |
 
-## 5. Project Completion Goals
+## 5. Project Completion
 
-The project will be considered complete when:
+The project was completed with the following activities documented:
 
-- Planned module requirements and test scenarios are documented.
-- Detailed test cases are prepared for the selected scope.
-- Test execution results are recorded accurately.
-- Identified defects are documented with supporting evidence.
-- Exploratory and regression testing activities are recorded.
-- Requirements are mapped to test cases.
-- Final test results and limitations are summarized.
+- Requirements and test scenarios for the selected modules.
+- Detailed test cases for the selected functionality.
+- Test execution results and actual observations.
+- Identified defects and supporting evidence.
+- Exploratory and regression testing activities.
+- Requirements mapping to test cases.
+- Final test results and testing limitations.
 
-Only activities actually performed will be reported as completed.
+The final project documentation reflects the actual testing activities performed and their outcomes.

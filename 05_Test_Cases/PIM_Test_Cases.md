@@ -285,7 +285,7 @@
 - The employee record should display the updated Middle Name as QAUpdated.
 - The updated value should remain unchanged after reopening or refreshing the employee record.
 
-**Actual Result:** Updated employee information was retained and displayed correctly after reopening the employee record.  
+**Actual Result:** Updated employee information was retained and displayed correctly after reopening or refreshing the employee record.  
 **Status:** PASS
 
 ---
@@ -425,6 +425,6 @@
 | Blocked |          1 |
 | Not Run |          0 |
 | **Execution Coverage** | **92.30%** |
-| **Pass Percentage (Executed Cases)** | **92.30%** |
+| **Pass Percentage (Executed Cases)** |   **100%** |
 
-**Overall Result:** One test case is blocked and one test case is pending execution.
+Overall Result: 12 test cases passed and 1 test case was blocked due to the unavailability of a restricted user account.

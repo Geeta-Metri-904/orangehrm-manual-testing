@@ -27,15 +27,15 @@ This project involved end-to-end manual testing of the OrangeHRM application. Th
 
 ### In Scope
 
-The following modules were covered during testing:
+The following modules and functionality were covered:
 
 | Module | Testing Coverage |
 |---|---|
-| Login | Valid login, invalid login, mandatory field validation, logout |
-| PIM | Employee list, employee creation, search, employee details, update, pagination, permissions |
-| Admin | User management, user creation, search, roles and permissions |
-| Leave | Leave application, leave list, leave status, leave balance |
-| Recruitment | Candidate creation, candidate search, candidate details, recruitment status |
+| Login | Login validation, password masking, Forgot Password, logout, and session handling |
+| PIM | Employee listing, creation, search, details, updates, pagination, and permissions |
+| Admin | User listing, search, creation, validation, roles, status, updates, and permissions |
+| Leave | Leave application, leave records, approvals, cancellation, entitlements, reports, configuration, and leave assignment |
+| Recruitment | Candidate listing, search, creation, validation, details, updates, resume upload, and status changes |
 
 Exploratory testing was also performed on Dashboard, Time, and My Info based on available application access.
 
@@ -43,7 +43,9 @@ Exploratory testing was also performed on Dashboard, Time, and My Info based on 
 
 - Performance and load testing
 - Security penetration testing
-- API testing
+- API and database testing
+- Source code testing
+- Automated testing
 - Mobile application testing
 - Third-party integration testing
 - Production environment testing
