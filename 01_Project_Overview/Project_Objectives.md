@@ -23,7 +23,7 @@ The main objectives are:
 11. Prepare a test summary based on actual execution results.
 12. Maintain screenshots and supporting evidence for testing activities.
 
-## 3. Skills Demonstrated
+## 3. Skills Covered
 
 This project demonstrates practical QA skills in the following areas:
 
@@ -41,7 +41,7 @@ This project demonstrates practical QA skills in the following areas:
 - Test execution reporting
 - Evidence documentation
 
-## 4. Expected Deliverables
+## 4. Project Deliverables
 
 The following deliverables will be maintained:
 

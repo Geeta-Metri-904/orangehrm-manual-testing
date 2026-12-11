@@ -2,11 +2,11 @@
 
 ## 1. Introduction
 
-OrangeHRM is a Human Resource Management (HRM) application designed to help organizations manage employee-related activities and HR operations.
+OrangeHRM is a Human Resource Management (HRM) application used by organizations to manage employee information and HR-related operations.
 
-It provides features for managing employee information, user accounts, leave requests, recruitment activities, and other HR-related workflows.
+The application provides functionality for employee management, user administration, leave management, recruitment, and other HR activities.
 
-This project uses the publicly available OrangeHRM Open Source Demo application for manual testing practice.
+This project uses the publicly available OrangeHRM Open Source Demo application to perform manual testing and validate selected application workflows.
 
 ## 2. Application Details
 
@@ -16,58 +16,66 @@ This project uses the publicly available OrangeHRM Open Source Demo application 
 | Application Type | Web-based HR Management System |
 | Application URL | https://opensource-demo.orangehrmlive.com/ |
 | Application Version | Public demo version; exact version not confirmed |
+| Application Environment | Public Demo |
 | Testing Type | Manual Testing |
-| Testing Approach | End-to-End Product Testing |
-| Environment | Public Demo |
+| Testing Approach | Functional and End-to-End Workflow Testing |
 
-## 3. Main Application Modules
+## 3. Application Modules
 
-The following modules are considered for this testing project:
+The application provides different modules to support HR operations.
 
-| Module | Description |
-|---|---|
-| Login | Allows users to access the application using login credentials |
-| Dashboard | Displays an overview of available information and application activities |
-| PIM | Supports employee information management |
-| Admin | Provides user and system administration features |
-| Leave | Supports employee leave-related activities |
-| Recruitment | Supports candidate and recruitment management |
-| Time | Provides time and attendance-related functionality |
-| My Info | Allows employees to view and manage their personal information |
+The following modules are considered in this project:
 
-Module availability and functionality may depend on the permissions provided by the demo account.
+| Module | Description | Project Coverage |
+|---|---|---|
+| Login | Allows users to access the application using valid credentials. | Functional Testing |
+| PIM | Supports employee information management, including employee creation, search and updates. | Functional Testing |
+| Admin | Provides user administration and access management functionality. | Functional Testing |
+| Leave | Supports leave applications, approvals, entitlements and leave administration. | Functional Testing |
+| Recruitment | Supports candidate management and recruitment-related activities. | Functional Testing |
+| Dashboard | Displays application information, widgets and navigation options. | Exploratory Testing |
+| Time | Provides time and attendance-related functionality. | Exploratory Testing |
+| My Info | Allows employees to view and manage their personal information. | Exploratory Testing |
 
-## 4. Application Users
+Detailed testing coverage is documented in the Testing Scope document.
 
-The application supports different user roles based on assigned permissions.
+## 4. Application Users and Access
 
-Examples include:
+OrangeHRM supports role-based access to application functionality.
 
-- Administrator
-- HR Administrator
-- Employee
+User access and available actions depend on the assigned role and permissions.
 
-The available roles and permissions will be verified based on the accounts and access provided by the demo environment.
+This project considers user access and permissions while validating relevant application workflows.
 
-## 5. Testing Application
+The availability of user roles and permissions depends on the accounts provided by the public demo environment.
 
-The public OrangeHRM demo will be used to perform manual testing activities such as:
+## 5. Testing Activities
 
-- Functional testing
-- Positive and negative testing
-- UI testing
-- End-to-end workflow testing
-- Exploratory testing
-- Regression testing
+The application will be evaluated through the following manual testing activities:
+
+- Functional Testing
+- Positive and Negative Testing
+- Input Validation Testing
+- UI Testing
+- End-to-End Workflow Testing
+- Exploratory Testing
+- Regression Testing
+- Role-Based Access Testing
 
 ## 6. Application Limitations
 
-- The application is accessed through a public demo environment.
+The following limitations are considered while testing the public demo application:
+
+- The application is accessed through a publicly available demo environment.
 - Demo records may be shared with other users.
 - Application data may be reset periodically.
-- Some features may be restricted based on user permissions.
-- Application functionality may change over time.
+- Some features may be restricted based on available user permissions.
+- Application functionality and UI may change over time.
+- The exact application version may not be available.
+- Test execution results reflect the behavior observed during the testing period.
 
-## 7. Reference
+## 7. Application Reference
 
-Application URL: https://opensource-demo.orangehrmlive.com/
+**Application:** OrangeHRM Open Source Demo
+
+**URL:** https://opensource-demo.orangehrmlive.com/
