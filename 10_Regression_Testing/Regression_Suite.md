@@ -46,34 +46,34 @@ Regression testing should be performed when:
 
 | Regression ID | Test Case ID | Execution Date | Status | Remarks |
 |---|---|---|---|---|
-| REG-001 | TC-LOGIN-002 | Not Executed | NOT RUN | — |
-| REG-002 | TC-LOGIN-012 | Not Executed | NOT RUN | — |
-| REG-003 | TC-LOGIN-006 | Not Executed | NOT RUN | — |
-| REG-004 | TC_PIM_001 | Not Executed | NOT RUN | Update after regression execution |
-| REG-005 | TC_PIM_002 | Not Executed | NOT RUN | Update after regression execution |
-| REG-006 | TC_PIM_004 | Not Executed | NOT RUN | Update after regression execution |
-| REG-007 | TC_PIM_005 | Not Executed | NOT RUN | Update after regression execution |
-| REG-008 | TC_PIM_008 | Not Executed | NOT RUN | Update after regression execution |
-| REG-009 | TC_PIM_009 | Not Executed | NOT RUN | Update after regression execution |
-| REG-010 | TC_PIM_011 | Not Executed | NOT RUN | Update after regression execution |
-| REG-011 | TC-ADMIN-002 | Not Executed | NOT RUN | — |
-| REG-012 | TC-ADMIN-008 | Not Executed | NOT RUN | — |
-| REG-013 | TC-ADMIN-014 | Not Executed | NOT RUN | — |
-| REG-014 | TC-LEAVE-020 | Not Executed | NOT RUN | — |
-| REG-015 | TC-LEAVE-026 | Not Executed | NOT RUN | — |
-| REG-016 | TC-LEAVE-016 | Not Executed | NOT RUN | — |
-| REG-017 | TC-REC-007 | Not Executed | NOT RUN | — |
-| REG-018 | TC-REC-012 | Not Executed | NOT RUN | — |
-| REG-019 | TC-REC-013 | Not Executed | NOT RUN | — |
-| REG-020 | TC-REC-014 | Not Executed | NOT RUN | — |
+| REG-001 | TC-LOGIN-002 | 11-12-2026 | PASS | — |
+| REG-002 | TC-LOGIN-012 | 11-12-2026 | PASS | — |
+| REG-003 | TC-LOGIN-006 | 11-12-2026 | PASS | — |
+| REG-004 | TC_PIM_001 | 11-12-2026 | PASS | — |
+| REG-005 | TC_PIM_002 | 11-12-2026 | PASS | — |
+| REG-006 | TC_PIM_004 | 11-12-2026 | PASS | — |
+| REG-007 | TC_PIM_005 | 11-12-2026 | PASS | — |
+| REG-008 | TC_PIM_008 | 11-12-2026 | PASS | — |
+| REG-009 | TC_PIM_009 | 11-12-2026 | PASS | — |
+| REG-010 | TC_PIM_011 | 11-12-2026 | PASS | — |
+| REG-011 | TC-ADMIN-002 | 11-12-2026 | PASS | — |
+| REG-012 | TC-ADMIN-008 | 11-12-2026 | PASS | — |
+| REG-013 | TC-ADMIN-014 | 11-12-2026 | PASS | — |
+| REG-014 | TC-LEAVE-020 | 11-12-2026 | PASS | — |
+| REG-015 | TC-LEAVE-026 | 11-12-2026 | PASS | — |
+| REG-016 | TC-LEAVE-016 | 11-12-2026 | PASS | — |
+| REG-017 | TC-REC-007 | 11-12-2026 | PASS | — |
+| REG-018 | TC-REC-012 | 11-12-2026 | PASS | — |
+| REG-019 | TC-REC-013 | 11-12-2026 | PASS | — |
+| REG-020 | TC-REC-014 | 11-12-2026 | PASS | — |
 
 ## 5. Regression Summary
 
 | Status | Count |
 |---|---:|
-| PASS | 0 |
+| PASS | 20 |
 | FAIL | 0 |
 | BLOCKED | 0 |
-| NOT RUN | 20 |
+| NOT RUN | 0 |
 | Total | 20 |
 
