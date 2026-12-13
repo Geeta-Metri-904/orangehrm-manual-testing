@@ -7,7 +7,7 @@ The Recruitment module supports candidate management and recruitment activities,
 ## Test Scenarios
 
 | Scenario ID | Requirement ID | Test Scenario | Expected Result |
-|---|---|---|
+|---|---|---|---|
 | TS-REC-001 | FR-REC-001 | Verify that the Recruitment module is accessible to an authorized user | Recruitment module should be displayed |
 | TS-REC-002 | FR-REC-002 | Verify the Candidates page | Candidate list and available search fields should be displayed |
 | TS-REC-003 | FR-REC-003 | Verify candidate search using a valid candidate name | Matching candidate record should be displayed |
