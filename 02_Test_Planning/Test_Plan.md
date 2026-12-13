@@ -57,7 +57,7 @@ The following testing activities were performed:
 3. **Negative Testing:** Checked application behavior using invalid, missing, or unexpected inputs.
 4. **UI Testing:** Checked page layouts, labels, buttons, fields, and navigation.
 5. **End-to-End Testing:** Validated complete user workflows across related application features.
-6. **Exploratory Testing:** Explored application behavior beyond documented test cases.
+6. **Exploratory Testing:** Performed one documented exploratory session on the Login module. Four observations were recorded; no completed exploratory sessions are claimed for other modules.
 7. **Regression Testing:** Re-tested important functionality to check for unexpected behavior.
 
 ## 5. Test Environment
