@@ -28,6 +28,8 @@ The Login module allows users to access OrangeHRM using valid login credentials.
 
 **Status:** PASS
 
+**Evidence:** [View Screenshot](../13_Evidence/Login/TC-LOGIN-001_Login_Page_Display.png)
+
 ---
 
 ### TC-LOGIN-002: Verify Login with Valid Credentials
@@ -50,6 +52,8 @@ The Login module allows users to access OrangeHRM using valid login credentials.
 
 **Status:** PASS
 
+**Evidence:** [View Screenshot](../13_Evidence/Login/TC-LOGIN-002_Valid_Login.png)
+
 ---
 
 ### TC-LOGIN-003: Verify Login with Invalid Username
@@ -70,6 +74,8 @@ The Login module allows users to access OrangeHRM using valid login credentials.
 **Actual Result:** Login was unsuccessful, and the application displayed the error message "Invalid credentials".
 
 **Status:** PASS
+
+**Evidence:** [View Screenshot](../13_Evidence/Login/TC-LOGIN-003_Invalid_Username.png)
 
 ---
 
@@ -133,6 +139,8 @@ The Login module allows users to access OrangeHRM using valid login credentials.
 **Actual Result:** Login was not successful. A required-field validation message was displayed for the Username field.
 
 **Status:** PASS
+
+**Evidence:** [View Screenshot](../13_Evidence/Login/TC-LOGIN-006_Empty_Username_Validation.png)
 
 ---
 
@@ -235,6 +243,8 @@ The Login module allows users to access OrangeHRM using valid login credentials.
 "Your reset password link was not sent due to an error. Please contact your administrator to reset your password."
 
 **Status:** FAIL – Observed failure in the demo environment.
+
+**Evidence:** [View Screenshot](../13_Evidence/Login/TC-LOGIN-011_Forgot_Password_Failure.png)
 
 ---
 

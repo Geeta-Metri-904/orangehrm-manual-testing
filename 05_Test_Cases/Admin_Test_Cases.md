@@ -23,6 +23,8 @@ The Admin module allows authorized users to manage application users, roles, and
 
 **Status:** PASS
 
+**Evidence:** [View Screenshot](../13_Evidence/Admin/TC-ADMIN-001_Admin_Module_Access.png)
+
 ---
 
 ### TC-ADMIN-002: Verify System Users Page
@@ -42,6 +44,8 @@ The Admin module allows authorized users to manage application users, roles, and
 **Actual Result:** System Users page displayed the available search fields and user list.
 
 **Status:** PASS
+
+**Evidence:** [View Screenshot](../13_Evidence/Admin/TC-ADMIN-002_System_Users_Page.png)
 
 ---
 
@@ -79,6 +83,8 @@ The Admin module allows authorized users to manage application users, roles, and
 **Actual Result:** User search by username displayed the matching record.
 
 **Status:** PASS
+
+**Evidence:** [View Screenshot](../13_Evidence/Admin/TC-ADMIN-004_User_Search.png)
 
 ---
 
@@ -160,6 +166,8 @@ The Admin module allows authorized users to manage application users, roles, and
 
 **Status:** PASS
 
+**Evidence:** [View Screenshot](../13_Evidence/Admin/TC-ADMIN-008_User_Creation.png)
+
 ---
 
 ### TC-ADMIN-009: Verify Mandatory Field Validation During User Creation
@@ -178,6 +186,8 @@ The Admin module allows authorized users to manage application users, roles, and
 **Actual Result:** Required field validation messages were displayed and user creation was prevented.
 
 **Status:** PASS
+
+**Evidence:** [View Screenshot](../13_Evidence/Admin/TC-ADMIN-009_Mandatory_Field_Validation.png)
 
 ---
 
@@ -277,6 +287,7 @@ The Admin module allows authorized users to manage application users, roles, and
 
 **Status:** PASS
 
+**Evidence:** [View Screenshot](../13_Evidence/Admin/TC-ADMIN-014_Update_User.png)
 ---
 
 ### TC-ADMIN-015: Verify Reset Functionality on User Search

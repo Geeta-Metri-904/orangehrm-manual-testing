@@ -4,87 +4,56 @@
 
 This document records exploratory testing activities performed on the OrangeHRM application.
 
-Exploratory testing was performed to understand application behavior, check usability, and identify observations that were not covered by predefined test cases.
+Exploratory testing was used to understand application behavior, review usability, and identify observations beyond the predefined test cases.
 
 ## 2. Exploratory Testing Approach
 
-Exploratory testing was performed by navigating through application pages, entering different inputs, checking field validations, and observing application behavior.
+The Login module was explored by:
 
-The following areas were considered during exploration:
+- Checking login page behavior.
+- Submitting the form with empty fields.
+- Reviewing mandatory field indicators.
+- Checking password field behavior.
+- Verifying navigation after logout.
 
-- UI behavior
-- Navigation
-- Field validations
-- Search functionality
-- Form submission
-- Data consistency
-- Error handling
-- User permissions
+## 3. Exploratory Testing Sessions
 
-## 3. Exploratory Testing Session Details
+| Session ID | Module | Focus Area | Findings | Status |
+|---|---|---|---|---|
+| ET-001 | Login | Login validation, UI behavior, password visibility, and browser navigation after logout | 4 observations documented | Completed |
 
-Exploratory testing observations for the Login module are documented in `Login_Exploratory_Notes.md`.
+Detailed observations are maintained in [Login Exploratory Testing Notes](Login_Exploratory_Notes.md).
 
-The recorded observations cover login validation, UI behavior, password visibility, and browser navigation after logout.
+## 4. Exploratory Testing Observations
 
-**Test Charter:**
+The following observations were recorded:
 
-Describe the functionality or area to explore.
+| Observation ID | Description | Classification |
+|---|---|---|
+| OBS-LOGIN-001 | Login button remains enabled when both fields are empty | Usability observation |
+| OBS-LOGIN-002 | Mandatory field indicators are not visible | UI/usability observation |
+| OBS-LOGIN-003 | Password visibility option is not available | Usability enhancement |
+| OBS-LOGIN-004 | Previous page appears after logout when browser Back is clicked | Needs further verification |
 
-**Areas Explored:**
+These observations are not all confirmed defects. Their classifications are documented in the detailed Login notes.
 
-1. Record the first area explored.
-2. Record the next area explored.
-3. Record additional areas explored.
+## 5. Additional Module Coverage
 
-**Observations:**
+Login was the module for which exploratory observations were documented in this project.
 
-Record actual application behavior.
+Dashboard, Time, My Info, and other modules were not recorded as completed exploratory sessions in this document.
 
-**Issues Identified:**
+## 6. Exploratory Testing Guidelines
 
-Record reproducible issues, if any.
-
-**Related Defect IDs:**
-
-Add defect IDs if issues are reported.
-
-**Evidence:**
-
-Add screenshot references from `13_Evidence/`.
-
-**Session Conclusion:**
-
-Summarize the actual findings from the session.
-
----
-
-## 4. Exploratory Testing Coverage
-
-| Module | Areas to Explore |
-|---|---|
-| Login | Empty fields, invalid inputs, logout, browser navigation |
-| Dashboard | Navigation, widgets, page display |
-| PIM | Employee search, form behavior, field validations, navigation |
-| Admin | User search, role selection, status changes |
-| Leave | Date selection, leave application, available actions |
-| Recruitment | Candidate forms, resume upload, candidate actions |
-| Time | Available time-related screens and actions |
-| My Info | Personal information display and available updates |
-
-## 5. Exploratory Testing Guidelines
-
-- Explore one functionality at a time.
-- Record the steps performed.
-- Capture actual behavior.
+- Record actual application behavior.
 - Use synthetic test data.
+- Capture evidence for important observations.
 - Avoid modifying unrelated shared demo records.
-- Capture screenshots for important findings.
-- Report reproducible issues separately.
-- Do not record assumptions as confirmed defects.
+- Report reproducible defects separately.
+- Do not classify usability observations as confirmed defects without requirement confirmation.
 
-## 6. Exploratory Testing Summary
+## 7. Conclusion
 
-| Session ID | Module | Findings | Status |
-|---|---|---|---|
-| ET-001 | Login | 4 observations documented | Completed |
+One exploratory testing session was documented for the Login module, with four observations.
+
+The findings are maintained separately from the predefined test case execution results.

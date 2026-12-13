@@ -36,6 +36,8 @@ All 30 test cases have been executed.
 
 **Status:** PASS
 
+**Evidence:** [View Screenshot](../13_Evidence/Leave/TC-LEAVE-001_Apply_Leave_Page_Admin.png)
+
 ---
 
 ### TC-LEAVE-002: Verify Admin Can Apply for Own Leave
@@ -135,6 +137,7 @@ All 30 test cases have been executed.
 
 **Status:** PASS
 
+**Evidence:** [View Screenshot](../13_Evidence/Leave/TC-LEAVE-005_Add_Leave_Entitlement.png)
 ---
 
 ### TC-LEAVE-006: Verify Employee Entitlements Page
@@ -368,6 +371,8 @@ All 30 test cases have been executed.
 
 **Status:** PASS
 
+**Evidence:** [View Screenshot](../13_Evidence/Leave/TC-LEAVE-016_Approve_Leave.png)
+
 ---
 
 ### TC-LEAVE-017: Verify Rejection of Employee Leave Application
@@ -415,6 +420,8 @@ All 30 test cases have been executed.
 **Actual Result:** Leave was assigned successfully to the selected employee.
 
 **Status:** PASS
+
+**Evidence:** [View Screenshot](../13_Evidence/Leave/TC-LEAVE-018_Assign_Leave.png)
 
 ---
 
@@ -464,6 +471,8 @@ All 30 test cases have been executed.
 **Actual Result:** Employee was able to submit a leave application successfully.
 
 **Status:** PASS
+
+**Evidence:** [View Screenshot](../13_Evidence/Leave/TC-LEAVE-020_Apply_Leave_Employee.png)
 
 ---
 
@@ -526,6 +535,8 @@ All 30 test cases have been executed.
 **Actual Result:** Invalid date range was not accepted and validation was displayed as expected.
 
 **Status:** PASS
+
+**Evidence:** [View Screenshot](../13_Evidence/Leave/TC-LEAVE-023_Invalid_Date_Validation.png)
 
 ---
 

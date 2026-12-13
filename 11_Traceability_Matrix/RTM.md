@@ -85,6 +85,8 @@ It helps verify that the identified requirements have been covered by test cases
 | FR-LEAVE-024 | TC-LEAVE-013 | PASS |
 | FR-LEAVE-025 | TC-LEAVE-018 | PASS |
 
+Note : - FR-LEAVE-014 is partially covered. TC-LEAVE-024 checks leave balance rules during leave application, and TC-LEAVE-028 checks employee entitlement details. Additional direct verification of available leave balance display is required.
+
 ## 6. Recruitment Module
 
 | Requirement ID | Test Case ID | Execution Status |
@@ -100,7 +102,7 @@ It helps verify that the identified requirements have been covered by test cases
 | FR-REC-009 | TC-REC-011 | PASS |
 | FR-REC-010 | TC-REC-012 | PASS |
 | FR-REC-011 | TC-REC-013 | PASS |
-| FR-REC-012 | TC-REC-014, TC-REC-016 | PASS |
+| FR-REC-012 | TC-REC-014 | PASS |
 | FR-REC-013 | TC-REC-015 | PASS |
 | FR-REC-014 | TC-REC-016 | PASS |
 | FR-REC-015 | TC-REC-018 | PASS |
@@ -116,12 +118,12 @@ It helps verify that the identified requirements have been covered by test cases
 
 ## 8. Coverage Summary
 
-| Module | Requirements | Test Design Status |
+| Module | Requirements | Coverage Status |
 |---|---:|---|
-| Login | 8 | Mapped |
-| PIM | 12 | Mapped |
+| Login | 8 | Mapped; outstanding verification documented |
+| PIM | 12 | Mapped; one requirement blocked |
 | Admin | 14 | Mapped |
-| Leave | 25 | Partially Mapped |
+| Leave | 25 | 24 fully covered; 1 partially covered |
 | Recruitment | 16 | Mapped |
-| **Total** | **75** | **Mapped** |
+| **Total** | **75** | **74 fully covered; 1 partially covered** |
 

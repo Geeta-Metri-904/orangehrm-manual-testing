@@ -10,7 +10,7 @@ This project involved end-to-end manual testing of the OrangeHRM application. Th
 | Application URL | https://opensource-demo.orangehrmlive.com/ |
 | Testing Type | Manual Testing |
 | Testing Approach | Functional and End-to-End Testing |
-| Project Status | Completed |
+| Project Status | Execution documented; outstanding items remain |
 
 ## 2. Testing Objectives
 
@@ -168,6 +168,6 @@ The project deliverables include:
 
 ## 12. Project Completion
 
-The planned manual testing activities were completed and the execution results were documented.
+The planned manual testing activities were performed, and the execution results were documented. Failed, blocked, and further-verification cases remain clearly identified in the execution report.
 
 The final results include passed, failed, blocked, not-run, and further-verification cases. Identified issues and testing limitations were recorded in the relevant project documents.

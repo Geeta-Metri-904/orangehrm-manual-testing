@@ -10,7 +10,7 @@ This document tracks the execution status of OrangeHRM manual test cases.
 | Testing Type | Manual Testing |
 | Execution Environment | Public Demo |
 | Browser | Google Chrome |
-| Project Status | Completed |
+| Project Status | Execution documented; outstanding items remain |
 
 ## 2. Module-wise Execution Summary
 
@@ -22,6 +22,13 @@ This document tracks the execution status of OrangeHRM manual test cases.
 | Leave | 30 | 30 | 0 | 0 | 0 | 0 |
 | Recruitment | 18 | 18 | 0 | 0 | 0 | 0 |
 | **Total** | **92** | **89** | **1** | **1** | **1** | **0** |
+
+**Execution Status:** All 92 test cases have a recorded status. Of these, 90 have a definitive PASS or FAIL result. One test case is BLOCKED due to an access limitation, and one requires further verification.
+
+**Outstanding Items:**
+- TC-LOGIN-011 – FAIL: Password reset request failed in the public demo environment.
+- TC_PIM_012 – BLOCKED: A restricted user account was unavailable.
+- TC-LOGIN-013 – NEEDS FURTHER VERIFICATION: Browser Back navigation after logout requires additional validation.
 
 ## 3. Login Execution Details
 
@@ -100,4 +107,4 @@ The password reset issue is documented in the GitHub defect log and remains open
 - The Login browser Back navigation case requires further verification.
 - Regression test execution results are documented separately in the Regression Suite.
 
-**Report Status:** Final
+**Report Status:** Final – Outstanding verification items documented.

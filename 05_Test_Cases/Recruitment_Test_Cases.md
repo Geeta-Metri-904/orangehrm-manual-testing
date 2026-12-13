@@ -23,6 +23,8 @@ The Recruitment module supports candidate management, including candidate creati
 
 **Status:** PASS
 
+Evidence:** [View Screenshot](../13_Evidence/Recruitment/TC-REC-001_Recruitment_Module_Access.png)
+
 ---
 
 ### TC-REC-002: Verify Candidates Page
@@ -61,6 +63,8 @@ The Recruitment module supports candidate management, including candidate creati
 **Actual Result:** Candidate search by name displayed the matching record.
 
 **Status:** PASS
+
+Evidence:** [View Screenshot](../13_Evidence/Recruitment/TC-REC-003_Candidate_Search.png)
 
 ---
 
@@ -143,6 +147,8 @@ The Recruitment module supports candidate management, including candidate creati
 
 **Status:** PASS
 
+Evidence:** [View Screenshot](../13_Evidence/Recruitment/TC-REC-007_Add_Candidate.png)
+
 ---
 
 ### TC-REC-008: Verify Mandatory Field Validation During Candidate Creation
@@ -161,6 +167,8 @@ The Recruitment module supports candidate management, including candidate creati
 **Actual Result:** Required field validation messages were displayed and candidate creation was prevented.
 
 **Status:** PASS
+
+Evidence:** [View Screenshot](../13_Evidence/Recruitment/TC-REC-008_Mandatory_Field_Validation.png)
 
 ---
 
@@ -223,6 +231,8 @@ The Recruitment module supports candidate management, including candidate creati
 
 **Status:** PASS
 
+Evidence:** [View Screenshot](../13_Evidence/Recruitment/TC-REC-011_Resume_Upload.png)
+
 ---
 
 ### TC-REC-012: Verify Candidate Details After Creation
@@ -284,6 +294,8 @@ The Recruitment module supports candidate management, including candidate creati
 **Actual Result:** Candidate status was updated successfully according to the selected recruitment action.
 
 **Status:** PASS
+
+Evidence:** [View Screenshot](../13_Evidence/Recruitment/TC-REC-014_Candidate_Status_Change.png)
 
 ---
 

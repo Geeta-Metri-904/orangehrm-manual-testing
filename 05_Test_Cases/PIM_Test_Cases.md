@@ -26,6 +26,7 @@
 
 **Actual Result:** Employee List page was displayed successfully, and the employee list was accessible.
 **Status:** PASS
+**Evidence:** [View Screenshot](../13_Evidence/PIM/TC_PIM_001_Employee_List.png)
 
 ---
 
@@ -63,6 +64,7 @@
 
 **Actual Result:** Employee "Geeta QA Tester" was created successfully using valid test data. The application accepted the entered details and completed employee creation.
 **Status:** PASS
+**Evidence:** [View Screenshot](../13_Evidence/PIM/TC_PIM_002_Add_Employee.png)
 
 ---
 
@@ -93,6 +95,7 @@
 
 **Actual Result:** The application displayed validation for the missing mandatory field and prevented employee creation with incomplete details.
 **Status:** PASS
+**Evidence:** [View Screenshot](../13_Evidence/PIM/TC_PIM_003_Mandatory_Field_Validation.png)
 
 ---
 
@@ -125,6 +128,7 @@
 
 **Actual Result:** Employee search using the employee name returned the matching employee record successfully.
 **Status:** PASS
+**Evidence:** [View Screenshot](../13_Evidence/PIM/TC_PIM_004_Search_Employee.png)
 
 ---
 
@@ -257,6 +261,7 @@
 
 **Actual Result:** The Middle Name of employee Geeta QA Tester was updated from QA to QAUpdated successfully. The application displayed the updated information after saving.
 **Status:** PASS
+**Evidence:** [View Screenshot](../13_Evidence/PIM/TC_PIM_008_Edit_Employee.png)
 
 ---
 

@@ -9,7 +9,7 @@ Testing includes Login, PIM, Admin, Leave, and Recruitment modules.
 **Application:** OrangeHRM Open Source Demo  
 **Testing Type:** Manual Testing  
 **Environment:** Public Demo  
-**Project Status:** Completed
+**Project Status:** Execution documented; outstanding items remain.
 
 ## 2. Testing Scope
 
@@ -24,7 +24,7 @@ The project covers:
 
 ## 3. Test Execution Summary
 
-The following results reflect the recorded execution status of the 92 detailed test cases.
+The following results reflect the recorded status of all 92 documented test cases. The results include passed, failed, blocked, and further-verification cases.
 
 | Module | Total | PASS | FAIL | BLOCKED | NEEDS FURTHER VERIFICATION | NOT RUN |
 |---|---:|---:|---:|---:|---:|---:|
@@ -73,14 +73,20 @@ The issue remains open because the cause of the failure has not been confirmed.
 
 ## 8. Conclusion
 
-Manual testing was completed for the Login, PIM, Admin, Leave, and Recruitment modules of the OrangeHRM application.
+Manual testing was performed for the Login, PIM, Admin, Leave, and Recruitment modules of the OrangeHRM application.
 
-A total of 92 test cases were documented and executed. The recorded results include 89 PASS, 1 FAIL, 1 BLOCKED, and 1 NEEDS FURTHER VERIFICATION.
+A total of 92 test cases have recorded execution statuses:
 
-One defect related to the Forgot Password functionality was documented in GitHub Issue #1. PIM permission testing was blocked because a restricted user account was unavailable.
+- 89 test cases passed.
+- 1 test case failed.
+- 1 test case was blocked due to an access limitation.
+- 1 test case requires further verification.
+- 0 test cases remain not run.
 
-Exploratory testing observations, selected regression test cases, test data, and requirements traceability were documented as part of the project.
+One issue related to the Forgot Password functionality was documented in GitHub Issue #1. PIM permission testing was blocked because a separate restricted user account was unavailable. Browser Back navigation after logout requires further verification.
 
-The results reflect the behavior observed in the OrangeHRM public demo environment. Testing limitations and unverified areas are documented separately.
+Exploratory testing observations, a selected regression suite, test data, requirements traceability, and supporting screenshots are documented in the repository.
 
-**Project Status:** Completed
+The results reflect the behavior observed in the public OrangeHRM demo environment. The documented outstanding items should be considered when interpreting the test results.
+
+**Project Status:** Execution documented; outstanding items remain.
