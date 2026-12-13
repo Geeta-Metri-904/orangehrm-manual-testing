@@ -7,7 +7,7 @@ The Login module allows users to access the OrangeHRM application using valid lo
 ## Test Scenarios
 
 | Scenario ID | Requirement ID | Test Scenario | Expected Result |
-|---|---|---|
+|---|---|---|---|
 | TS-LOGIN-001 | FR-LOGIN-001 | Verify that the login page is displayed when accessing the application URL | Login page should be displayed with the required fields and Login button |
 | TS-LOGIN-002 | FR-LOGIN-002 | Verify login using valid username and password | User should be logged in successfully and the Dashboard should be displayed |
 | TS-LOGIN-003 | FR-LOGIN-003 | Verify login using an invalid username | Login should be unsuccessful and an appropriate error message should be displayed |
