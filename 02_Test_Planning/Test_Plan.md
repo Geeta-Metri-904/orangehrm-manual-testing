@@ -37,8 +37,6 @@ The following modules and functionality were covered:
 | Leave | Leave application, leave records, approvals, cancellation, entitlements, reports, configuration, and leave assignment |
 | Recruitment | Candidate listing, search, creation, validation, details, updates, resume upload, and status changes |
 
-Exploratory testing was also performed on Dashboard, Time, and My Info based on available application access.
-
 ### Out of Scope
 
 - Performance and load testing

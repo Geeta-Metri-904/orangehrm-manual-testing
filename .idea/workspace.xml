@@ -5,19 +5,9 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="0a1f9ed9-5c0e-4bca-a4a5-08117789f54b" name="Changes" comment="login_test_cases_defect_reports">
-      <change beforePath="$PROJECT_DIR$/.gitignore" beforeDir="false" afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/01_Project_Overview/Testing_Scope.md" beforeDir="false" afterPath="$PROJECT_DIR$/01_Project_Overview/Testing_Scope.md" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/02_Test_Planning/Test_Plan.md" beforeDir="false" afterPath="$PROJECT_DIR$/02_Test_Planning/Test_Plan.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/05_Test_Cases/Admin_Test_Cases.md" beforeDir="false" afterPath="$PROJECT_DIR$/05_Test_Cases/Admin_Test_Cases.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/05_Test_Cases/Leave_Test_Cases.md" beforeDir="false" afterPath="$PROJECT_DIR$/05_Test_Cases/Leave_Test_Cases.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/05_Test_Cases/Login_Test_Cases.md" beforeDir="false" afterPath="$PROJECT_DIR$/05_Test_Cases/Login_Test_Cases.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/05_Test_Cases/PIM_Test_Cases.md" beforeDir="false" afterPath="$PROJECT_DIR$/05_Test_Cases/PIM_Test_Cases.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/05_Test_Cases/Recruitment_Test_Cases.md" beforeDir="false" afterPath="$PROJECT_DIR$/05_Test_Cases/Recruitment_Test_Cases.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/07_Test_Execution/Test_Execution_Report.md" beforeDir="false" afterPath="$PROJECT_DIR$/07_Test_Execution/Test_Execution_Report.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/09_Exploratory_Testing/Exploratory_Testing_Notes.md" beforeDir="false" afterPath="$PROJECT_DIR$/09_Exploratory_Testing/Exploratory_Testing_Notes.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/11_Traceability_Matrix/RTM.md" beforeDir="false" afterPath="$PROJECT_DIR$/11_Traceability_Matrix/RTM.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/12_Test_Summary/Test_Summary_Report.md" beforeDir="false" afterPath="$PROJECT_DIR$/12_Test_Summary/Test_Summary_Report.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/13_Evidence/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/13_Evidence/README.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />

@@ -82,17 +82,11 @@ The following modules are included in the current testing scope.
 - Verify available candidate actions
 - Verify updated candidate information
 
-## 3. Additional Exploratory Coverage
+## 3. Exploratory Testing Coverage
 
-The following modules are included for additional exploratory testing based on available access and time.
+Exploratory testing was performed on the Login module to identify usability and navigation-related observations.
 
-| Module | Exploratory Areas |
-|---|---|
-| Dashboard | Dashboard display, navigation, available widgets |
-| Time | Time-related screens, available actions and validations |
-| My Info | Personal information display and available update options |
-
-Exploratory observations will be documented separately from planned test case execution.
+The observations are documented separately in the [Exploratory Testing Notes](../09_Exploratory_Testing/Exploratory_Testing_Notes.md).
 
 ## 4. In-Scope Testing Activities
 
