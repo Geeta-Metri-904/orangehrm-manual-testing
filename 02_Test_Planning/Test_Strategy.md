@@ -71,14 +71,15 @@ Exploratory testing was documented for Login only. The module-wise activities be
 
 ## 4. Test Design Techniques
 
-The following test design techniques were used where applicable:
+The following techniques are reflected in the documented test cases:
 
-1. **Equivalence Partitioning:** Grouped input data into valid and invalid categories.
-2. **Boundary Value Analysis:** Checked minimum, maximum, and boundary input values.
-3. **Decision Table Testing:** Evaluated combinations of conditions and expected outcomes.
-4. **State Transition Testing:** Checked application behavior when a record changed from one status to another.
-5. **Use Case Testing:** Validated complete user workflows.
-6. **Error Guessing:** Explored areas where defects were more likely based on application behavior.
+| Technique | How it was applied | Example Test Cases |
+|---|---|---|
+| Equivalence Partitioning | Used valid and invalid input categories for login, search, and candidate email validation. | TC-LOGIN-003, TC-LOGIN-004, TC-LOGIN-005, TC-ADMIN-005, TC-REC-009 |
+| State Transition Testing | Verified behavior when leave applications or candidate records changed status. | TC-LEAVE-016, TC-LEAVE-017, TC-LEAVE-027, TC-REC-014 |
+| Use Case Testing | Validated end-to-end user workflows across key modules. | TC-LOGIN-002, TC-LOGIN-012, TC-LEAVE-020, TC-REC-007 |
+
+Boundary Value Analysis, Decision Table Testing, and Error Guessing are not listed as completed techniques because the current test case documentation does not clearly demonstrate their application.
 
 ## 5. Test Execution Approach
 
