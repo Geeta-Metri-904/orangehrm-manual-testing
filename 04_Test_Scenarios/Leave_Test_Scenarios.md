@@ -7,7 +7,7 @@ The Leave module supports employee leave applications, leave records, entitlemen
 ## Test Scenarios
 
 | Scenario ID | Requirement ID | Test Scenario | Expected Result |
-|---|---|---|
+|---|---|---|---|
 | TS-LEAVE-001 | FR-LEAVE-001 | Verify Apply Leave page access as Admin | Apply Leave page should be displayed |
 | TS-LEAVE-002 | FR-LEAVE-003 | Verify Admin can apply for own leave | Leave application should be submitted successfully |
 | TS-LEAVE-003 | FR-LEAVE-009 | Verify Admin My Leave page | Admin's own leave records should be displayed |
