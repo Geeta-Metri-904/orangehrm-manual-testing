@@ -17,10 +17,12 @@ The following testing types were included:
 | Negative Testing | Checked behavior using invalid or missing inputs |
 | UI Testing | Checked page elements, labels, buttons, fields, and navigation |
 | End-to-End Testing | Validated complete user workflows across the application |
-| Exploratory Testing | Explored application behavior beyond predefined test cases |
+| Exploratory Testing | Performed on the Login module; four observations were documented |
 | Regression Testing | Re-tested important workflows to identify unexpected behavior |
 
 ## 3. Module-wise Testing Strategy
+
+Exploratory testing was documented for Login only. The module-wise activities below describe the functional test approach; they do not imply separate exploratory sessions for every module.
 
 ### Login
 
