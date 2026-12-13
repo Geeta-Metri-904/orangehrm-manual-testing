@@ -10,7 +10,10 @@ This document tracks the execution status of OrangeHRM manual test cases.
 | Testing Type | Manual Testing |
 | Execution Environment | Public Demo |
 | Browser | Google Chrome |
+| Execution Period | Not recorded in the execution records |
 | Project Status | Execution documented; outstanding items remain |
+
+**Date Note:** Individual execution dates were not recorded consistently in the available test case documentation. Therefore, no overall execution start or end date is stated in this report.
 
 ## 2. Module-wise Execution Summary
 
