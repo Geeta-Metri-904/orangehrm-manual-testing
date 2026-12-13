@@ -24,7 +24,7 @@ The environment details are documented to provide context for the test execution
 | Operating System | Windows |
 | Browser | Google Chrome |
 | Browser Version | 158.0.8127.108 (Official Build) (64-bit) |
-| Device |  Laptop |
+| Device | Laptop |
 | Network | Internet connection |
 | Testing Tool | Web Browser |
 
@@ -69,7 +69,7 @@ The following limitations applied to the test environment:
 - Other users could modify shared records.
 - Some user roles and permissions were not available.
 - Application features could change without notice.
-- Exact application and browser version details were not recorded.
+- The exact OrangeHRM application version was not confirmed. The Chrome browser version used during testing is recorded above.
 - Restricted-account access was unavailable for the PIM permission test case.
 
 ## 8. Environment Readiness Summary
