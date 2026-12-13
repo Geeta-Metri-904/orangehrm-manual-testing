@@ -7,7 +7,7 @@ The Admin module provides administrative functionality for managing application 
 ## Test Scenarios
 
 | Scenario ID | Requirement ID | Test Scenario | Expected Result |
-|---|---|---|
+|---|---|---|---|
 | TS-ADMIN-001 | FR-ADMIN-001 | Verify that the Admin module is accessible to an authorized user | Admin module should be displayed |
 | TS-ADMIN-002 | FR-ADMIN-002 | Verify the System Users page | User list and available search fields should be displayed |
 | TS-ADMIN-003 | FR-ADMIN-002 | Verify the user list displays existing users | Available user records should be displayed |
