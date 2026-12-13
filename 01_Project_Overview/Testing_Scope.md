@@ -4,7 +4,7 @@
 
 This document defines the scope of manual testing for the OrangeHRM application.
 
-The project focuses on functional and end-to-end testing of selected modules using the public OrangeHRM demo application.
+The project focuses on functional and end-to-end testing of Login, PIM, Admin, Leave, and Recruitment using the public OrangeHRM demo application. A total of 92 test cases have recorded execution statuses.
 
 Exploratory testing observations are documented for the Login module only. No completed exploratory testing sessions are claimed for other modules.
 
@@ -34,7 +34,7 @@ The following modules are included in the current testing scope.
 - Update employee information
 - Verify saved employee information
 - Pagination
-- Role-based access and permissions
+- Role-based access and permissions (where suitable accounts were available)
 
 ### 2.3 Admin
 
@@ -68,7 +68,7 @@ The following modules are included in the current testing scope.
 - Configure holidays
 - Assign leave to employees
 - Validate leave dates and leave period restrictions
-- Verify employee access to leave functionality
+- Verify employee access to leave functionality using the available demo accounts
 
 ### 2.5 Recruitment
 
@@ -161,12 +161,12 @@ The following activities are not included in this manual testing project:
 - The OrangeHRM demo application is accessible.
 - Valid demo login credentials are available.
 - Required modules are accessible.
-- Initial application exploration is completed.
+- Initial application familiarization is completed.
 - Test scenarios and test cases are prepared for the selected functionality.
 
 ## 9. Exit Criteria
 
-Testing was considered complete when:
+Testing was considered complete for this project when:
 
 - Planned test cases were executed, or their final status was documented.
 - Actual results and execution statuses were recorded.
@@ -187,4 +187,4 @@ The selected testing scope was evaluated based on the availability of documented
 - Supporting evidence where applicable
 - Documented defects and environment limitations, if identified
 
-Actual test coverage and execution status are reflected in the Requirements Traceability Matrix and Test Summary Report.
+Actual test coverage and execution status are reflected in the Requirements Traceability Matrix and Test Summary Report. The documented outstanding items are one failed Login case, one blocked PIM permission case, and one Login case requiring further verification.
