@@ -118,12 +118,14 @@ Note : - FR-LEAVE-014 is partially covered. TC-LEAVE-024 checks leave balance ru
 
 ## 8. Coverage Summary
 
-| Module | Requirements | Coverage Status |
+This summary describes requirement-to-test-case coverage, not the number of requirements that passed execution. Execution outcomes are shown separately in the module tables above. A mapped requirement may still have a FAIL, BLOCKED, or NEEDS FURTHER VERIFICATION result.
+
+| Module | Requirements | Requirement-to-Test-Case Mapping |
 |---|---:|---|
-| Login | 8 | Mapped; outstanding verification documented |
-| PIM | 12 | Mapped; one requirement blocked |
-| Admin | 14 | Mapped |
+| Login | 8 | 8 mapped; execution includes 1 FAIL and 1 NEEDS FURTHER VERIFICATION |
+| PIM | 12 | 12 mapped; 1 test case is BLOCKED |
+| Admin | 14 | 14 mapped; execution statuses recorded |
 | Leave | 25 | 24 fully covered; 1 partially covered |
-| Recruitment | 16 | Mapped |
+| Recruitment | 16 | 16 mapped; execution statuses recorded |
 | **Total** | **75** | **74 fully covered; 1 partially covered** |
 
