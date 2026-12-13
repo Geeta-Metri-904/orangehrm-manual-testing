@@ -267,7 +267,7 @@ The Login module allows users to access OrangeHRM using valid login credentials.
 3. Submit the password reset request.
 4. Observe the displayed message.
 
-**Test Data:** Username: `Geeta` (the username entered during the original test execution).
+**Test Data:** `TD-LOGIN-005` – Username: `Geeta` (the username entered during the original test execution). The account's existence was not confirmed.
 
 **Expected Result:** The application should process the password reset request and display the appropriate confirmation message.
 
