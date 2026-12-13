@@ -31,7 +31,7 @@ The Leave module supports employee leave applications, leave records, entitlemen
 | TS-LEAVE-021 | FR-LEAVE-004 | Verify mandatory field validation during leave application | Required field validations should be displayed and submission should be prevented |
 | TS-LEAVE-022 | FR-LEAVE-005 | Verify leave application without selecting a leave type | Leave application should not be submitted without selecting a leave type |
 | TS-LEAVE-023 | FR-LEAVE-006 | Verify leave application with an invalid date range | Invalid date range should not be accepted |
-| TS-LEAVE-024 | FR-LEAVE-007 | Verify leave application exceeding available balance | Application should follow the configured leave balance rules |
+| TS-LEAVE-024 | FR-LEAVE-007, FR-LEAVE-014 | Verify leave application exceeding available balance | Application should follow the configured leave balance rules |
 | TS-LEAVE-025 | FR-LEAVE-009 | Verify My Leave page as Employee | Employee's own leave records should be displayed |
 | TS-LEAVE-026 | FR-LEAVE-010 | Verify submitted leave application status | Submitted leave application and its current status should be displayed correctly |
 | TS-LEAVE-027 | FR-LEAVE-013 | Verify leave cancellation where available | Leave application should be cancelled and the updated status should be displayed |
