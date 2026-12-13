@@ -14,6 +14,9 @@ The Login module allows users to access OrangeHRM using valid login credentials.
 
 ### TC-LOGIN-001: Verify Login Page Display
 
+**Requirement ID:** `FR-LOGIN-001`
+**Scenario ID:** `TS-LOGIN-001`
+
 **Preconditions:** Application URL is available.
 
 **Steps:**
@@ -33,6 +36,9 @@ The Login module allows users to access OrangeHRM using valid login credentials.
 ---
 
 ### TC-LOGIN-002: Verify Login with Valid Credentials
+
+**Requirement ID:** `FR-LOGIN-002`
+**Scenario ID:** `TS-LOGIN-002`
 
 **Preconditions:** Login page is displayed.
 
@@ -58,6 +64,9 @@ The Login module allows users to access OrangeHRM using valid login credentials.
 
 ### TC-LOGIN-003: Verify Login with Invalid Username
 
+**Requirement ID:** `FR-LOGIN-003`
+**Scenario ID:** `TS-LOGIN-003`
+
 **Preconditions:** Login page is displayed.
 
 **Steps:**
@@ -66,7 +75,7 @@ The Login module allows users to access OrangeHRM using valid login credentials.
 3. Click Login.
 
 **Test Data:**
-- Username: `Geeta`
+- Username: `InvalidUser_QA_001`
 - Password: Refer to the official public demo credentials
 
 **Expected Result:** Login should fail and an appropriate error message should be displayed.
@@ -80,6 +89,9 @@ The Login module allows users to access OrangeHRM using valid login credentials.
 ---
 
 ### TC-LOGIN-004: Verify Login with Invalid Password
+
+**Requirement ID:** `FR-LOGIN-003`
+**Scenario ID:** `TS-LOGIN-004`
 
 **Preconditions:** Login page is displayed.
 
@@ -102,6 +114,9 @@ The Login module allows users to access OrangeHRM using valid login credentials.
 
 ### TC-LOGIN-005: Verify Login with Invalid Username and Password
 
+**Requirement ID:** `FR-LOGIN-003`
+**Scenario ID:** `TS-LOGIN-005`
+
 **Preconditions:** Login page is displayed.
 
 **Steps:**
@@ -110,7 +125,7 @@ The Login module allows users to access OrangeHRM using valid login credentials.
 3. Click Login.
 
 **Test Data:**
-- Username: `Geeta`
+- Username: `InvalidUser_QA_001`
 - Password: `InvalidPassword123`
 
 **Expected Result:** Login should fail and an appropriate error message should be displayed.
@@ -122,6 +137,9 @@ The Login module allows users to access OrangeHRM using valid login credentials.
 ---
 
 ### TC-LOGIN-006: Verify Mandatory Validation for Empty Username
+
+**Requirement ID:** `FR-LOGIN-004`
+**Scenario ID:** `TS-LOGIN-006`
 
 **Preconditions:** Login page is displayed.
 
@@ -146,6 +164,9 @@ The Login module allows users to access OrangeHRM using valid login credentials.
 
 ### TC-LOGIN-007: Verify Mandatory Validation for Empty Password
 
+**Requirement ID:** `FR-LOGIN-004`
+**Scenario ID:** `TS-LOGIN-007`
+
 **Preconditions:** Login page is displayed.
 
 **Steps:**
@@ -167,6 +188,9 @@ The Login module allows users to access OrangeHRM using valid login credentials.
 
 ### TC-LOGIN-008: Verify Mandatory Validation for Empty Username and Password
 
+**Requirement ID:** `FR-LOGIN-004`
+**Scenario ID:** `TS-LOGIN-008`
+
 **Preconditions:** Login page is displayed.
 
 **Steps:**
@@ -187,6 +211,9 @@ The Login module allows users to access OrangeHRM using valid login credentials.
 
 ### TC-LOGIN-009: Verify Password Field Masking
 
+**Requirement ID:** `FR-LOGIN-005`
+**Scenario ID:** `TS-LOGIN-009`
+
 **Preconditions:** Login page is displayed.
 
 **Steps:**
@@ -204,6 +231,9 @@ The Login module allows users to access OrangeHRM using valid login credentials.
 ---
 
 ### TC-LOGIN-010: Verify Login Using Enter Key
+
+**Requirement ID:** `FR-LOGIN-002`
+**Scenario ID:** `TS-LOGIN-010`
 
 **Preconditions:** Login page is displayed.
 
@@ -226,6 +256,9 @@ The Login module allows users to access OrangeHRM using valid login credentials.
 
 ### TC-LOGIN-011: Verify Forgot Password Functionality
 
+**Requirement ID:** `FR-LOGIN-006`
+**Scenario ID:** `TS-LOGIN-011`
+
 **Preconditions:** Login page is displayed.
 
 **Steps:**
@@ -234,7 +267,7 @@ The Login module allows users to access OrangeHRM using valid login credentials.
 3. Submit the password reset request.
 4. Observe the displayed message.
 
-**Test Data:** Username: `Geeta`.
+**Test Data:** Username: `InvalidUser_QA_001`.
 
 **Expected Result:** The application should process the password reset request and display the appropriate confirmation message.
 
@@ -249,6 +282,9 @@ The Login module allows users to access OrangeHRM using valid login credentials.
 ---
 
 ### TC-LOGIN-012: Verify Logout Functionality
+
+**Requirement ID:** `FR-LOGIN-007`
+**Scenario ID:** `TS-LOGIN-012`
 
 **Preconditions:** User is logged in successfully.
 
@@ -268,6 +304,9 @@ The Login module allows users to access OrangeHRM using valid login credentials.
 ---
 
 ### TC-LOGIN-013: Verify Browser Back Navigation After Logout
+
+**Requirement ID:** `FR-LOGIN-008`
+**Scenario ID:** `TS-LOGIN-013`
 
 **Preconditions:** User has logged in and logged out successfully.
 

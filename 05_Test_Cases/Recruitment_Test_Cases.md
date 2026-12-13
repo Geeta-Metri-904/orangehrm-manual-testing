@@ -8,6 +8,9 @@ The Recruitment module supports candidate management, including candidate creati
 
 ### TC-REC-001: Verify Recruitment Module Access
 
+**Requirement ID:** `FR-REC-001`
+**Scenario ID:** `TS-REC-001`
+
 **Preconditions:** User is logged in with Recruitment access.
 
 **Steps:**
@@ -23,11 +26,14 @@ The Recruitment module supports candidate management, including candidate creati
 
 **Status:** PASS
 
-Evidence:** [View Screenshot](../13_Evidence/Recruitment/TC-REC-001_Recruitment_Module_Access.png)
+**Evidence:** [View Screenshot](../13_Evidence/Recruitment/TC-REC-001_Recruitment_Module_Access.png)
 
 ---
 
 ### TC-REC-002: Verify Candidates Page
+
+**Requirement ID:** `FR-REC-002`
+**Scenario ID:** `TS-REC-002`
 
 **Preconditions:** Recruitment module is accessible.
 
@@ -48,6 +54,9 @@ Evidence:** [View Screenshot](../13_Evidence/Recruitment/TC-REC-001_Recruitment_
 
 ### TC-REC-003: Verify Candidate Search by Name
 
+**Requirement ID:** `FR-REC-003`
+**Scenario ID:** `TS-REC-003`
+
 **Preconditions:** A candidate with a known name exists.
 
 **Steps:**
@@ -64,11 +73,14 @@ Evidence:** [View Screenshot](../13_Evidence/Recruitment/TC-REC-001_Recruitment_
 
 **Status:** PASS
 
-Evidence:** [View Screenshot](../13_Evidence/Recruitment/TC-REC-003_Candidate_Search.png)
+**Evidence:** [View Screenshot](../13_Evidence/Recruitment/TC-REC-003_Candidate_Search.png)
 
 ---
 
 ### TC-REC-004: Verify Candidate Search with Non-Existing Name
+
+**Requirement ID:** `FR-REC-003`
+**Scenario ID:** `TS-REC-004`
 
 **Preconditions:** Candidates page is displayed.
 
@@ -88,6 +100,9 @@ Evidence:** [View Screenshot](../13_Evidence/Recruitment/TC-REC-003_Candidate_Se
 ---
 
 ### TC-REC-005: Verify Candidate Search Using Vacancy Filter
+
+**Requirement ID:** `FR-REC-004`
+**Scenario ID:** `TS-REC-005`
 
 **Preconditions:** Candidate records associated with vacancies are available.
 
@@ -109,6 +124,9 @@ Evidence:** [View Screenshot](../13_Evidence/Recruitment/TC-REC-003_Candidate_Se
 
 ### TC-REC-006: Verify Candidate Search Using Status Filter
 
+**Requirement ID:** `FR-REC-004`
+**Scenario ID:** `TS-REC-006`
+
 **Preconditions:** Candidate records with different statuses are available.
 
 **Steps:**
@@ -129,6 +147,9 @@ Evidence:** [View Screenshot](../13_Evidence/Recruitment/TC-REC-003_Candidate_Se
 
 ### TC-REC-007: Verify Candidate Creation with Valid Details
 
+**Requirement ID:** `FR-REC-005`
+**Scenario ID:** `TS-REC-007`
+
 **Preconditions:** User has permission to add candidates.
 
 **Steps:**
@@ -147,11 +168,14 @@ Evidence:** [View Screenshot](../13_Evidence/Recruitment/TC-REC-003_Candidate_Se
 
 **Status:** PASS
 
-Evidence:** [View Screenshot](../13_Evidence/Recruitment/TC-REC-007_Add_Candidate.png)
+**Evidence:** [View Screenshot](../13_Evidence/Recruitment/TC-REC-007_Add_Candidate.png)
 
 ---
 
 ### TC-REC-008: Verify Mandatory Field Validation During Candidate Creation
+
+**Requirement ID:** `FR-REC-006`
+**Scenario ID:** `TS-REC-008`
 
 **Preconditions:** Add Candidate page is displayed.
 
@@ -168,11 +192,14 @@ Evidence:** [View Screenshot](../13_Evidence/Recruitment/TC-REC-007_Add_Candidat
 
 **Status:** PASS
 
-Evidence:** [View Screenshot](../13_Evidence/Recruitment/TC-REC-008_Mandatory_Field_Validation.png)
+**Evidence:** [View Screenshot](../13_Evidence/Recruitment/TC-REC-008_Mandatory_Field_Validation.png)
 
 ---
 
 ### TC-REC-009: Verify Candidate Creation with Invalid Email Address
+
+**Requirement ID:** `FR-REC-007`
+**Scenario ID:** `TS-REC-009`
 
 **Preconditions:** Add Candidate page is displayed.
 
@@ -186,13 +213,16 @@ Evidence:** [View Screenshot](../13_Evidence/Recruitment/TC-REC-008_Mandatory_Fi
 
 **Expected Result:** Invalid email should be rejected with appropriate validation if email format validation is enforced.
 
-**Actual Result:** Invalid email address i.e Expected format: admin@example.com validation worked as expected.
+**Actual Result:** The application displayed the email format validation message, `Expected format: admin@example.com`, for the invalid email address.
 
 **Status:** PASS
 
 ---
 
 ### TC-REC-010: Verify Candidate Creation with Invalid Contact Number
+
+**Requirement ID:** `FR-REC-008`
+**Scenario ID:** `TS-REC-010`
 
 **Preconditions:** Add Candidate page is displayed.
 
@@ -206,13 +236,16 @@ Evidence:** [View Screenshot](../13_Evidence/Recruitment/TC-REC-008_Mandatory_Fi
 
 **Expected Result:** Invalid contact number should be rejected if the application enforces contact number validation.
 
-**Actual Result:** Contact number validation worked as expected.
+**Actual Result:** The application displayed contact number validation for the invalid contact number, and the candidate was not saved.
 
 **Status:** PASS
 
 ---
 
 ### TC-REC-011: Verify Resume Upload During Candidate Creation
+
+**Requirement ID:** `FR-REC-009`
+**Scenario ID:** `TS-REC-011`
 
 **Preconditions:** Add Candidate page is displayed and a supported test document is available.
 
@@ -231,11 +264,14 @@ Evidence:** [View Screenshot](../13_Evidence/Recruitment/TC-REC-008_Mandatory_Fi
 
 **Status:** PASS
 
-Evidence:** [View Screenshot](../13_Evidence/Recruitment/TC-REC-011_Resume_Upload.png)
+**Evidence:** [View Screenshot](../13_Evidence/Recruitment/TC-REC-011_Resume_Upload.png)
 
 ---
 
 ### TC-REC-012: Verify Candidate Details After Creation
+
+**Requirement ID:** `FR-REC-010`
+**Scenario ID:** `TS-REC-012`
 
 **Preconditions:** A test candidate has been created successfully.
 
@@ -255,6 +291,9 @@ Evidence:** [View Screenshot](../13_Evidence/Recruitment/TC-REC-011_Resume_Uploa
 ---
 
 ### TC-REC-013: Verify Updating Candidate Information
+
+**Requirement ID:** `FR-REC-011`
+**Scenario ID:** `TS-REC-013`
 
 **Preconditions:** A test candidate exists and the user has edit permission.
 
@@ -277,6 +316,9 @@ Evidence:** [View Screenshot](../13_Evidence/Recruitment/TC-REC-011_Resume_Uploa
 
 ### TC-REC-014: Verify Candidate Status Change
 
+**Requirement ID:** `FR-REC-012`
+**Scenario ID:** `TS-REC-014`
+
 **Preconditions:** A test candidate exists and the required recruitment action is available.
 
 **Steps:**
@@ -295,11 +337,14 @@ Evidence:** [View Screenshot](../13_Evidence/Recruitment/TC-REC-011_Resume_Uploa
 
 **Status:** PASS
 
-Evidence:** [View Screenshot](../13_Evidence/Recruitment/TC-REC-014_Candidate_Status_Change.png)
+**Evidence:** [View Screenshot](../13_Evidence/Recruitment/TC-REC-014_Candidate_Status_Change.png)
 
 ---
 
 ### TC-REC-015: Verify Adding Notes to Candidate Record
+
+**Requirement ID:** `FR-REC-013`
+**Scenario ID:** `TS-REC-015`
 
 **Preconditions:** A candidate record exists and notes functionality is available.
 
@@ -322,6 +367,9 @@ Evidence:** [View Screenshot](../13_Evidence/Recruitment/TC-REC-014_Candidate_St
 
 ### TC-REC-016: Verify Candidate Status in Candidate List After Update
 
+**Requirement ID:** `FR-REC-014`
+**Scenario ID:** `TS-REC-016`
+
 **Preconditions:** A test candidate's status has been updated successfully.
 
 **Steps:**
@@ -340,6 +388,9 @@ Evidence:** [View Screenshot](../13_Evidence/Recruitment/TC-REC-014_Candidate_St
 ---
 
 ### TC-REC-017: Verify Available Candidate Actions
+
+**Requirement ID:** `FR-REC-016`
+**Scenario ID:** `TS-REC-017`
 
 **Preconditions:** A test candidate record exists.
 
@@ -360,6 +411,9 @@ Evidence:** [View Screenshot](../13_Evidence/Recruitment/TC-REC-014_Candidate_St
 ---
 
 ### TC-REC-018: Verify Candidate List Pagination
+
+**Requirement ID:** `FR-REC-015`
+**Scenario ID:** `TS-REC-018`
 
 **Preconditions:** Candidate list contains enough records for multiple pages.
 

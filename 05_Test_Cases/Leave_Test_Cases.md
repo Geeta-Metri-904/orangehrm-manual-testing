@@ -19,6 +19,9 @@ All 30 test cases have been executed.
 
 ### TC-LEAVE-001: Verify Apply Leave Page as Admin
 
+**Requirement ID:** `FR-LEAVE-001`
+**Scenario ID:** `TS-LEAVE-001`
+
 **Login as:** Admin
 
 **Navigation:** Leave → Apply
@@ -41,6 +44,9 @@ All 30 test cases have been executed.
 ---
 
 ### TC-LEAVE-002: Verify Admin Can Apply for Own Leave
+
+**Requirement ID:** `FR-LEAVE-003`
+**Scenario ID:** `TS-LEAVE-002`
 
 **Login as:** Admin
 
@@ -66,6 +72,9 @@ All 30 test cases have been executed.
 
 ### TC-LEAVE-003: Verify Admin My Leave Page
 
+**Requirement ID:** `FR-LEAVE-009`
+**Scenario ID:** `TS-LEAVE-003`
+
 **Login as:** Admin
 
 **Navigation:** Leave → My Leave
@@ -85,6 +94,9 @@ All 30 test cases have been executed.
 ---
 
 ### TC-LEAVE-004: Verify Admin Leave Application Status
+
+**Requirement ID:** `FR-LEAVE-010`
+**Scenario ID:** `TS-LEAVE-004`
 
 **Login as:** Admin
 
@@ -108,6 +120,9 @@ All 30 test cases have been executed.
 ## Admin – Entitlements
 
 ### TC-LEAVE-005: Verify Adding Leave Entitlement for an Employee
+
+**Requirement ID:** `FR-LEAVE-016`
+**Scenario ID:** `TS-LEAVE-005`
 
 **Login as:** Admin
 
@@ -142,6 +157,9 @@ All 30 test cases have been executed.
 
 ### TC-LEAVE-006: Verify Employee Entitlements Page
 
+**Requirement ID:** `FR-LEAVE-017`
+**Scenario ID:** `TS-LEAVE-006`
+
 **Login as:** Admin
 
 **Navigation:** Leave → Entitlements → Employee
@@ -164,6 +182,9 @@ All 30 test cases have been executed.
 
 ### TC-LEAVE-007: Verify Admin My Entitlements Page
 
+**Requirement ID:** `FR-LEAVE-018`
+**Scenario ID:** `TS-LEAVE-007`
+
 **Login as:** Admin
 
 **Navigation:** Leave → Entitlements → My Entitlements
@@ -185,6 +206,9 @@ All 30 test cases have been executed.
 ## Admin – Reports
 
 ### TC-LEAVE-008: Verify Leave Entitlements and Usage Report
+
+**Requirement ID:** `FR-LEAVE-019`
+**Scenario ID:** `TS-LEAVE-008`
 
 **Login as:** Admin
 
@@ -209,6 +233,9 @@ All 30 test cases have been executed.
 
 ### TC-LEAVE-009: Verify My Leave Entitlements and Usage Report as Admin
 
+**Requirement ID:** `FR-LEAVE-020`
+**Scenario ID:** `TS-LEAVE-009`
+
 **Login as:** Admin
 
 **Navigation:** Leave → Reports → My Leave Entitlements and Usage Report
@@ -232,6 +259,9 @@ All 30 test cases have been executed.
 
 ### TC-LEAVE-010: Verify Leave Period Configuration
 
+**Requirement ID:** `FR-LEAVE-021`
+**Scenario ID:** `TS-LEAVE-010`
+
 **Login as:** Admin
 
 **Navigation:** Leave → Configure → Leave Period
@@ -250,6 +280,9 @@ All 30 test cases have been executed.
 ---
 
 ### TC-LEAVE-011: Verify Leave Types Configuration
+
+**Requirement ID:** `FR-LEAVE-022`
+**Scenario ID:** `TS-LEAVE-011`
 
 **Login as:** Admin
 
@@ -270,6 +303,9 @@ All 30 test cases have been executed.
 
 ### TC-LEAVE-012: Verify Work Week Configuration
 
+**Requirement ID:** `FR-LEAVE-023`
+**Scenario ID:** `TS-LEAVE-012`
+
 **Login as:** Admin
 
 **Navigation:** Leave → Configure → Work Week
@@ -288,6 +324,9 @@ All 30 test cases have been executed.
 ---
 
 ### TC-LEAVE-013: Verify Holidays Configuration
+
+**Requirement ID:** `FR-LEAVE-024`
+**Scenario ID:** `TS-LEAVE-013`
 
 **Login as:** Admin
 
@@ -310,6 +349,9 @@ All 30 test cases have been executed.
 
 ### TC-LEAVE-014: Verify Leave List Page as Admin
 
+**Requirement ID:** `FR-LEAVE-002`
+**Scenario ID:** `TS-LEAVE-014`
+
 **Login as:** Admin
 
 **Navigation:** Leave → Leave List
@@ -329,6 +371,9 @@ All 30 test cases have been executed.
 ---
 
 ### TC-LEAVE-015: Verify Search Using Leave List Filters
+
+**Requirement ID:** `FR-LEAVE-008`
+**Scenario ID:** `TS-LEAVE-015`
 
 **Login as:** Admin
 
@@ -351,6 +396,9 @@ All 30 test cases have been executed.
 ---
 
 ### TC-LEAVE-016: Verify Approval of Employee Leave Application
+
+**Requirement ID:** `FR-LEAVE-011`
+**Scenario ID:** `TS-LEAVE-016`
 
 **Login as:** Admin
 
@@ -377,6 +425,9 @@ All 30 test cases have been executed.
 
 ### TC-LEAVE-017: Verify Rejection of Employee Leave Application
 
+**Requirement ID:** `FR-LEAVE-012`
+**Scenario ID:** `TS-LEAVE-017`
+
 **Login as:** Admin
 
 **Navigation:** Leave → Leave List
@@ -399,6 +450,9 @@ All 30 test cases have been executed.
 ---
 
 ### TC-LEAVE-018: Verify Assign Leave Functionality
+
+**Requirement ID:** `FR-LEAVE-025`
+**Scenario ID:** `TS-LEAVE-018`
 
 **Login as:** Admin
 
@@ -431,6 +485,9 @@ All 30 test cases have been executed.
 
 ### TC-LEAVE-019: Verify Apply Leave Page as Employee
 
+**Requirement ID:** `FR-LEAVE-001`
+**Scenario ID:** `TS-LEAVE-019`
+
 **Login as:** Employee
 
 **Navigation:** Leave → Apply
@@ -451,6 +508,9 @@ All 30 test cases have been executed.
 ---
 
 ### TC-LEAVE-020: Verify Applying for Leave with Valid Details
+
+**Requirement ID:** `FR-LEAVE-003`
+**Scenario ID:** `TS-LEAVE-020`
 
 **Login as:** Employee
 
@@ -478,6 +538,9 @@ All 30 test cases have been executed.
 
 ### TC-LEAVE-021: Verify Mandatory Field Validation During Leave Application
 
+**Requirement ID:** `FR-LEAVE-004`
+**Scenario ID:** `TS-LEAVE-021`
+
 **Login as:** Employee
 
 **Navigation:** Leave → Apply
@@ -497,6 +560,9 @@ All 30 test cases have been executed.
 ---
 
 ### TC-LEAVE-022: Verify Leave Application Without Selecting Leave Type
+
+**Requirement ID:** `FR-LEAVE-005`
+**Scenario ID:** `TS-LEAVE-022`
 
 **Login as:** Employee
 
@@ -518,6 +584,9 @@ All 30 test cases have been executed.
 ---
 
 ### TC-LEAVE-023: Verify Leave Application with Invalid Date Range
+
+**Requirement ID:** `FR-LEAVE-006`
+**Scenario ID:** `TS-LEAVE-023`
 
 **Login as:** Employee
 
@@ -542,6 +611,9 @@ All 30 test cases have been executed.
 
 ### TC-LEAVE-024: Verify Leave Application Exceeding Available Balance
 
+**Requirement ID:** `FR-LEAVE-007`, `FR-LEAVE-014`
+**Scenario ID:** `TS-LEAVE-024`
+
 **Login as:** Employee
 
 **Navigation:** Leave → Apply
@@ -557,13 +629,16 @@ All 30 test cases have been executed.
 
 **Expected Result:** Application should follow the configured leave balance rules and display the appropriate result or validation.
 
-**Actual Result:** Leave application followed the configured leave balance rules and displayed the expected result.
+**Actual Result:** The application handled the requested leave duration according to the configured leave balance rules. The available balance display was not directly verified in this test.
 
 **Status:** PASS
 
 ---
 
 ### TC-LEAVE-025: Verify My Leave Page as Employee
+
+**Requirement ID:** `FR-LEAVE-009`
+**Scenario ID:** `TS-LEAVE-025`
 
 **Login as:** Employee
 
@@ -582,6 +657,9 @@ All 30 test cases have been executed.
 ---
 
 ### TC-LEAVE-026: Verify Submitted Leave Application Status
+
+**Requirement ID:** `FR-LEAVE-010`
+**Scenario ID:** `TS-LEAVE-026`
 
 **Login as:** Employee
 
@@ -603,6 +681,9 @@ All 30 test cases have been executed.
 ---
 
 ### TC-LEAVE-027: Verify Leave Cancellation Where Available
+
+**Requirement ID:** `FR-LEAVE-013`
+**Scenario ID:** `TS-LEAVE-027`
 
 **Login as:** Employee
 
@@ -629,6 +710,9 @@ All 30 test cases have been executed.
 
 ### TC-LEAVE-028: Verify My Entitlements Page as Employee
 
+**Requirement ID:** `FR-LEAVE-018`
+**Scenario ID:** `TS-LEAVE-028`
+
 **Login as:** Employee
 
 **Navigation:** Leave → Entitlements → My Entitlements
@@ -649,6 +733,9 @@ All 30 test cases have been executed.
 ---
 
 ### TC-LEAVE-029: Verify My Leave Entitlements and Usage Report as Employee
+
+**Requirement ID:** `FR-LEAVE-020`
+**Scenario ID:** `TS-LEAVE-029`
 
 **Login as:** Employee
 
@@ -671,6 +758,9 @@ All 30 test cases have been executed.
 
 ### TC-LEAVE-030: Verify Employee Cannot Access Another Employee's Leave Records
 
+**Requirement ID:** `FR-LEAVE-015`
+**Scenario ID:** `TS-LEAVE-030`
+
 **Login as:** Employee A
 
 **Navigation:** Leave → My Leave
@@ -687,7 +777,7 @@ All 30 test cases have been executed.
 
 **Expected Result:** Employee A should only be able to view their own leave records.
 
-**Actual Result:** Employee A was able to view only their own leave records. Employee B's leave records were not accessible.
+**Actual Result:** After logging in as Employee A, the My Leave page displayed Employee A's leave records only. Employee B's leave records were not available under Employee A's account.
 
 **Status:** PASS
 

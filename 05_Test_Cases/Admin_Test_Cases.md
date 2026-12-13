@@ -8,6 +8,9 @@ The Admin module allows authorized users to manage application users, roles, and
 
 ### TC-ADMIN-001: Verify Admin Module Access
 
+**Requirement ID:** `FR-ADMIN-001`
+**Scenario ID:** `TS-ADMIN-001`
+
 **Preconditions:** User is logged in with an account that has Admin access.
 
 **Steps:**
@@ -28,6 +31,9 @@ The Admin module allows authorized users to manage application users, roles, and
 ---
 
 ### TC-ADMIN-002: Verify System Users Page
+
+**Requirement ID:** `FR-ADMIN-002`
+**Scenario ID:** `TS-ADMIN-002`
 
 **Preconditions:** Admin module is accessible.
 
@@ -51,6 +57,9 @@ The Admin module allows authorized users to manage application users, roles, and
 
 ### TC-ADMIN-003: Verify Existing User List
 
+**Requirement ID:** `FR-ADMIN-002`
+**Scenario ID:** `TS-ADMIN-003`
+
 **Preconditions:** System Users page is displayed.
 
 **Steps:**
@@ -68,6 +77,9 @@ The Admin module allows authorized users to manage application users, roles, and
 ---
 
 ### TC-ADMIN-004: Verify User Search by Username
+
+**Requirement ID:** `FR-ADMIN-003`
+**Scenario ID:** `TS-ADMIN-004`
 
 **Preconditions:** A known username is available in the user list.
 
@@ -90,6 +102,9 @@ The Admin module allows authorized users to manage application users, roles, and
 
 ### TC-ADMIN-005: Verify Search with Non-Existing Username
 
+**Requirement ID:** `FR-ADMIN-003`
+**Scenario ID:** `TS-ADMIN-005`
+
 **Preconditions:** System Users page is displayed.
 
 **Steps:**
@@ -108,6 +123,9 @@ The Admin module allows authorized users to manage application users, roles, and
 ---
 
 ### TC-ADMIN-006: Verify User Search by Role
+
+**Requirement ID:** `FR-ADMIN-004`
+**Scenario ID:** `TS-ADMIN-006`
 
 **Preconditions:** System Users page is displayed.
 
@@ -128,6 +146,9 @@ The Admin module allows authorized users to manage application users, roles, and
 
 ### TC-ADMIN-007: Verify User Search by Status
 
+**Requirement ID:** `FR-ADMIN-004`
+**Scenario ID:** `TS-ADMIN-007`
+
 **Preconditions:** System Users page is displayed.
 
 **Steps:**
@@ -146,6 +167,9 @@ The Admin module allows authorized users to manage application users, roles, and
 ---
 
 ### TC-ADMIN-008: Verify User Creation with Valid Details
+
+**Requirement ID:** `FR-ADMIN-005`
+**Scenario ID:** `TS-ADMIN-008`
 
 **Preconditions:** User has permission to add application users.
 
@@ -172,6 +196,9 @@ The Admin module allows authorized users to manage application users, roles, and
 
 ### TC-ADMIN-009: Verify Mandatory Field Validation During User Creation
 
+**Requirement ID:** `FR-ADMIN-006`
+**Scenario ID:** `TS-ADMIN-009`
+
 **Preconditions:** Add User page is displayed.
 
 **Steps:**
@@ -193,6 +220,9 @@ The Admin module allows authorized users to manage application users, roles, and
 
 ### TC-ADMIN-010: Verify Duplicate Username Validation
 
+**Requirement ID:** `FR-ADMIN-007`
+**Scenario ID:** `TS-ADMIN-010`
+
 **Preconditions:** Add User page is displayed and an existing username is known.
 
 **Steps:**
@@ -213,6 +243,9 @@ The Admin module allows authorized users to manage application users, roles, and
 
 ### TC-ADMIN-011: Verify User Role Options During Creation
 
+**Requirement ID:** `FR-ADMIN-008`
+**Scenario ID:** `TS-ADMIN-011`
+
 **Preconditions:** Add User page is displayed.
 
 **Steps:**
@@ -230,6 +263,9 @@ The Admin module allows authorized users to manage application users, roles, and
 ---
 
 ### TC-ADMIN-012: Verify User Status Selection During Creation
+
+**Requirement ID:** `FR-ADMIN-008`
+**Scenario ID:** `TS-ADMIN-012`
 
 **Preconditions:** Add User page is displayed.
 
@@ -252,6 +288,9 @@ The Admin module allows authorized users to manage application users, roles, and
 
 ### TC-ADMIN-013: Verify User Details After Creation
 
+**Requirement ID:** `FR-ADMIN-009`
+**Scenario ID:** `TS-ADMIN-013`
+
 **Preconditions:** A test user has been created successfully.
 
 **Steps:**
@@ -269,6 +308,9 @@ The Admin module allows authorized users to manage application users, roles, and
 ---
 
 ### TC-ADMIN-014: Verify Updating an Existing User
+
+**Requirement ID:** `FR-ADMIN-010`
+**Scenario ID:** `TS-ADMIN-014`
 
 **Preconditions:** A test user exists and the account has edit permission.
 
@@ -292,6 +334,9 @@ The Admin module allows authorized users to manage application users, roles, and
 
 ### TC-ADMIN-015: Verify Reset Functionality on User Search
 
+**Requirement ID:** `FR-ADMIN-011`
+**Scenario ID:** `TS-ADMIN-015`
+
 **Preconditions:** System Users page is displayed.
 
 **Steps:**
@@ -310,6 +355,9 @@ The Admin module allows authorized users to manage application users, roles, and
 ---
 
 ### TC-ADMIN-016: Verify User List Pagination
+
+**Requirement ID:** `FR-ADMIN-012`
+**Scenario ID:** `TS-ADMIN-016`
 
 **Preconditions:** User list contains enough records for multiple pages.
 
@@ -331,6 +379,9 @@ The Admin module allows authorized users to manage application users, roles, and
 
 ### TC-ADMIN-017: Verify Admin Access for a User Without Required Permissions
 
+**Requirement ID:** `FR-ADMIN-013`
+**Scenario ID:** `TS-ADMIN-017`
+
 **Preconditions:** A user account without Admin permissions is available.
 
 **Steps:**
@@ -342,13 +393,16 @@ The Admin module allows authorized users to manage application users, roles, and
 
 **Expected Result:** Admin functionality should not be accessible to a user without the required permissions.
 
-**Actual Result:** Admin functionality was not accessible to a user without the required permissions.
+**Actual Result:** After logging in with the restricted account, the Admin module was not available to the user. Admin functionality could not be accessed through the available application navigation.
 
 **Status:** PASS
 
 ---
 
 ### TC-ADMIN-018: Verify Changing an Existing User's Status
+
+**Requirement ID:** `FR-ADMIN-014`
+**Scenario ID:** `TS-ADMIN-018`
 
 **Preconditions:** An existing test user is available and the logged-in account has permission to edit users.
 

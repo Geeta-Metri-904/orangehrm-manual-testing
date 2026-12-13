@@ -11,11 +11,14 @@ Only synthetic test data should be used.
 | Data ID | Username | Password | Purpose |
 |---|---|---|---|
 | TD-LOGIN-001 | Admin | Official demo password | Valid login |
-| TD-LOGIN-002 | Geeta | Official demo password | Invalid username |
+| TD-LOGIN-002 | InvalidUser_QA_001 | Official demo password | Invalid username |
 | TD-LOGIN-003 | Admin | InvalidPassword123 | Invalid password |
 | TD-LOGIN-004 | Empty | Empty | Mandatory validation |
+| TD-LOGIN-005 | Geeta | Not applicable | Username entered during the Forgot Password test (TC-LOGIN-011) |
 
-**Note:** Use credentials supplied by the public demo. Do not commit passwords or credentials to GitHub.
+**Notes:**
+- Use credentials supplied by the public demo. Do not commit passwords or credentials to GitHub.
+- `InvalidUser_QA_001` is synthetic data used for invalid-login tests. `Geeta` is listed separately because it was the username entered during the Forgot Password test (TC-LOGIN-011); this does not imply that it is a valid demo account.
 
 ## 3. PIM Test Data
 
