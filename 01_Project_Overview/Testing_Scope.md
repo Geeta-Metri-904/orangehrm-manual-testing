@@ -6,7 +6,7 @@ This document defines the scope of manual testing for the OrangeHRM application.
 
 The project focuses on functional and end-to-end testing of selected modules using the public OrangeHRM demo application.
 
-It also includes exploratory testing of additional modules to understand their functionality and identify possible issues.
+Exploratory testing observations are documented for the Login module only. No completed exploratory testing sessions are claimed for other modules.
 
 ## 2. In-Scope Modules
 
@@ -84,7 +84,7 @@ The following modules are included in the current testing scope.
 
 ## 3. Exploratory Testing Coverage
 
-Exploratory testing was performed on the Login module to identify usability and navigation-related observations.
+Exploratory testing was documented for the Login module only, to identify usability and navigation-related observations. No completed exploratory testing sessions are claimed for Dashboard, Time, My Info, or other modules.
 
 The observations are documented separately in the [Exploratory Testing Notes](../09_Exploratory_Testing/Exploratory_Testing_Notes.md).
 
@@ -114,7 +114,7 @@ Verify that related application actions work correctly as part of a complete wor
 Validate complete user workflows from the starting action to the expected outcome.
 
 ### Exploratory Testing
-Explore application functionality to identify issues not covered by predefined test cases.
+Exploratory testing was documented for the Login module only. The session focused on login validation, UI behavior, password visibility, and browser navigation after logout. Four observations were recorded. No completed exploratory testing sessions are claimed for Dashboard, Time, My Info, or other modules.
 
 ### Regression Testing
 Re-test selected important functionality to check whether existing features continue to work as expected.
@@ -154,7 +154,7 @@ The following activities are not included in this manual testing project:
 | High | Admin | User management and access control |
 | High | Leave | Employee leave workflows and leave administration |
 | Medium | Recruitment | Candidate management and recruitment workflows |
-| Medium | Dashboard, Time, My Info | Additional exploratory coverage |
+
 
 ## 8. Entry Criteria
 

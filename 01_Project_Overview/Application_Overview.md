@@ -33,11 +33,11 @@ The following modules are considered in this project:
 | Admin | Provides user administration and access management functionality. | Functional Testing |
 | Leave | Supports leave applications, approvals, entitlements and leave administration. | Functional Testing |
 | Recruitment | Supports candidate management and recruitment-related activities. | Functional Testing |
-| Dashboard | Displays application information, widgets and navigation options. | Exploratory Testing |
-| Time | Provides time and attendance-related functionality. | Exploratory Testing |
-| My Info | Allows employees to view and manage their personal information. | Exploratory Testing |
+| Dashboard | Displays application information, widgets and navigation options. | Not included in documented test coverage |
+| Time | Provides time and attendance-related functionality. | Not included in documented test coverage |
+| My Info | Allows employees to view and manage their personal information. | Not included in documented test coverage |
 
-Detailed testing coverage is documented in the Testing Scope document.
+Detailed testing coverage is documented in the Testing Scope document. Functional test cases and execution results are documented for Login, PIM, Admin, Leave, and Recruitment. Exploratory testing observations are documented for Login only. Dashboard, Time, and My Info are listed as application modules but were not included in the documented test execution.
 
 ## 4. Application Users and Access
 
@@ -58,7 +58,7 @@ The application was evaluated through the following manual testing activities:
 - Input Validation Testing
 - UI Testing
 - End-to-End Workflow Testing
-- Exploratory Testing
+- Exploratory Testing (Login module only; four observations documented)
 - Regression Testing
 - Role-Based Access Testing
 
