@@ -629,7 +629,7 @@ All 30 test cases have been executed.
 
 **Expected Result:** Application should follow the configured leave balance rules and display the appropriate result or validation.
 
-**Actual Result:** The application handled the requested leave duration according to the configured leave balance rules. The available balance display was not directly verified in this test.
+**Actual Result:** The leave application was handled according to the configured balance rules. This test did not directly verify the available balance displayed on the page. The PASS status applies to the observed application handling only; the available-balance display requirement (FR-LEAVE-014) remains partially covered and requires separate verification.
 
 **Status:** PASS
 
