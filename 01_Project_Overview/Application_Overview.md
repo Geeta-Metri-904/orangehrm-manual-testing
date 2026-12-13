@@ -37,7 +37,7 @@ The following modules are considered in this project:
 | Time | Provides time and attendance-related functionality. | Not included in documented test coverage |
 | My Info | Allows employees to view and manage their personal information. | Not included in documented test coverage |
 
-Detailed testing coverage is documented in the Testing Scope document. Functional test cases and execution results are documented for Login, PIM, Admin, Leave, and Recruitment. Exploratory testing observations are documented for Login only. Dashboard, Time, and My Info are listed as application modules but were not included in the documented test execution.
+Detailed testing coverage is documented in the Testing Scope document. A total of 92 functional test cases have recorded execution statuses across Login, PIM, Admin, Leave, and Recruitment. Exploratory testing was documented for Login only, with four observations. Dashboard, Time, and My Info are listed as application modules but were not included in the documented test execution.
 
 ## 4. Application Users and Access
 
@@ -60,7 +60,7 @@ The application was evaluated through the following manual testing activities:
 - End-to-End Workflow Testing
 - Exploratory Testing (Login module only; four observations documented)
 - Regression Testing
-- Role-Based Access Testing
+- Role-Based Access Testing (where the required accounts were available)
 
 ## 6. Application Limitations
 
