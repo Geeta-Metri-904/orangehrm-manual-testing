@@ -38,6 +38,8 @@ All 92 cases have recorded statuses. 90 have definitive pass or fail results. Th
 | Coverage | [Regression suite](10_Regression_Testing/Regression_Suite.md) · [Traceability matrix](11_Traceability_Matrix/RTM.md) |
 | Reporting | [Test summary](12_Test_Summary/Test_Summary_Report.md) · [Environment](02_Test_Planning/Test_Environment.md) |
 
+Read the [testing decisions and findings](12_Test_Summary/Testing_Decisions_and_Findings.md) for observations and follow-up plans.
+
 ## Outstanding work
 
 - **TC-LOGIN-011** — Password reset request returned an error. The cause remains unconfirmed in the demo environment.
