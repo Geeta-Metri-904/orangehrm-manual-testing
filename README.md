@@ -29,7 +29,9 @@ Additional exploratory observations are documented for the Login module.
 
 ## Test Execution Summary
 
-A total of 92 test cases have recorded execution statuses.
+Manual test execution date: **Sunday, 13 December 2026**. Environment: **Windows, Google Chrome**.
+
+A total of 92 test cases have recorded statuses. 90 have definitive PASS or FAIL results, one is blocked and one requires further verification.
 
 | Module | Total | PASS | FAIL | BLOCKED | NEEDS FURTHER VERIFICATION | NOT RUN |
 |---|---:|---:|---:|---:|---:|---:|
