@@ -10,10 +10,11 @@ This document tracks the execution status of OrangeHRM manual test cases.
 | Testing Type | Manual Testing |
 | Execution Environment | Public Demo |
 | Browser | Google Chrome |
-| Execution Period | Not recorded in the execution records |
+| Manual test execution date | Sunday, 13 December 2026 |
+| Operating system | Windows |
 | Project Status | Execution documented; outstanding items remain |
 
-**Date Note:** Individual execution dates were not recorded consistently in the available test case documentation. Therefore, no overall execution start or end date is stated in this report.
+The execution date and operating system were provided by the tester. Individual case timestamps were not recorded.
 
 ## 2. Module-wise Execution Summary
 
@@ -62,7 +63,7 @@ The remaining 11 Login test cases passed.
 
 ## 6. Leave Execution Details
 
-All 30 Leave test cases have been executed.
+All 30 Leave test cases have recorded PASS results.
 
 | Role | Total | Passed | Failed |
 |---|---:|---:|---:|
