@@ -1,5 +1,8 @@
 # PIM – Detailed Test Cases
 
+**Manual execution date:** Sunday, 13 December 2026  
+**Environment:** Windows, Google Chrome
+
 ## Test Case 1
 
 **Test Case ID:** TC_PIM_001  
