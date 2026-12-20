@@ -9,6 +9,8 @@ Testing includes Login, PIM, Admin, Leave, and Recruitment modules.
 **Application:** OrangeHRM Open Source Demo  
 **Testing Type:** Manual Testing  
 **Environment:** Public Demo  
+**Execution date:** Sunday, 13 December 2026  
+**Operating system:** Windows  
 **Project Status:** Execution documented; outstanding items remain.
 
 ## 2. Testing Scope
@@ -37,7 +39,7 @@ The following results reflect the recorded status of all 92 documented test case
 
 ## 4. PIM Testing Summary
 
-A total of 13 PIM test cases were documented and executed.
+A total of 13 PIM test cases have recorded statuses.
 
 - 12 test cases passed.
 - 1 test case was blocked because a restricted user account was unavailable.
