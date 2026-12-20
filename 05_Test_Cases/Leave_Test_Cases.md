@@ -1,5 +1,8 @@
 # Leave – Detailed Test Cases
 
+**Manual execution date:** Sunday, 13 December 2026  
+**Environment:** Windows, Google Chrome
+
 ## Module Overview
 
 The Leave module supports leave applications, entitlement management, leave approvals, reports, and leave configuration.
