@@ -75,6 +75,8 @@ Testing was performed using the publicly available OrangeHRM demo application.
 
 Detailed environment information is maintained in `Test_Environment.md`.
 
+**Recorded manual execution date:** Sunday, 13 December 2026.
+
 ## 6. Test Data
 
 Synthetic test data was prepared and used based on the functionality being tested.
@@ -168,4 +170,4 @@ The project deliverables include:
 
 The planned manual testing activities were performed, and the execution results were documented. Failed, blocked, and further-verification cases remain clearly identified in the execution report.
 
-The final results include passed, failed, blocked, not-run, and further-verification cases. Identified issues and testing limitations were recorded in the relevant project documents.
+The final report records passed, failed, blocked and further-verification cases. No cases are recorded as not run. Identified issues and testing limitations were recorded in the relevant project documents.
