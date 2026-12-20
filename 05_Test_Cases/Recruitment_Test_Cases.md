@@ -1,5 +1,8 @@
 # Recruitment – Detailed Test Cases
 
+**Manual execution date:** Sunday, 13 December 2026  
+**Environment:** Windows, Google Chrome
+
 ## Module Overview
 
 The Recruitment module supports candidate management, including candidate creation, searching, viewing details, and managing recruitment status.
