@@ -1,5 +1,8 @@
 # Admin – Detailed Test Cases
 
+**Manual execution date:** Sunday, 13 December 2026  
+**Environment:** Windows, Google Chrome
+
 ## Module Overview
 
 The Admin module allows authorized users to manage application users, roles, and account statuses.
