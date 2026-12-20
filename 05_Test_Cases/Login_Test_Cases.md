@@ -1,5 +1,8 @@
 # Login – Detailed Test Cases
 
+**Manual execution date:** Sunday, 13 December 2026  
+**Environment:** Windows, Google Chrome
+
 ## 1. Module Overview
 
 The Login module allows users to access OrangeHRM using valid login credentials.
