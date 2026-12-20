@@ -29,7 +29,9 @@ Additional exploratory observations are documented for the Login module.
 
 ## Test Execution Summary
 
-A total of 92 test cases have recorded statuses. Of these, 90 have definitive PASS or FAIL results, one is blocked and one needs further verification.
+Manual test execution date: **Sunday, 13 December 2026**. Environment: **Windows, Google Chrome**.
+
+A total of 92 test cases have recorded statuses. 90 have definitive PASS or FAIL results, one is blocked and one requires further verification.
 
 | Module | Total | PASS | FAIL | BLOCKED | NEEDS FURTHER VERIFICATION | NOT RUN |
 |---|---:|---:|---:|---:|---:|---:|
@@ -45,15 +47,6 @@ A total of 92 test cases have recorded statuses. Of these, 90 have definitive PA
 - **FAIL – TC-LOGIN-011:** Password reset request failed in the public demo environment. The issue is documented in [GitHub Issue #1](https://github.com/Geeta-Metri-904/orangehrm-manual-testing/issues/1).
 - **BLOCKED – TC_PIM_012:** Permission testing could not be completed because a separate restricted user account was unavailable.
 - **NEEDS FURTHER VERIFICATION – TC-LOGIN-013:** Browser Back navigation after logout requires additional verification.
-
-## Recruiter Quick Start
-
-1. Read the [test plan](02_Test_Planning/Test_Plan.md) and [risk assessment](02_Test_Planning/Risk_Assessment.md).
-2. Review the [login test cases](05_Test_Cases/Login_Test_Cases.md) and their evidence links.
-3. Check the [execution report](07_Test_Execution/Test_Execution_Report.md), [defect log](08_Bug_Reports/Defect_Log.md) and [traceability matrix](11_Traceability_Matrix/RTM.md).
-4. Review the [regression suite](10_Regression_Testing/Regression_Suite.md) and [test summary](12_Test_Summary/Test_Summary_Report.md).
-
-The recorded outcomes describe a public demo session. Individual execution dates were not consistently recorded. The password-reset observation requires confirmation, and the restricted-account case remains blocked.
 
 ## Testing Activities
 
