@@ -6,6 +6,8 @@ Testing was performed using the publicly available OrangeHRM Open Source Demo ap
 
 The environment details are documented to provide context for the test execution results and their limitations.
 
+**Manual execution date:** Sunday, 13 December 2026
+
 ## 2. Application Details
 
 | Item | Details |
